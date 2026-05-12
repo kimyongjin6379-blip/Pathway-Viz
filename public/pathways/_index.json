@@ -1,0 +1,421 @@
+{
+  "generatedAt": "2026-05-12T07:33:59.860Z",
+  "pathways": [
+    {
+      "id": "ko00010",
+      "title": "Glycolysis / Gluconeogenesis",
+      "category": "Central carbon",
+      "nodeCount": 100,
+      "edgeCount": 132,
+      "koCount": 109
+    },
+    {
+      "id": "ko00020",
+      "title": "Citrate cycle (TCA cycle)",
+      "category": "Central carbon",
+      "nodeCount": 71,
+      "edgeCount": 78,
+      "koCount": 70
+    },
+    {
+      "id": "ko00030",
+      "title": "Pentose phosphate pathway",
+      "category": "Central carbon",
+      "nodeCount": 115,
+      "edgeCount": 138,
+      "koCount": 94
+    },
+    {
+      "id": "ko00040",
+      "title": "Pentose and glucuronate interconversions",
+      "category": "Central carbon",
+      "nodeCount": 158,
+      "edgeCount": 168,
+      "koCount": 97
+    },
+    {
+      "id": "ko00051",
+      "title": "Fructose and mannose metabolism",
+      "category": "Central carbon",
+      "nodeCount": 139,
+      "edgeCount": 153,
+      "koCount": 121
+    },
+    {
+      "id": "ko00052",
+      "title": "Galactose metabolism",
+      "category": "Central carbon",
+      "nodeCount": 114,
+      "edgeCount": 137,
+      "koCount": 85
+    },
+    {
+      "id": "ko00500",
+      "title": "Starch and sucrose metabolism",
+      "category": "Central carbon",
+      "nodeCount": 140,
+      "edgeCount": 194,
+      "koCount": 109
+    },
+    {
+      "id": "ko00520",
+      "title": "Amino sugar and nucleotide sugar metabolism",
+      "category": "Central carbon",
+      "nodeCount": 214,
+      "edgeCount": 195,
+      "koCount": 118
+    },
+    {
+      "id": "ko00620",
+      "title": "Pyruvate metabolism",
+      "category": "Central carbon",
+      "nodeCount": 122,
+      "edgeCount": 153,
+      "koCount": 139
+    },
+    {
+      "id": "ko00630",
+      "title": "Glyoxylate and dicarboxylate metabolism",
+      "category": "Central carbon",
+      "nodeCount": 165,
+      "edgeCount": 172,
+      "koCount": 120
+    },
+    {
+      "id": "ko00640",
+      "title": "Propanoate metabolism",
+      "category": "Central carbon",
+      "nodeCount": 117,
+      "edgeCount": 129,
+      "koCount": 104
+    },
+    {
+      "id": "ko00650",
+      "title": "Butanoate metabolism",
+      "category": "Central carbon",
+      "nodeCount": 119,
+      "edgeCount": 128,
+      "koCount": 115
+    },
+    {
+      "id": "ko00190",
+      "title": "Oxidative phosphorylation",
+      "category": "Energy",
+      "nodeCount": 220,
+      "edgeCount": 0,
+      "koCount": 224
+    },
+    {
+      "id": "ko00910",
+      "title": "Nitrogen metabolism",
+      "category": "Energy",
+      "nodeCount": 116,
+      "edgeCount": 127,
+      "koCount": 72
+    },
+    {
+      "id": "ko00920",
+      "title": "Sulfur metabolism",
+      "category": "Energy",
+      "nodeCount": 169,
+      "edgeCount": 175,
+      "koCount": 132
+    },
+    {
+      "id": "ko00250",
+      "title": "Alanine, aspartate and glutamate metabolism",
+      "category": "Amino acid",
+      "nodeCount": 107,
+      "edgeCount": 107,
+      "koCount": 70
+    },
+    {
+      "id": "ko00260",
+      "title": "Glycine, serine and threonine metabolism",
+      "category": "Amino acid",
+      "nodeCount": 152,
+      "edgeCount": 163,
+      "koCount": 110
+    },
+    {
+      "id": "ko00270",
+      "title": "Cysteine and methionine metabolism",
+      "category": "Amino acid",
+      "nodeCount": 187,
+      "edgeCount": 208,
+      "koCount": 129
+    },
+    {
+      "id": "ko00280",
+      "title": "Valine, leucine and isoleucine degradation",
+      "category": "Amino acid",
+      "nodeCount": 110,
+      "edgeCount": 125,
+      "koCount": 71
+    },
+    {
+      "id": "ko00290",
+      "title": "Valine, leucine and isoleucine biosynthesis",
+      "category": "Amino acid",
+      "nodeCount": 51,
+      "edgeCount": 50,
+      "koCount": 19
+    },
+    {
+      "id": "ko00300",
+      "title": "Lysine biosynthesis",
+      "category": "Amino acid",
+      "nodeCount": 82,
+      "edgeCount": 80,
+      "koCount": 48
+    },
+    {
+      "id": "ko00310",
+      "title": "Lysine degradation",
+      "category": "Amino acid",
+      "nodeCount": 124,
+      "edgeCount": 130,
+      "koCount": 99
+    },
+    {
+      "id": "ko00220",
+      "title": "Arginine biosynthesis",
+      "category": "Amino acid",
+      "nodeCount": 70,
+      "edgeCount": 80,
+      "koCount": 67
+    },
+    {
+      "id": "ko00330",
+      "title": "Arginine and proline metabolism",
+      "category": "Amino acid",
+      "nodeCount": 186,
+      "edgeCount": 203,
+      "koCount": 115
+    },
+    {
+      "id": "ko00340",
+      "title": "Histidine metabolism",
+      "category": "Amino acid",
+      "nodeCount": 87,
+      "edgeCount": 71,
+      "koCount": 48
+    },
+    {
+      "id": "ko00350",
+      "title": "Tyrosine metabolism",
+      "category": "Amino acid",
+      "nodeCount": 180,
+      "edgeCount": 180,
+      "koCount": 85
+    },
+    {
+      "id": "ko00360",
+      "title": "Phenylalanine metabolism",
+      "category": "Amino acid",
+      "nodeCount": 120,
+      "edgeCount": 125,
+      "koCount": 75
+    },
+    {
+      "id": "ko00380",
+      "title": "Tryptophan metabolism",
+      "category": "Amino acid",
+      "nodeCount": 164,
+      "edgeCount": 146,
+      "koCount": 82
+    },
+    {
+      "id": "ko00400",
+      "title": "Phenylalanine, tyrosine and tryptophan biosynthesis",
+      "category": "Amino acid",
+      "nodeCount": 114,
+      "edgeCount": 117,
+      "koCount": 74
+    },
+    {
+      "id": "ko00410",
+      "title": "beta-Alanine metabolism",
+      "category": "Amino acid",
+      "nodeCount": 76,
+      "edgeCount": 78,
+      "koCount": 46
+    },
+    {
+      "id": "ko00230",
+      "title": "Purine metabolism",
+      "category": "Nucleotide",
+      "nodeCount": 283,
+      "edgeCount": 330,
+      "koCount": 230
+    },
+    {
+      "id": "ko00240",
+      "title": "Pyrimidine metabolism",
+      "category": "Nucleotide",
+      "nodeCount": 200,
+      "edgeCount": 257,
+      "koCount": 115
+    },
+    {
+      "id": "ko00061",
+      "title": "Fatty acid biosynthesis",
+      "category": "Lipid",
+      "nodeCount": 325,
+      "edgeCount": 518,
+      "koCount": 40
+    },
+    {
+      "id": "ko00071",
+      "title": "Fatty acid degradation",
+      "category": "Lipid",
+      "nodeCount": 142,
+      "edgeCount": 173,
+      "koCount": 60
+    },
+    {
+      "id": "ko00564",
+      "title": "Glycerophospholipid metabolism",
+      "category": "Lipid",
+      "nodeCount": 159,
+      "edgeCount": 192,
+      "koCount": 120
+    },
+    {
+      "id": "ko00730",
+      "title": "Thiamine metabolism",
+      "category": "Cofactor / Vitamin",
+      "nodeCount": 72,
+      "edgeCount": 78,
+      "koCount": 36
+    },
+    {
+      "id": "ko00740",
+      "title": "Riboflavin metabolism",
+      "category": "Cofactor / Vitamin",
+      "nodeCount": 63,
+      "edgeCount": 69,
+      "koCount": 55
+    },
+    {
+      "id": "ko00750",
+      "title": "Vitamin B6 metabolism",
+      "category": "Cofactor / Vitamin",
+      "nodeCount": 63,
+      "edgeCount": 58,
+      "koCount": 26
+    },
+    {
+      "id": "ko00760",
+      "title": "Nicotinate and nicotinamide metabolism",
+      "category": "Cofactor / Vitamin",
+      "nodeCount": 134,
+      "edgeCount": 146,
+      "koCount": 100
+    },
+    {
+      "id": "ko00770",
+      "title": "Pantothenate and CoA biosynthesis",
+      "category": "Cofactor / Vitamin",
+      "nodeCount": 67,
+      "edgeCount": 68,
+      "koCount": 47
+    },
+    {
+      "id": "ko00780",
+      "title": "Biotin metabolism",
+      "category": "Cofactor / Vitamin",
+      "nodeCount": 67,
+      "edgeCount": 71,
+      "koCount": 24
+    },
+    {
+      "id": "ko00790",
+      "title": "Folate biosynthesis",
+      "category": "Cofactor / Vitamin",
+      "nodeCount": 133,
+      "edgeCount": 143,
+      "koCount": 84
+    },
+    {
+      "id": "ko00860",
+      "title": "Porphyrin metabolism",
+      "category": "Cofactor / Vitamin",
+      "nodeCount": 290,
+      "edgeCount": 280,
+      "koCount": 142
+    },
+    {
+      "id": "ko00130",
+      "title": "Ubiquinone and other terpenoid-quinone biosynthesis",
+      "category": "Cofactor / Vitamin",
+      "nodeCount": 150,
+      "edgeCount": 137,
+      "koCount": 64
+    },
+    {
+      "id": "ko00550",
+      "title": "Peptidoglycan biosynthesis",
+      "category": "Glycan / Cell wall",
+      "nodeCount": 77,
+      "edgeCount": 52,
+      "koCount": 55
+    },
+    {
+      "id": "ko00540",
+      "title": "Lipopolysaccharide biosynthesis",
+      "category": "Glycan / Cell wall",
+      "nodeCount": 84,
+      "edgeCount": 83,
+      "koCount": 26
+    },
+    {
+      "id": "ko00521",
+      "title": "Streptomycin biosynthesis",
+      "category": "Secondary metabolite",
+      "nodeCount": 44,
+      "edgeCount": 33,
+      "koCount": 21
+    },
+    {
+      "id": "ko00524",
+      "title": "Neomycin, kanamycin and gentamicin biosynthesis",
+      "category": "Secondary metabolite",
+      "nodeCount": 165,
+      "edgeCount": 165,
+      "koCount": 58
+    },
+    {
+      "id": "ko00525",
+      "title": "Acarbose and validamycin biosynthesis",
+      "category": "Secondary metabolite",
+      "nodeCount": 68,
+      "edgeCount": 60,
+      "koCount": 27
+    },
+    {
+      "id": "ko01051",
+      "title": "Biosynthesis of ansamycins",
+      "category": "Secondary metabolite",
+      "nodeCount": 71,
+      "edgeCount": 38,
+      "koCount": 32
+    },
+    {
+      "id": "ko01053",
+      "title": "Biosynthesis of siderophore group nonribosomal peptides",
+      "category": "Secondary metabolite",
+      "nodeCount": 52,
+      "edgeCount": 10,
+      "koCount": 31
+    },
+    {
+      "id": "ko01055",
+      "title": "Biosynthesis of vancomycin group antibiotics",
+      "category": "Secondary metabolite",
+      "nodeCount": 56,
+      "edgeCount": 28,
+      "koCount": 29
+    }
+  ]
+}

@@ -6,21 +6,34 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "parse": "tsx scripts/parse-excel.ts",
+    "load-ko": "tsx scripts/load-ko.ts",
+    "match-kegg": "tsx scripts/match-kegg.ts",
+    "fetch-kegg-ko": "tsx scripts/fetch-kegg-ko.ts",
+    "fetch-pathways": "tsx scripts/fetch-pathways.ts",
+    "fetch-kegg-meta": "tsx scripts/fetch-kegg-meta.ts"
   },
   "dependencies": {
+    "cytoscape": "^3.33.3",
+    "cytoscape-dagre": "^2.5.0",
     "next": "16.2.6",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-cytoscapejs": "^2.0.0",
+    "react-dom": "19.2.4",
+    "xlsx": "^0.18.5"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
+    "@types/cytoscape": "^3.21.9",
     "@types/node": "^20",
     "@types/react": "^19",
+    "@types/react-cytoscapejs": "^1.2.6",
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.2.6",
     "tailwindcss": "^4",
+    "tsx": "^4.21.0",
     "typescript": "^5"
   }
 }

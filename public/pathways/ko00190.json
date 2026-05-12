@@ -1,0 +1,4134 @@
+{
+  "id": "ko00190",
+  "title": "Oxidative phosphorylation",
+  "category": "Energy",
+  "image": "https://www.kegg.jp/kegg/pathway/ko/ko00190.png",
+  "nodes": [
+    {
+      "id": "n2",
+      "type": "ortholog",
+      "label": "K02263",
+      "kos": [
+        "K02263"
+      ],
+      "x": 328,
+      "y": 837,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n15",
+      "type": "ortholog",
+      "label": "K03968",
+      "kos": [
+        "K03968"
+      ],
+      "x": 649,
+      "y": 696,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n16",
+      "type": "ortholog",
+      "label": "K03967",
+      "kos": [
+        "K03967"
+      ],
+      "x": 603,
+      "y": 696,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n17",
+      "type": "ortholog",
+      "label": "K03966",
+      "kos": [
+        "K03966"
+      ],
+      "x": 511,
+      "y": 696,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n18",
+      "type": "ortholog",
+      "label": "K03965",
+      "kos": [
+        "K03965"
+      ],
+      "x": 465,
+      "y": 696,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n19",
+      "type": "ortholog",
+      "label": "K03964",
+      "kos": [
+        "K03964"
+      ],
+      "x": 419,
+      "y": 696,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n20",
+      "type": "ortholog",
+      "label": "K03963",
+      "kos": [
+        "K03963"
+      ],
+      "x": 373,
+      "y": 696,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n21",
+      "type": "ortholog",
+      "label": "K03962",
+      "kos": [
+        "K03962"
+      ],
+      "x": 327,
+      "y": 696,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n22",
+      "type": "ortholog",
+      "label": "K03961",
+      "kos": [
+        "K03961"
+      ],
+      "x": 281,
+      "y": 696,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n23",
+      "type": "ortholog",
+      "label": "K03960",
+      "kos": [
+        "K03960"
+      ],
+      "x": 235,
+      "y": 696,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n24",
+      "type": "ortholog",
+      "label": "K03959",
+      "kos": [
+        "K03959"
+      ],
+      "x": 189,
+      "y": 696,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n25",
+      "type": "ortholog",
+      "label": "K03958",
+      "kos": [
+        "K03958"
+      ],
+      "x": 143,
+      "y": 696,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n26",
+      "type": "ortholog",
+      "label": "K03957",
+      "kos": [
+        "K03957"
+      ],
+      "x": 97,
+      "y": 696,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n27",
+      "type": "ortholog",
+      "label": "K03956",
+      "kos": [
+        "K03956"
+      ],
+      "x": 603,
+      "y": 672,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n28",
+      "type": "ortholog",
+      "label": "K03955",
+      "kos": [
+        "K03955"
+      ],
+      "x": 557,
+      "y": 672,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n29",
+      "type": "ortholog",
+      "label": "K03954",
+      "kos": [
+        "K03954"
+      ],
+      "x": 511,
+      "y": 672,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n30",
+      "type": "ortholog",
+      "label": "K03953",
+      "kos": [
+        "K03953"
+      ],
+      "x": 465,
+      "y": 672,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n31",
+      "type": "ortholog",
+      "label": "K03952",
+      "kos": [
+        "K03952"
+      ],
+      "x": 419,
+      "y": 672,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n32",
+      "type": "ortholog",
+      "label": "K03951",
+      "kos": [
+        "K03951"
+      ],
+      "x": 373,
+      "y": 672,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n33",
+      "type": "ortholog",
+      "label": "K03950",
+      "kos": [
+        "K03950"
+      ],
+      "x": 327,
+      "y": 672,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n34",
+      "type": "ortholog",
+      "label": "K03949",
+      "kos": [
+        "K03949"
+      ],
+      "x": 281,
+      "y": 672,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n35",
+      "type": "ortholog",
+      "label": "K03948",
+      "kos": [
+        "K03948"
+      ],
+      "x": 235,
+      "y": 672,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n36",
+      "type": "ortholog",
+      "label": "K03947",
+      "kos": [
+        "K03947"
+      ],
+      "x": 189,
+      "y": 672,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n37",
+      "type": "ortholog",
+      "label": "K03946",
+      "kos": [
+        "K03946"
+      ],
+      "x": 143,
+      "y": 672,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n38",
+      "type": "ortholog",
+      "label": "K03945",
+      "kos": [
+        "K03945"
+      ],
+      "x": 97,
+      "y": 672,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n41",
+      "type": "compound",
+      "label": "C00080",
+      "compound": "C00080",
+      "x": 344,
+      "y": 366,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n42",
+      "type": "ortholog",
+      "label": "K03944",
+      "kos": [
+        "K03944"
+      ],
+      "x": 557,
+      "y": 600,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n43",
+      "type": "ortholog",
+      "label": "K03943",
+      "kos": [
+        "K03943"
+      ],
+      "x": 511,
+      "y": 600,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n44",
+      "type": "ortholog",
+      "label": "K03942",
+      "kos": [
+        "K03942"
+      ],
+      "x": 465,
+      "y": 600,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n45",
+      "type": "ortholog",
+      "label": "K03941",
+      "kos": [
+        "K03941"
+      ],
+      "x": 419,
+      "y": 600,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n46",
+      "type": "ortholog",
+      "label": "K03940",
+      "kos": [
+        "K03940"
+      ],
+      "x": 373,
+      "y": 600,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n47",
+      "type": "ortholog",
+      "label": "K03939",
+      "kos": [
+        "K03939"
+      ],
+      "x": 327,
+      "y": 600,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n48",
+      "type": "ortholog",
+      "label": "K03938",
+      "kos": [
+        "K03938"
+      ],
+      "x": 281,
+      "y": 600,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n49",
+      "type": "ortholog",
+      "label": "K03937",
+      "kos": [
+        "K03937"
+      ],
+      "x": 235,
+      "y": 600,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n50",
+      "type": "ortholog",
+      "label": "K03936",
+      "kos": [
+        "K03936"
+      ],
+      "x": 189,
+      "y": 600,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n51",
+      "type": "ortholog",
+      "label": "K03935",
+      "kos": [
+        "K03935"
+      ],
+      "x": 143,
+      "y": 600,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n52",
+      "type": "ortholog",
+      "label": "K03934",
+      "kos": [
+        "K03934"
+      ],
+      "x": 97,
+      "y": 600,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n53",
+      "type": "ortholog",
+      "label": "K05585",
+      "kos": [
+        "K05585"
+      ],
+      "x": 695,
+      "y": 648,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n54",
+      "type": "ortholog",
+      "label": "K05584",
+      "kos": [
+        "K05584"
+      ],
+      "x": 649,
+      "y": 648,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n55",
+      "type": "ortholog",
+      "label": "K05583",
+      "kos": [
+        "K05583"
+      ],
+      "x": 603,
+      "y": 648,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n56",
+      "type": "ortholog",
+      "label": "K05573",
+      "kos": [
+        "K05573"
+      ],
+      "x": 557,
+      "y": 648,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n57",
+      "type": "ortholog",
+      "label": "K05575",
+      "kos": [
+        "K05575"
+      ],
+      "x": 511,
+      "y": 648,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n58",
+      "type": "ortholog",
+      "label": "K05577",
+      "kos": [
+        "K05577"
+      ],
+      "x": 465,
+      "y": 648,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n59",
+      "type": "ortholog",
+      "label": "K05576",
+      "kos": [
+        "K05576"
+      ],
+      "x": 419,
+      "y": 648,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n60",
+      "type": "ortholog",
+      "label": "K05578",
+      "kos": [
+        "K05578"
+      ],
+      "x": 373,
+      "y": 648,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n61",
+      "type": "ortholog",
+      "label": "K05580",
+      "kos": [
+        "K05580"
+      ],
+      "x": 327,
+      "y": 648,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n62",
+      "type": "ortholog",
+      "label": "K05572",
+      "kos": [
+        "K05572"
+      ],
+      "x": 281,
+      "y": 648,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n63",
+      "type": "ortholog",
+      "label": "K05588",
+      "kos": [
+        "K05588"
+      ],
+      "x": 833,
+      "y": 648,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n64",
+      "type": "ortholog",
+      "label": "K05587",
+      "kos": [
+        "K05587"
+      ],
+      "x": 787,
+      "y": 648,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n65",
+      "type": "ortholog",
+      "label": "K05586",
+      "kos": [
+        "K05586"
+      ],
+      "x": 741,
+      "y": 648,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n66",
+      "type": "ortholog",
+      "label": "K05579",
+      "kos": [
+        "K05579"
+      ],
+      "x": 235,
+      "y": 648,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n67",
+      "type": "ortholog",
+      "label": "K05581",
+      "kos": [
+        "K05581"
+      ],
+      "x": 189,
+      "y": 648,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n68",
+      "type": "ortholog",
+      "label": "K05582",
+      "kos": [
+        "K05582"
+      ],
+      "x": 143,
+      "y": 648,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n69",
+      "type": "ortholog",
+      "label": "K05574",
+      "kos": [
+        "K05574"
+      ],
+      "x": 97,
+      "y": 648,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n70",
+      "type": "ortholog",
+      "label": "K00343",
+      "kos": [
+        "K00343"
+      ],
+      "x": 695,
+      "y": 624,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n71",
+      "type": "ortholog",
+      "label": "K00342...",
+      "kos": [
+        "K00342",
+        "K15863"
+      ],
+      "x": 649,
+      "y": 624,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n72",
+      "type": "ortholog",
+      "label": "K00341...",
+      "kos": [
+        "K00341",
+        "K15863"
+      ],
+      "x": 603,
+      "y": 624,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n73",
+      "type": "ortholog",
+      "label": "K00340",
+      "kos": [
+        "K00340"
+      ],
+      "x": 557,
+      "y": 624,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n74",
+      "type": "ortholog",
+      "label": "K00339",
+      "kos": [
+        "K00339"
+      ],
+      "x": 511,
+      "y": 624,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n75",
+      "type": "ortholog",
+      "label": "K00338",
+      "kos": [
+        "K00338"
+      ],
+      "x": 465,
+      "y": 624,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n76",
+      "type": "ortholog",
+      "label": "K00337",
+      "kos": [
+        "K00337"
+      ],
+      "x": 419,
+      "y": 624,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n77",
+      "type": "ortholog",
+      "label": "K00336",
+      "kos": [
+        "K00336"
+      ],
+      "x": 373,
+      "y": 624,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n78",
+      "type": "ortholog",
+      "label": "K00335",
+      "kos": [
+        "K00335"
+      ],
+      "x": 327,
+      "y": 624,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n79",
+      "type": "ortholog",
+      "label": "K00334",
+      "kos": [
+        "K00334"
+      ],
+      "x": 281,
+      "y": 624,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n80",
+      "type": "ortholog",
+      "label": "K00333...",
+      "kos": [
+        "K00333",
+        "K13378",
+        "K13380"
+      ],
+      "x": 235,
+      "y": 624,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n81",
+      "type": "ortholog",
+      "label": "K00332...",
+      "kos": [
+        "K00332",
+        "K13378",
+        "K13380"
+      ],
+      "x": 189,
+      "y": 624,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n82",
+      "type": "ortholog",
+      "label": "K00331...",
+      "kos": [
+        "K00331",
+        "K13380"
+      ],
+      "x": 143,
+      "y": 624,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n83",
+      "type": "ortholog",
+      "label": "K00330",
+      "kos": [
+        "K00330"
+      ],
+      "x": 97,
+      "y": 624,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n84",
+      "type": "ortholog",
+      "label": "K03884",
+      "kos": [
+        "K03884"
+      ],
+      "x": 373,
+      "y": 577,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n85",
+      "type": "ortholog",
+      "label": "K03883",
+      "kos": [
+        "K03883"
+      ],
+      "x": 327,
+      "y": 577,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n86",
+      "type": "ortholog",
+      "label": "K03882",
+      "kos": [
+        "K03882"
+      ],
+      "x": 281,
+      "y": 577,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n87",
+      "type": "ortholog",
+      "label": "K03881",
+      "kos": [
+        "K03881"
+      ],
+      "x": 235,
+      "y": 577,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n88",
+      "type": "ortholog",
+      "label": "K03880",
+      "kos": [
+        "K03880"
+      ],
+      "x": 189,
+      "y": 577,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n89",
+      "type": "ortholog",
+      "label": "K03879",
+      "kos": [
+        "K03879"
+      ],
+      "x": 143,
+      "y": 577,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n90",
+      "type": "ortholog",
+      "label": "K03878",
+      "kos": [
+        "K03878"
+      ],
+      "x": 97,
+      "y": 577,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n91",
+      "type": "ortholog",
+      "label": "K02260",
+      "kos": [
+        "K02260"
+      ],
+      "x": 880,
+      "y": 837,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n92",
+      "type": "ortholog",
+      "label": "K02259",
+      "kos": [
+        "K02259"
+      ],
+      "x": 834,
+      "y": 846,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n93",
+      "type": "ortholog",
+      "label": "K02258",
+      "kos": [
+        "K02258"
+      ],
+      "x": 788,
+      "y": 846,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n95",
+      "type": "ortholog",
+      "label": "K02273",
+      "kos": [
+        "K02273"
+      ],
+      "x": 742,
+      "y": 837,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n96",
+      "type": "ortholog",
+      "label": "K02272",
+      "kos": [
+        "K02272"
+      ],
+      "x": 696,
+      "y": 837,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n97",
+      "type": "ortholog",
+      "label": "K02271",
+      "kos": [
+        "K02271"
+      ],
+      "x": 650,
+      "y": 837,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n98",
+      "type": "ortholog",
+      "label": "K02269...",
+      "kos": [
+        "K02269",
+        "K02270"
+      ],
+      "x": 604,
+      "y": 837,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n99",
+      "type": "ortholog",
+      "label": "K02268",
+      "kos": [
+        "K02268"
+      ],
+      "x": 558,
+      "y": 837,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n100",
+      "type": "ortholog",
+      "label": "K02826",
+      "kos": [
+        "K02826"
+      ],
+      "x": 282,
+      "y": 894,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n101",
+      "type": "ortholog",
+      "label": "K02827",
+      "kos": [
+        "K02827"
+      ],
+      "x": 236,
+      "y": 894,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n102",
+      "type": "ortholog",
+      "label": "K02828",
+      "kos": [
+        "K02828"
+      ],
+      "x": 190,
+      "y": 894,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n103",
+      "type": "ortholog",
+      "label": "K02829",
+      "kos": [
+        "K02829"
+      ],
+      "x": 144,
+      "y": 894,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n104",
+      "type": "ortholog",
+      "label": "K02275",
+      "kos": [
+        "K02275"
+      ],
+      "x": 282,
+      "y": 877,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n105",
+      "type": "ortholog",
+      "label": "K02274...",
+      "kos": [
+        "K02274",
+        "K15408"
+      ],
+      "x": 236,
+      "y": 877,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n106",
+      "type": "ortholog",
+      "label": "K02276...",
+      "kos": [
+        "K02276",
+        "K15408"
+      ],
+      "x": 190,
+      "y": 877,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n107",
+      "type": "ortholog",
+      "label": "K02277...",
+      "kos": [
+        "K02277",
+        "K27109"
+      ],
+      "x": 144,
+      "y": 877,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n108",
+      "type": "map",
+      "label": "TITLE:Oxidative phosphorylation",
+      "x": 162,
+      "y": 58,
+      "w": 243,
+      "h": 25,
+      "bgcolor": "#FFFFFF",
+      "shape": "roundrectangle"
+    },
+    {
+      "id": "n110",
+      "type": "ortholog",
+      "label": "K00410...",
+      "kos": [
+        "K00410",
+        "K00411",
+        "K00412",
+        "K00413",
+        "K00414",
+        "K00415",
+        "K00416",
+        "K00417",
+        "K00418",
+        "K00419",
+        "K00420"
+      ],
+      "x": 700,
+      "y": 376,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n111",
+      "type": "ortholog",
+      "label": "K00404...",
+      "kos": [
+        "K00404",
+        "K00405",
+        "K15862",
+        "K00406",
+        "K00407",
+        "K02256",
+        "K02261",
+        "K02262",
+        "K02263",
+        "K02264",
+        "K02265",
+        "K02266",
+        "K02267",
+        "K02268",
+        "K02269",
+        "K02270",
+        "K02271",
+        "K02272",
+        "K02273",
+        "K02274",
+        "K02275",
+        "K02276",
+        "K02277",
+        "K27109",
+        "K15408"
+      ],
+      "x": 914,
+      "y": 344,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n112",
+      "type": "ortholog",
+      "label": "K02108...",
+      "kos": [
+        "K02108",
+        "K02109",
+        "K02110",
+        "K02111",
+        "K02112",
+        "K02113",
+        "K02114",
+        "K02115",
+        "K02117",
+        "K02118",
+        "K02119",
+        "K02120",
+        "K02121",
+        "K02122",
+        "K02107",
+        "K02123",
+        "K02124",
+        "K02125",
+        "K02126",
+        "K02127",
+        "K02128",
+        "K02129",
+        "K02130",
+        "K02131",
+        "K02132",
+        "K02133",
+        "K02134",
+        "K02135",
+        "K02136",
+        "K02137",
+        "K02138",
+        "K02139",
+        "K02140",
+        "K02141",
+        "K02142",
+        "K02143",
+        "K02144",
+        "K02145",
+        "K02146",
+        "K02147",
+        "K02148",
+        "K02149",
+        "K02150",
+        "K02151",
+        "K02152",
+        "K02153",
+        "K02154",
+        "K02155",
+        "K03661",
+        "K03662"
+      ],
+      "x": 1090,
+      "y": 437,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n113",
+      "type": "ortholog",
+      "label": "K01542...",
+      "kos": [
+        "K01542",
+        "K01543",
+        "K01544"
+      ],
+      "x": 1138,
+      "y": 437,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n114",
+      "type": "ortholog",
+      "label": "K01535",
+      "kos": [
+        "K01535"
+      ],
+      "x": 1113,
+      "y": 458,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n115",
+      "type": "ortholog",
+      "label": "K01507...",
+      "kos": [
+        "K01507",
+        "K15986",
+        "K11725",
+        "K11726",
+        "K06019"
+      ],
+      "x": 1000,
+      "y": 483,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n116",
+      "type": "ortholog",
+      "label": "K00937",
+      "kos": [
+        "K00937"
+      ],
+      "x": 910,
+      "y": 472,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n117",
+      "type": "compound",
+      "label": "C00080",
+      "compound": "C00080",
+      "x": 344,
+      "y": 184,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n118",
+      "type": "compound",
+      "label": "C00004",
+      "compound": "C00004",
+      "x": 118,
+      "y": 491,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n119",
+      "type": "compound",
+      "label": "C00003",
+      "compound": "C00003",
+      "x": 235,
+      "y": 505,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n120",
+      "type": "compound",
+      "label": "C00080",
+      "compound": "C00080",
+      "x": 250,
+      "y": 505,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n121",
+      "type": "compound",
+      "label": "C00122",
+      "compound": "C00122",
+      "x": 518,
+      "y": 428,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n122",
+      "type": "compound",
+      "label": "C00080",
+      "compound": "C00080",
+      "x": 700,
+      "y": 183,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n123",
+      "type": "compound",
+      "label": "C00080",
+      "compound": "C00080",
+      "x": 700,
+      "y": 404,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n124",
+      "type": "compound",
+      "label": "C00080",
+      "compound": "C00080",
+      "x": 914,
+      "y": 183,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n125",
+      "type": "compound",
+      "label": "C00007",
+      "compound": "C00007",
+      "x": 873,
+      "y": 383,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n126",
+      "type": "compound",
+      "label": "C00001",
+      "compound": "C00001",
+      "x": 954,
+      "y": 383,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n127",
+      "type": "compound",
+      "label": "C00080",
+      "compound": "C00080",
+      "x": 914,
+      "y": 383,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n128",
+      "type": "compound",
+      "label": "C00080",
+      "compound": "C00080",
+      "x": 1114,
+      "y": 189,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n129",
+      "type": "compound",
+      "label": "C00008",
+      "compound": "C00008",
+      "x": 1064,
+      "y": 482,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n130",
+      "type": "compound",
+      "label": "C00009",
+      "compound": "C00009",
+      "x": 1050,
+      "y": 482,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n131",
+      "type": "compound",
+      "label": "C00080",
+      "compound": "C00080",
+      "x": 1113,
+      "y": 492,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n132",
+      "type": "compound",
+      "label": "C00013",
+      "compound": "C00013",
+      "x": 960,
+      "y": 482,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n133",
+      "type": "compound",
+      "label": "C00536",
+      "compound": "C00536",
+      "x": 861,
+      "y": 482,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n134",
+      "type": "compound",
+      "label": "C00002",
+      "compound": "C00002",
+      "x": 1162,
+      "y": 492,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n135",
+      "type": "compound",
+      "label": "C00001",
+      "compound": "C00001",
+      "x": 1175,
+      "y": 492,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n136",
+      "type": "ortholog",
+      "label": "K00236",
+      "kos": [
+        "K00236"
+      ],
+      "x": 98,
+      "y": 752,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n137",
+      "type": "ortholog",
+      "label": "K00237...",
+      "kos": [
+        "K00237",
+        "K25801"
+      ],
+      "x": 144,
+      "y": 752,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n138",
+      "type": "ortholog",
+      "label": "K00234",
+      "kos": [
+        "K00234"
+      ],
+      "x": 190,
+      "y": 752,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n139",
+      "type": "ortholog",
+      "label": "K00235",
+      "kos": [
+        "K00235"
+      ],
+      "x": 236,
+      "y": 752,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n140",
+      "type": "ortholog",
+      "label": "K00241",
+      "kos": [
+        "K00241"
+      ],
+      "x": 98,
+      "y": 775,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n141",
+      "type": "ortholog",
+      "label": "K00242...",
+      "kos": [
+        "K00242",
+        "K18859",
+        "K18860"
+      ],
+      "x": 144,
+      "y": 775,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n142",
+      "type": "ortholog",
+      "label": "K00239",
+      "kos": [
+        "K00239"
+      ],
+      "x": 190,
+      "y": 775,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n143",
+      "type": "ortholog",
+      "label": "K00240",
+      "kos": [
+        "K00240"
+      ],
+      "x": 236,
+      "y": 775,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n144",
+      "type": "ortholog",
+      "label": "K00244...",
+      "kos": [
+        "K00244",
+        "K00233"
+      ],
+      "x": 190,
+      "y": 792,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n145",
+      "type": "ortholog",
+      "label": "K00245...",
+      "kos": [
+        "K00245",
+        "K25995"
+      ],
+      "x": 236,
+      "y": 792,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n146",
+      "type": "ortholog",
+      "label": "K00246...",
+      "kos": [
+        "K00246",
+        "K25996"
+      ],
+      "x": 282,
+      "y": 792,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n147",
+      "type": "ortholog",
+      "label": "K00247",
+      "kos": [
+        "K00247"
+      ],
+      "x": 328,
+      "y": 792,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n148",
+      "type": "ortholog",
+      "label": "K00420",
+      "kos": [
+        "K00420"
+      ],
+      "x": 833,
+      "y": 770,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n149",
+      "type": "ortholog",
+      "label": "K00419",
+      "kos": [
+        "K00419"
+      ],
+      "x": 787,
+      "y": 770,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n150",
+      "type": "ortholog",
+      "label": "K00418",
+      "kos": [
+        "K00418"
+      ],
+      "x": 741,
+      "y": 770,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n151",
+      "type": "ortholog",
+      "label": "K00417",
+      "kos": [
+        "K00417"
+      ],
+      "x": 695,
+      "y": 770,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n152",
+      "type": "ortholog",
+      "label": "K00416",
+      "kos": [
+        "K00416"
+      ],
+      "x": 649,
+      "y": 770,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n153",
+      "type": "ortholog",
+      "label": "K00415",
+      "kos": [
+        "K00415"
+      ],
+      "x": 603,
+      "y": 770,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n154",
+      "type": "ortholog",
+      "label": "K00414",
+      "kos": [
+        "K00414"
+      ],
+      "x": 557,
+      "y": 770,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n155",
+      "type": "ortholog",
+      "label": "K00410...",
+      "kos": [
+        "K00410",
+        "K00413",
+        "K03888",
+        "K03889"
+      ],
+      "x": 511,
+      "y": 753,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n156",
+      "type": "ortholog",
+      "label": "K00410...",
+      "kos": [
+        "K00410",
+        "K00412",
+        "K03887",
+        "K03891"
+      ],
+      "x": 465,
+      "y": 753,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n157",
+      "type": "ortholog",
+      "label": "K00411...",
+      "kos": [
+        "K00411",
+        "K03886",
+        "K03890"
+      ],
+      "x": 419,
+      "y": 753,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n158",
+      "type": "ortholog",
+      "label": "K00426",
+      "kos": [
+        "K00426"
+      ],
+      "x": 695,
+      "y": 904,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n159",
+      "type": "ortholog",
+      "label": "K00425",
+      "kos": [
+        "K00425"
+      ],
+      "x": 649,
+      "y": 904,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n160",
+      "type": "ortholog",
+      "label": "K00406",
+      "kos": [
+        "K00406"
+      ],
+      "x": 557,
+      "y": 904,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n161",
+      "type": "ortholog",
+      "label": "K00407",
+      "kos": [
+        "K00407"
+      ],
+      "x": 511,
+      "y": 904,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n162",
+      "type": "ortholog",
+      "label": "K00405...",
+      "kos": [
+        "K00405",
+        "K15862"
+      ],
+      "x": 465,
+      "y": 904,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n163",
+      "type": "ortholog",
+      "label": "K00404...",
+      "kos": [
+        "K00404",
+        "K15862"
+      ],
+      "x": 419,
+      "y": 904,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n164",
+      "type": "ortholog",
+      "label": "K02267",
+      "kos": [
+        "K02267"
+      ],
+      "x": 512,
+      "y": 837,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n165",
+      "type": "ortholog",
+      "label": "K02266",
+      "kos": [
+        "K02266"
+      ],
+      "x": 466,
+      "y": 837,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n166",
+      "type": "ortholog",
+      "label": "K02265",
+      "kos": [
+        "K02265"
+      ],
+      "x": 420,
+      "y": 837,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n167",
+      "type": "ortholog",
+      "label": "K02264",
+      "kos": [
+        "K02264"
+      ],
+      "x": 374,
+      "y": 837,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n168",
+      "type": "ortholog",
+      "label": "K02261",
+      "kos": [
+        "K02261"
+      ],
+      "x": 282,
+      "y": 837,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n169",
+      "type": "ortholog",
+      "label": "K02298",
+      "kos": [
+        "K02298"
+      ],
+      "x": 236,
+      "y": 860,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n170",
+      "type": "ortholog",
+      "label": "K02299",
+      "kos": [
+        "K02299"
+      ],
+      "x": 190,
+      "y": 860,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n171",
+      "type": "ortholog",
+      "label": "K02257",
+      "kos": [
+        "K02257"
+      ],
+      "x": 98,
+      "y": 860,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n172",
+      "type": "ortholog",
+      "label": "K02297",
+      "kos": [
+        "K02297"
+      ],
+      "x": 282,
+      "y": 860,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n173",
+      "type": "ortholog",
+      "label": "K02256",
+      "kos": [
+        "K02256"
+      ],
+      "x": 236,
+      "y": 837,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n174",
+      "type": "ortholog",
+      "label": "K02262",
+      "kos": [
+        "K02262"
+      ],
+      "x": 190,
+      "y": 837,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n175",
+      "type": "ortholog",
+      "label": "K02300",
+      "kos": [
+        "K02300"
+      ],
+      "x": 144,
+      "y": 860,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n176",
+      "type": "ortholog",
+      "label": "K02257",
+      "kos": [
+        "K02257"
+      ],
+      "x": 98,
+      "y": 837,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n177",
+      "type": "ortholog",
+      "label": "K02142",
+      "kos": [
+        "K02142"
+      ],
+      "x": 1094,
+      "y": 721,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n178",
+      "type": "ortholog",
+      "label": "K02112",
+      "kos": [
+        "K02112"
+      ],
+      "x": 1002,
+      "y": 605,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n179",
+      "type": "ortholog",
+      "label": "K02111",
+      "kos": [
+        "K02111"
+      ],
+      "x": 956,
+      "y": 605,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n180",
+      "type": "ortholog",
+      "label": "K02115",
+      "kos": [
+        "K02115"
+      ],
+      "x": 1048,
+      "y": 605,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n181",
+      "type": "ortholog",
+      "label": "K02113",
+      "kos": [
+        "K02113"
+      ],
+      "x": 1094,
+      "y": 605,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n182",
+      "type": "ortholog",
+      "label": "K02114",
+      "kos": [
+        "K02114"
+      ],
+      "x": 1140,
+      "y": 605,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n183",
+      "type": "ortholog",
+      "label": "K02110",
+      "kos": [
+        "K02110"
+      ],
+      "x": 1048,
+      "y": 622,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n184",
+      "type": "ortholog",
+      "label": "K02108",
+      "kos": [
+        "K02108"
+      ],
+      "x": 956,
+      "y": 622,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n185",
+      "type": "ortholog",
+      "label": "K02109",
+      "kos": [
+        "K02109"
+      ],
+      "x": 1002,
+      "y": 622,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n186",
+      "type": "ortholog",
+      "label": "K02133",
+      "kos": [
+        "K02133"
+      ],
+      "x": 1002,
+      "y": 687,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n187",
+      "type": "ortholog",
+      "label": "K02132",
+      "kos": [
+        "K02132"
+      ],
+      "x": 956,
+      "y": 687,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n188",
+      "type": "ortholog",
+      "label": "K02136",
+      "kos": [
+        "K02136"
+      ],
+      "x": 1048,
+      "y": 687,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n189",
+      "type": "ortholog",
+      "label": "K02137",
+      "kos": [
+        "K02137"
+      ],
+      "x": 956,
+      "y": 704,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n190",
+      "type": "ortholog",
+      "label": "K02134",
+      "kos": [
+        "K02134"
+      ],
+      "x": 1094,
+      "y": 687,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n191",
+      "type": "ortholog",
+      "label": "K02135",
+      "kos": [
+        "K02135"
+      ],
+      "x": 1140,
+      "y": 687,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n192",
+      "type": "ortholog",
+      "label": "K02128",
+      "kos": [
+        "K02128"
+      ],
+      "x": 1094,
+      "y": 704,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n193",
+      "type": "ortholog",
+      "label": "K02126",
+      "kos": [
+        "K02126"
+      ],
+      "x": 1002,
+      "y": 704,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n194",
+      "type": "ortholog",
+      "label": "K02127",
+      "kos": [
+        "K02127"
+      ],
+      "x": 1048,
+      "y": 704,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n195",
+      "type": "ortholog",
+      "label": "K02129...",
+      "kos": [
+        "K02129",
+        "K01549"
+      ],
+      "x": 1186,
+      "y": 704,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n196",
+      "type": "ortholog",
+      "label": "K02131...",
+      "kos": [
+        "K02131",
+        "K02141"
+      ],
+      "x": 1048,
+      "y": 721,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n197",
+      "type": "ortholog",
+      "label": "K02130...",
+      "kos": [
+        "K02130",
+        "K02139"
+      ],
+      "x": 956,
+      "y": 721,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n198",
+      "type": "ortholog",
+      "label": "K02125",
+      "kos": [
+        "K02125"
+      ],
+      "x": 1186,
+      "y": 721,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n199",
+      "type": "ortholog",
+      "label": "K02138",
+      "kos": [
+        "K02138"
+      ],
+      "x": 1140,
+      "y": 704,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n200",
+      "type": "ortholog",
+      "label": "K02143",
+      "kos": [
+        "K02143"
+      ],
+      "x": 1140,
+      "y": 721,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n201",
+      "type": "ortholog",
+      "label": "K02140",
+      "kos": [
+        "K02140"
+      ],
+      "x": 1002,
+      "y": 721,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n202",
+      "type": "ortholog",
+      "label": "K02117",
+      "kos": [
+        "K02117"
+      ],
+      "x": 956,
+      "y": 786,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n203",
+      "type": "ortholog",
+      "label": "K02118",
+      "kos": [
+        "K02118"
+      ],
+      "x": 1002,
+      "y": 786,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n204",
+      "type": "ortholog",
+      "label": "K02119",
+      "kos": [
+        "K02119"
+      ],
+      "x": 1048,
+      "y": 786,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n205",
+      "type": "ortholog",
+      "label": "K02120",
+      "kos": [
+        "K02120"
+      ],
+      "x": 1094,
+      "y": 786,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n206",
+      "type": "ortholog",
+      "label": "K02121",
+      "kos": [
+        "K02121"
+      ],
+      "x": 1140,
+      "y": 786,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n207",
+      "type": "ortholog",
+      "label": "K02122",
+      "kos": [
+        "K02122"
+      ],
+      "x": 1186,
+      "y": 786,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n208",
+      "type": "ortholog",
+      "label": "K02123",
+      "kos": [
+        "K02123"
+      ],
+      "x": 956,
+      "y": 803,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n209",
+      "type": "ortholog",
+      "label": "K02124",
+      "kos": [
+        "K02124"
+      ],
+      "x": 1002,
+      "y": 803,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n210",
+      "type": "ortholog",
+      "label": "K02145",
+      "kos": [
+        "K02145"
+      ],
+      "x": 956,
+      "y": 879,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n211",
+      "type": "ortholog",
+      "label": "K02147",
+      "kos": [
+        "K02147"
+      ],
+      "x": 1002,
+      "y": 879,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n212",
+      "type": "ortholog",
+      "label": "K02148",
+      "kos": [
+        "K02148"
+      ],
+      "x": 1048,
+      "y": 879,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n213",
+      "type": "ortholog",
+      "label": "K02149",
+      "kos": [
+        "K02149"
+      ],
+      "x": 1094,
+      "y": 879,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n214",
+      "type": "ortholog",
+      "label": "K02150",
+      "kos": [
+        "K02150"
+      ],
+      "x": 1140,
+      "y": 879,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n215",
+      "type": "ortholog",
+      "label": "K02151",
+      "kos": [
+        "K02151"
+      ],
+      "x": 1186,
+      "y": 879,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n216",
+      "type": "ortholog",
+      "label": "K02152",
+      "kos": [
+        "K02152"
+      ],
+      "x": 1232,
+      "y": 879,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n217",
+      "type": "ortholog",
+      "label": "K02144",
+      "kos": [
+        "K02144"
+      ],
+      "x": 1278,
+      "y": 879,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n218",
+      "type": "ortholog",
+      "label": "K02154",
+      "kos": [
+        "K02154"
+      ],
+      "x": 956,
+      "y": 896,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n219",
+      "type": "ortholog",
+      "label": "K02146",
+      "kos": [
+        "K02146"
+      ],
+      "x": 1048,
+      "y": 896,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n220",
+      "type": "ortholog",
+      "label": "K02153",
+      "kos": [
+        "K02153"
+      ],
+      "x": 1094,
+      "y": 896,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n221",
+      "type": "ortholog",
+      "label": "K03662",
+      "kos": [
+        "K03662"
+      ],
+      "x": 1140,
+      "y": 896,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n222",
+      "type": "ortholog",
+      "label": "K02155...",
+      "kos": [
+        "K02155",
+        "K03661"
+      ],
+      "x": 1002,
+      "y": 896,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n252",
+      "type": "ortholog",
+      "label": "K11351",
+      "kos": [
+        "K11351"
+      ],
+      "x": 557,
+      "y": 696,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n253",
+      "type": "ortholog",
+      "label": "K11352",
+      "kos": [
+        "K11352"
+      ],
+      "x": 649,
+      "y": 672,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n254",
+      "type": "ortholog",
+      "label": "K11353",
+      "kos": [
+        "K11353"
+      ],
+      "x": 695,
+      "y": 672,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n255",
+      "type": "ortholog",
+      "label": "K00234...",
+      "kos": [
+        "K00234",
+        "K00235",
+        "K00236",
+        "K00237",
+        "K25801",
+        "K00239",
+        "K00240",
+        "K00241",
+        "K00242",
+        "K18859",
+        "K18860",
+        "K00244",
+        "K00245",
+        "K00246",
+        "K00247",
+        "K00233",
+        "K25995",
+        "K25996"
+      ],
+      "x": 480,
+      "y": 386,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n256",
+      "type": "compound",
+      "label": "C00042",
+      "compound": "C00042",
+      "x": 439,
+      "y": 428,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n257",
+      "type": "ortholog",
+      "label": "K02107",
+      "kos": [
+        "K02107"
+      ],
+      "x": 1232,
+      "y": 786,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n258",
+      "type": "ortholog",
+      "label": "K00424...",
+      "kos": [
+        "K00424",
+        "K22501"
+      ],
+      "x": 741,
+      "y": 904,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n259",
+      "type": "ortholog",
+      "label": "K24010",
+      "kos": [
+        "K24010"
+      ],
+      "x": 282,
+      "y": 911,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n260",
+      "type": "ortholog",
+      "label": "K24009...",
+      "kos": [
+        "K24009",
+        "K24011"
+      ],
+      "x": 236,
+      "y": 911,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n261",
+      "type": "ortholog",
+      "label": "K24008...",
+      "kos": [
+        "K24008",
+        "K24011"
+      ],
+      "x": 190,
+      "y": 911,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n262",
+      "type": "ortholog",
+      "label": "K24007",
+      "kos": [
+        "K24007"
+      ],
+      "x": 144,
+      "y": 911,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n109",
+      "type": "ortholog",
+      "label": "K00330...",
+      "kos": [
+        "K00330",
+        "K00331",
+        "K00332",
+        "K00333",
+        "K00334",
+        "K00335",
+        "K00336",
+        "K00337",
+        "K00338",
+        "K00339",
+        "K00340",
+        "K00341",
+        "K00342",
+        "K00343",
+        "K05572",
+        "K05573",
+        "K05574",
+        "K05575",
+        "K05576",
+        "K05577",
+        "K05578",
+        "K05579",
+        "K05580",
+        "K05581",
+        "K05582",
+        "K05583",
+        "K05584",
+        "K05585",
+        "K05586",
+        "K05587",
+        "K05588",
+        "K03878",
+        "K03879",
+        "K03880",
+        "K03881",
+        "K03882",
+        "K03883",
+        "K03884",
+        "K03934",
+        "K03935",
+        "K03936",
+        "K03937",
+        "K03938",
+        "K03939",
+        "K03940",
+        "K03941",
+        "K03942",
+        "K03943",
+        "K03944",
+        "K03945",
+        "K03946",
+        "K03947",
+        "K03948",
+        "K03949",
+        "K03950",
+        "K03951",
+        "K03952",
+        "K03953",
+        "K03954",
+        "K03955",
+        "K03956",
+        "K11352",
+        "K11353",
+        "K03957",
+        "K03958",
+        "K03959",
+        "K03960",
+        "K03961",
+        "K03962",
+        "K03963",
+        "K03964",
+        "K03965",
+        "K03966",
+        "K11351",
+        "K03967",
+        "K03968",
+        "K13378",
+        "K13380",
+        "K15863"
+      ],
+      "x": 180,
+      "y": 468,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n274",
+      "type": "ortholog",
+      "label": "K22468",
+      "kos": [
+        "K22468"
+      ],
+      "x": 910,
+      "y": 493,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n275",
+      "type": "ortholog",
+      "label": "K08738",
+      "kos": [
+        "K08738"
+      ],
+      "x": 849,
+      "y": 904,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n277",
+      "type": "ortholog",
+      "label": "K03885",
+      "kos": [
+        "K03885"
+      ],
+      "x": 180,
+      "y": 487,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    }
+  ],
+  "edges": [],
+  "bbox": {
+    "minX": 0,
+    "minY": 0,
+    "maxX": 1301,
+    "maxY": 919.5
+  },
+  "koToEntries": {
+    "K02263": [
+      "n2",
+      "n111"
+    ],
+    "K03968": [
+      "n15",
+      "n109"
+    ],
+    "K03967": [
+      "n16",
+      "n109"
+    ],
+    "K03966": [
+      "n17",
+      "n109"
+    ],
+    "K03965": [
+      "n18",
+      "n109"
+    ],
+    "K03964": [
+      "n19",
+      "n109"
+    ],
+    "K03963": [
+      "n20",
+      "n109"
+    ],
+    "K03962": [
+      "n21",
+      "n109"
+    ],
+    "K03961": [
+      "n22",
+      "n109"
+    ],
+    "K03960": [
+      "n23",
+      "n109"
+    ],
+    "K03959": [
+      "n24",
+      "n109"
+    ],
+    "K03958": [
+      "n25",
+      "n109"
+    ],
+    "K03957": [
+      "n26",
+      "n109"
+    ],
+    "K03956": [
+      "n27",
+      "n109"
+    ],
+    "K03955": [
+      "n28",
+      "n109"
+    ],
+    "K03954": [
+      "n29",
+      "n109"
+    ],
+    "K03953": [
+      "n30",
+      "n109"
+    ],
+    "K03952": [
+      "n31",
+      "n109"
+    ],
+    "K03951": [
+      "n32",
+      "n109"
+    ],
+    "K03950": [
+      "n33",
+      "n109"
+    ],
+    "K03949": [
+      "n34",
+      "n109"
+    ],
+    "K03948": [
+      "n35",
+      "n109"
+    ],
+    "K03947": [
+      "n36",
+      "n109"
+    ],
+    "K03946": [
+      "n37",
+      "n109"
+    ],
+    "K03945": [
+      "n38",
+      "n109"
+    ],
+    "K03944": [
+      "n42",
+      "n109"
+    ],
+    "K03943": [
+      "n43",
+      "n109"
+    ],
+    "K03942": [
+      "n44",
+      "n109"
+    ],
+    "K03941": [
+      "n45",
+      "n109"
+    ],
+    "K03940": [
+      "n46",
+      "n109"
+    ],
+    "K03939": [
+      "n47",
+      "n109"
+    ],
+    "K03938": [
+      "n48",
+      "n109"
+    ],
+    "K03937": [
+      "n49",
+      "n109"
+    ],
+    "K03936": [
+      "n50",
+      "n109"
+    ],
+    "K03935": [
+      "n51",
+      "n109"
+    ],
+    "K03934": [
+      "n52",
+      "n109"
+    ],
+    "K05585": [
+      "n53",
+      "n109"
+    ],
+    "K05584": [
+      "n54",
+      "n109"
+    ],
+    "K05583": [
+      "n55",
+      "n109"
+    ],
+    "K05573": [
+      "n56",
+      "n109"
+    ],
+    "K05575": [
+      "n57",
+      "n109"
+    ],
+    "K05577": [
+      "n58",
+      "n109"
+    ],
+    "K05576": [
+      "n59",
+      "n109"
+    ],
+    "K05578": [
+      "n60",
+      "n109"
+    ],
+    "K05580": [
+      "n61",
+      "n109"
+    ],
+    "K05572": [
+      "n62",
+      "n109"
+    ],
+    "K05588": [
+      "n63",
+      "n109"
+    ],
+    "K05587": [
+      "n64",
+      "n109"
+    ],
+    "K05586": [
+      "n65",
+      "n109"
+    ],
+    "K05579": [
+      "n66",
+      "n109"
+    ],
+    "K05581": [
+      "n67",
+      "n109"
+    ],
+    "K05582": [
+      "n68",
+      "n109"
+    ],
+    "K05574": [
+      "n69",
+      "n109"
+    ],
+    "K00343": [
+      "n70",
+      "n109"
+    ],
+    "K00342": [
+      "n71",
+      "n109"
+    ],
+    "K15863": [
+      "n71",
+      "n72",
+      "n109"
+    ],
+    "K00341": [
+      "n72",
+      "n109"
+    ],
+    "K00340": [
+      "n73",
+      "n109"
+    ],
+    "K00339": [
+      "n74",
+      "n109"
+    ],
+    "K00338": [
+      "n75",
+      "n109"
+    ],
+    "K00337": [
+      "n76",
+      "n109"
+    ],
+    "K00336": [
+      "n77",
+      "n109"
+    ],
+    "K00335": [
+      "n78",
+      "n109"
+    ],
+    "K00334": [
+      "n79",
+      "n109"
+    ],
+    "K00333": [
+      "n80",
+      "n109"
+    ],
+    "K13378": [
+      "n80",
+      "n81",
+      "n109"
+    ],
+    "K13380": [
+      "n80",
+      "n81",
+      "n82",
+      "n109"
+    ],
+    "K00332": [
+      "n81",
+      "n109"
+    ],
+    "K00331": [
+      "n82",
+      "n109"
+    ],
+    "K00330": [
+      "n83",
+      "n109"
+    ],
+    "K03884": [
+      "n84",
+      "n109"
+    ],
+    "K03883": [
+      "n85",
+      "n109"
+    ],
+    "K03882": [
+      "n86",
+      "n109"
+    ],
+    "K03881": [
+      "n87",
+      "n109"
+    ],
+    "K03880": [
+      "n88",
+      "n109"
+    ],
+    "K03879": [
+      "n89",
+      "n109"
+    ],
+    "K03878": [
+      "n90",
+      "n109"
+    ],
+    "K02260": [
+      "n91"
+    ],
+    "K02259": [
+      "n92"
+    ],
+    "K02258": [
+      "n93"
+    ],
+    "K02273": [
+      "n95",
+      "n111"
+    ],
+    "K02272": [
+      "n96",
+      "n111"
+    ],
+    "K02271": [
+      "n97",
+      "n111"
+    ],
+    "K02269": [
+      "n98",
+      "n111"
+    ],
+    "K02270": [
+      "n98",
+      "n111"
+    ],
+    "K02268": [
+      "n99",
+      "n111"
+    ],
+    "K02826": [
+      "n100"
+    ],
+    "K02827": [
+      "n101"
+    ],
+    "K02828": [
+      "n102"
+    ],
+    "K02829": [
+      "n103"
+    ],
+    "K02275": [
+      "n104",
+      "n111"
+    ],
+    "K02274": [
+      "n105",
+      "n111"
+    ],
+    "K15408": [
+      "n105",
+      "n106",
+      "n111"
+    ],
+    "K02276": [
+      "n106",
+      "n111"
+    ],
+    "K02277": [
+      "n107",
+      "n111"
+    ],
+    "K27109": [
+      "n107",
+      "n111"
+    ],
+    "K00410": [
+      "n110",
+      "n155",
+      "n156"
+    ],
+    "K00411": [
+      "n110",
+      "n157"
+    ],
+    "K00412": [
+      "n110",
+      "n156"
+    ],
+    "K00413": [
+      "n110",
+      "n155"
+    ],
+    "K00414": [
+      "n110",
+      "n154"
+    ],
+    "K00415": [
+      "n110",
+      "n153"
+    ],
+    "K00416": [
+      "n110",
+      "n152"
+    ],
+    "K00417": [
+      "n110",
+      "n151"
+    ],
+    "K00418": [
+      "n110",
+      "n150"
+    ],
+    "K00419": [
+      "n110",
+      "n149"
+    ],
+    "K00420": [
+      "n110",
+      "n148"
+    ],
+    "K00404": [
+      "n111",
+      "n163"
+    ],
+    "K00405": [
+      "n111",
+      "n162"
+    ],
+    "K15862": [
+      "n111",
+      "n162",
+      "n163"
+    ],
+    "K00406": [
+      "n111",
+      "n160"
+    ],
+    "K00407": [
+      "n111",
+      "n161"
+    ],
+    "K02256": [
+      "n111",
+      "n173"
+    ],
+    "K02261": [
+      "n111",
+      "n168"
+    ],
+    "K02262": [
+      "n111",
+      "n174"
+    ],
+    "K02264": [
+      "n111",
+      "n167"
+    ],
+    "K02265": [
+      "n111",
+      "n166"
+    ],
+    "K02266": [
+      "n111",
+      "n165"
+    ],
+    "K02267": [
+      "n111",
+      "n164"
+    ],
+    "K02108": [
+      "n112",
+      "n184"
+    ],
+    "K02109": [
+      "n112",
+      "n185"
+    ],
+    "K02110": [
+      "n112",
+      "n183"
+    ],
+    "K02111": [
+      "n112",
+      "n179"
+    ],
+    "K02112": [
+      "n112",
+      "n178"
+    ],
+    "K02113": [
+      "n112",
+      "n181"
+    ],
+    "K02114": [
+      "n112",
+      "n182"
+    ],
+    "K02115": [
+      "n112",
+      "n180"
+    ],
+    "K02117": [
+      "n112",
+      "n202"
+    ],
+    "K02118": [
+      "n112",
+      "n203"
+    ],
+    "K02119": [
+      "n112",
+      "n204"
+    ],
+    "K02120": [
+      "n112",
+      "n205"
+    ],
+    "K02121": [
+      "n112",
+      "n206"
+    ],
+    "K02122": [
+      "n112",
+      "n207"
+    ],
+    "K02107": [
+      "n112",
+      "n257"
+    ],
+    "K02123": [
+      "n112",
+      "n208"
+    ],
+    "K02124": [
+      "n112",
+      "n209"
+    ],
+    "K02125": [
+      "n112",
+      "n198"
+    ],
+    "K02126": [
+      "n112",
+      "n193"
+    ],
+    "K02127": [
+      "n112",
+      "n194"
+    ],
+    "K02128": [
+      "n112",
+      "n192"
+    ],
+    "K02129": [
+      "n112",
+      "n195"
+    ],
+    "K02130": [
+      "n112",
+      "n197"
+    ],
+    "K02131": [
+      "n112",
+      "n196"
+    ],
+    "K02132": [
+      "n112",
+      "n187"
+    ],
+    "K02133": [
+      "n112",
+      "n186"
+    ],
+    "K02134": [
+      "n112",
+      "n190"
+    ],
+    "K02135": [
+      "n112",
+      "n191"
+    ],
+    "K02136": [
+      "n112",
+      "n188"
+    ],
+    "K02137": [
+      "n112",
+      "n189"
+    ],
+    "K02138": [
+      "n112",
+      "n199"
+    ],
+    "K02139": [
+      "n112",
+      "n197"
+    ],
+    "K02140": [
+      "n112",
+      "n201"
+    ],
+    "K02141": [
+      "n112",
+      "n196"
+    ],
+    "K02142": [
+      "n112",
+      "n177"
+    ],
+    "K02143": [
+      "n112",
+      "n200"
+    ],
+    "K02144": [
+      "n112",
+      "n217"
+    ],
+    "K02145": [
+      "n112",
+      "n210"
+    ],
+    "K02146": [
+      "n112",
+      "n219"
+    ],
+    "K02147": [
+      "n112",
+      "n211"
+    ],
+    "K02148": [
+      "n112",
+      "n212"
+    ],
+    "K02149": [
+      "n112",
+      "n213"
+    ],
+    "K02150": [
+      "n112",
+      "n214"
+    ],
+    "K02151": [
+      "n112",
+      "n215"
+    ],
+    "K02152": [
+      "n112",
+      "n216"
+    ],
+    "K02153": [
+      "n112",
+      "n220"
+    ],
+    "K02154": [
+      "n112",
+      "n218"
+    ],
+    "K02155": [
+      "n112",
+      "n222"
+    ],
+    "K03661": [
+      "n112",
+      "n222"
+    ],
+    "K03662": [
+      "n112",
+      "n221"
+    ],
+    "K01542": [
+      "n113"
+    ],
+    "K01543": [
+      "n113"
+    ],
+    "K01544": [
+      "n113"
+    ],
+    "K01535": [
+      "n114"
+    ],
+    "K01507": [
+      "n115"
+    ],
+    "K15986": [
+      "n115"
+    ],
+    "K11725": [
+      "n115"
+    ],
+    "K11726": [
+      "n115"
+    ],
+    "K06019": [
+      "n115"
+    ],
+    "K00937": [
+      "n116"
+    ],
+    "K00236": [
+      "n136",
+      "n255"
+    ],
+    "K00237": [
+      "n137",
+      "n255"
+    ],
+    "K25801": [
+      "n137",
+      "n255"
+    ],
+    "K00234": [
+      "n138",
+      "n255"
+    ],
+    "K00235": [
+      "n139",
+      "n255"
+    ],
+    "K00241": [
+      "n140",
+      "n255"
+    ],
+    "K00242": [
+      "n141",
+      "n255"
+    ],
+    "K18859": [
+      "n141",
+      "n255"
+    ],
+    "K18860": [
+      "n141",
+      "n255"
+    ],
+    "K00239": [
+      "n142",
+      "n255"
+    ],
+    "K00240": [
+      "n143",
+      "n255"
+    ],
+    "K00244": [
+      "n144",
+      "n255"
+    ],
+    "K00233": [
+      "n144",
+      "n255"
+    ],
+    "K00245": [
+      "n145",
+      "n255"
+    ],
+    "K25995": [
+      "n145",
+      "n255"
+    ],
+    "K00246": [
+      "n146",
+      "n255"
+    ],
+    "K25996": [
+      "n146",
+      "n255"
+    ],
+    "K00247": [
+      "n147",
+      "n255"
+    ],
+    "K03888": [
+      "n155"
+    ],
+    "K03889": [
+      "n155"
+    ],
+    "K03887": [
+      "n156"
+    ],
+    "K03891": [
+      "n156"
+    ],
+    "K03886": [
+      "n157"
+    ],
+    "K03890": [
+      "n157"
+    ],
+    "K00426": [
+      "n158"
+    ],
+    "K00425": [
+      "n159"
+    ],
+    "K02298": [
+      "n169"
+    ],
+    "K02299": [
+      "n170"
+    ],
+    "K02257": [
+      "n171",
+      "n176"
+    ],
+    "K02297": [
+      "n172"
+    ],
+    "K02300": [
+      "n175"
+    ],
+    "K01549": [
+      "n195"
+    ],
+    "K11351": [
+      "n252",
+      "n109"
+    ],
+    "K11352": [
+      "n253",
+      "n109"
+    ],
+    "K11353": [
+      "n254",
+      "n109"
+    ],
+    "K00424": [
+      "n258"
+    ],
+    "K22501": [
+      "n258"
+    ],
+    "K24010": [
+      "n259"
+    ],
+    "K24009": [
+      "n260"
+    ],
+    "K24011": [
+      "n260",
+      "n261"
+    ],
+    "K24008": [
+      "n261"
+    ],
+    "K24007": [
+      "n262"
+    ],
+    "K22468": [
+      "n274"
+    ],
+    "K08738": [
+      "n275"
+    ],
+    "K03885": [
+      "n277"
+    ]
+  }
+}

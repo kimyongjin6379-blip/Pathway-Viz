@@ -1,0 +1,3530 @@
+{
+  "id": "ko00260",
+  "title": "Glycine, serine and threonine metabolism",
+  "category": "Amino acid",
+  "image": "https://www.kegg.jp/kegg/pathway/ko/ko00260.png",
+  "nodes": [
+    {
+      "id": "n56",
+      "type": "ortholog",
+      "label": "K17755",
+      "kos": [
+        "K17755"
+      ],
+      "x": 126,
+      "y": 510,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n57",
+      "type": "ortholog",
+      "label": "K12235",
+      "kos": [
+        "K12235"
+      ],
+      "x": 708,
+      "y": 222,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n58",
+      "type": "compound",
+      "label": "C16432",
+      "compound": "C16432",
+      "x": 1099,
+      "y": 970,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n59",
+      "type": "ortholog",
+      "label": "K10674",
+      "kos": [
+        "K10674"
+      ],
+      "x": 1043,
+      "y": 970,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n60",
+      "type": "ortholog",
+      "label": "K00499",
+      "kos": [
+        "K00499"
+      ],
+      "x": 76,
+      "y": 410,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n61",
+      "type": "compound",
+      "label": "C06231",
+      "compound": "C06231",
+      "x": 998,
+      "y": 970,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n62",
+      "type": "compound",
+      "label": "C06442",
+      "compound": "C06442",
+      "x": 881,
+      "y": 970,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n63",
+      "type": "compound",
+      "label": "C03283",
+      "compound": "C03283",
+      "x": 754,
+      "y": 970,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n64",
+      "type": "ortholog",
+      "label": "K06720",
+      "kos": [
+        "K06720"
+      ],
+      "x": 935,
+      "y": 971,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n65",
+      "type": "ortholog",
+      "label": "K06718",
+      "kos": [
+        "K06718"
+      ],
+      "x": 812,
+      "y": 971,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n66",
+      "type": "ortholog",
+      "label": "K00836",
+      "kos": [
+        "K00836"
+      ],
+      "x": 683,
+      "y": 970,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n67",
+      "type": "ortholog",
+      "label": "K17755",
+      "kos": [
+        "K17755"
+      ],
+      "x": 76,
+      "y": 429,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n68",
+      "type": "ortholog",
+      "label": "K00108",
+      "kos": [
+        "K00108"
+      ],
+      "x": 126,
+      "y": 410,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n70",
+      "type": "ortholog",
+      "label": "K00130...",
+      "kos": [
+        "K00130",
+        "K14085"
+      ],
+      "x": 76,
+      "y": 510,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n71",
+      "type": "ortholog",
+      "label": "K15918",
+      "kos": [
+        "K15918"
+      ],
+      "x": 306,
+      "y": 187,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n72",
+      "type": "map",
+      "label": "Alanine, aspartate and glutamate metabolism",
+      "x": 193,
+      "y": 970,
+      "w": 143,
+      "h": 34,
+      "bgcolor": "#FFFFFF",
+      "shape": "roundrectangle"
+    },
+    {
+      "id": "n73",
+      "type": "map",
+      "label": "Cysteine and methionine metabolism",
+      "x": 336,
+      "y": 430,
+      "w": 133,
+      "h": 34,
+      "bgcolor": "#FFFFFF",
+      "shape": "roundrectangle"
+    },
+    {
+      "id": "n74",
+      "type": "ortholog",
+      "label": "K00544",
+      "kos": [
+        "K00544"
+      ],
+      "x": 168,
+      "y": 558,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n75",
+      "type": "map",
+      "label": "Purine metabolism",
+      "x": 470,
+      "y": 686,
+      "w": 109,
+      "h": 25,
+      "bgcolor": "#FFFFFF",
+      "shape": "roundrectangle"
+    },
+    {
+      "id": "n76",
+      "type": "ortholog",
+      "label": "K00830",
+      "kos": [
+        "K00830"
+      ],
+      "x": 581,
+      "y": 384,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n77",
+      "type": "ortholog",
+      "label": "K00830...",
+      "kos": [
+        "K00830",
+        "K13290"
+      ],
+      "x": 276,
+      "y": 301,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n78",
+      "type": "map",
+      "label": "Valine, leucine and isoleucine biosynthesis",
+      "x": 291,
+      "y": 790,
+      "w": 131,
+      "h": 34,
+      "bgcolor": "#FFFFFF",
+      "shape": "roundrectangle"
+    },
+    {
+      "id": "n79",
+      "type": "ortholog",
+      "label": "K00542",
+      "kos": [
+        "K00542"
+      ],
+      "x": 455,
+      "y": 484,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n80",
+      "type": "ortholog",
+      "label": "K00058",
+      "kos": [
+        "K00058"
+      ],
+      "x": 426,
+      "y": 192,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n81",
+      "type": "ortholog",
+      "label": "K00018...",
+      "kos": [
+        "K00018",
+        "K15893"
+      ],
+      "x": 139,
+      "y": 182,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n82",
+      "type": "ortholog",
+      "label": "K00315",
+      "kos": [
+        "K00315"
+      ],
+      "x": 327,
+      "y": 577,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n83",
+      "type": "ortholog",
+      "label": "K01697...",
+      "kos": [
+        "K01697",
+        "K10150"
+      ],
+      "x": 480,
+      "y": 326,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n84",
+      "type": "ortholog",
+      "label": "K01758...",
+      "kos": [
+        "K01758",
+        "K17217"
+      ],
+      "x": 480,
+      "y": 396,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n85",
+      "type": "ortholog",
+      "label": "K00613",
+      "kos": [
+        "K00613"
+      ],
+      "x": 539,
+      "y": 482,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n86",
+      "type": "ortholog",
+      "label": "K00928...",
+      "kos": [
+        "K00928",
+        "K12524",
+        "K12525",
+        "K12526"
+      ],
+      "x": 408,
+      "y": 971,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n87",
+      "type": "map",
+      "label": "Glyoxylate and dicarboxylate metabolism",
+      "x": 82,
+      "y": 131,
+      "w": 80,
+      "h": 34,
+      "bgcolor": "#FFFFFF",
+      "shape": "roundrectangle"
+    },
+    {
+      "id": "n88",
+      "type": "ortholog",
+      "label": "K00831...",
+      "kos": [
+        "K00831",
+        "K28205"
+      ],
+      "x": 552,
+      "y": 193,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n89",
+      "type": "ortholog",
+      "label": "K00306...",
+      "kos": [
+        "K00306",
+        "K00301",
+        "K00302",
+        "K00303",
+        "K00304",
+        "K00305"
+      ],
+      "x": 486,
+      "y": 566,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n90",
+      "type": "ortholog",
+      "label": "K00314",
+      "kos": [
+        "K00314"
+      ],
+      "x": 486,
+      "y": 587,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n91",
+      "type": "ortholog",
+      "label": "K01079...",
+      "kos": [
+        "K01079",
+        "K02203",
+        "K22305",
+        "K25528"
+      ],
+      "x": 615,
+      "y": 218,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n92",
+      "type": "ortholog",
+      "label": "K00600",
+      "kos": [
+        "K00600"
+      ],
+      "x": 611,
+      "y": 426,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n93",
+      "type": "ortholog",
+      "label": "K17989...",
+      "kos": [
+        "K17989",
+        "K01754"
+      ],
+      "x": 560,
+      "y": 790,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n94",
+      "type": "ortholog",
+      "label": "K01620",
+      "kos": [
+        "K01620"
+      ],
+      "x": 593,
+      "y": 751,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n95",
+      "type": "map",
+      "label": "Cysteine and methionine metabolism",
+      "x": 488,
+      "y": 905,
+      "w": 133,
+      "h": 34,
+      "bgcolor": "#FFFFFF",
+      "shape": "roundrectangle"
+    },
+    {
+      "id": "n96",
+      "type": "ortholog",
+      "label": "K00273",
+      "kos": [
+        "K00273"
+      ],
+      "x": 659,
+      "y": 493,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n97",
+      "type": "ortholog",
+      "label": "K01733",
+      "kos": [
+        "K01733"
+      ],
+      "x": 618,
+      "y": 825,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n98",
+      "type": "ortholog",
+      "label": "K14272",
+      "kos": [
+        "K14272"
+      ],
+      "x": 691,
+      "y": 529,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n99",
+      "type": "ortholog",
+      "label": "K15789...",
+      "kos": [
+        "K15789",
+        "K00060"
+      ],
+      "x": 745,
+      "y": 762,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n100",
+      "type": "map",
+      "label": "Sphingolipid metabolism",
+      "x": 418,
+      "y": 269,
+      "w": 141,
+      "h": 25,
+      "bgcolor": "#FFFFFF",
+      "shape": "roundrectangle"
+    },
+    {
+      "id": "n101",
+      "type": "map",
+      "label": "Methane metabolism",
+      "x": 430,
+      "y": 239,
+      "w": 119,
+      "h": 25,
+      "bgcolor": "#FFFFFF",
+      "shape": "roundrectangle"
+    },
+    {
+      "id": "n102",
+      "type": "ortholog",
+      "label": "K00639",
+      "kos": [
+        "K00639"
+      ],
+      "x": 681,
+      "y": 719,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n103",
+      "type": "ortholog",
+      "label": "K00133",
+      "kos": [
+        "K00133"
+      ],
+      "x": 546,
+      "y": 971,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n104",
+      "type": "ortholog",
+      "label": "K25316...",
+      "kos": [
+        "K25316",
+        "K25317"
+      ],
+      "x": 708,
+      "y": 243,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n105",
+      "type": "ortholog",
+      "label": "K17989...",
+      "kos": [
+        "K17989",
+        "K01752"
+      ],
+      "x": 708,
+      "y": 284,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n106",
+      "type": "map",
+      "label": "Lysine biosynthesis",
+      "x": 618,
+      "y": 1064,
+      "w": 80,
+      "h": 34,
+      "bgcolor": "#FFFFFF",
+      "shape": "roundrectangle"
+    },
+    {
+      "id": "n107",
+      "type": "map",
+      "label": "Cyanoamino acid metabolism",
+      "x": 795,
+      "y": 387,
+      "w": 167,
+      "h": 25,
+      "bgcolor": "#FFFFFF",
+      "shape": "roundrectangle"
+    },
+    {
+      "id": "n108",
+      "type": "map",
+      "label": "Sulfur metabolism",
+      "x": 765,
+      "y": 359,
+      "w": 108,
+      "h": 25,
+      "bgcolor": "#FFFFFF",
+      "shape": "roundrectangle"
+    },
+    {
+      "id": "n109",
+      "type": "ortholog",
+      "label": "K00872...",
+      "kos": [
+        "K00872",
+        "K02204",
+        "K02203"
+      ],
+      "x": 618,
+      "y": 883,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n110",
+      "type": "map",
+      "label": "Glyoxylate and dicarboxylate metabolism",
+      "x": 798,
+      "y": 481,
+      "w": 75,
+      "h": 34,
+      "bgcolor": "#FFFFFF",
+      "shape": "roundrectangle"
+    },
+    {
+      "id": "n111",
+      "type": "ortholog",
+      "label": "K00281...",
+      "kos": [
+        "K00281",
+        "K00282",
+        "K00283"
+      ],
+      "x": 785,
+      "y": 577,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n112",
+      "type": "ortholog",
+      "label": "K00643",
+      "kos": [
+        "K00643"
+      ],
+      "x": 744,
+      "y": 625,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n113",
+      "type": "ortholog",
+      "label": "K00003...",
+      "kos": [
+        "K00003",
+        "K12524",
+        "K12525"
+      ],
+      "x": 618,
+      "y": 939,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n114",
+      "type": "ortholog",
+      "label": "K20498...",
+      "kos": [
+        "K20498",
+        "K01753"
+      ],
+      "x": 807,
+      "y": 265,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n115",
+      "type": "ortholog",
+      "label": "K00274",
+      "kos": [
+        "K00274"
+      ],
+      "x": 837,
+      "y": 755,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n116",
+      "type": "ortholog",
+      "label": "K15919...",
+      "kos": [
+        "K15919",
+        "K00049",
+        "K12972",
+        "K00090",
+        "K22982"
+      ],
+      "x": 139,
+      "y": 203,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n117",
+      "type": "ortholog",
+      "label": "K00276",
+      "kos": [
+        "K00276"
+      ],
+      "x": 887,
+      "y": 755,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n119",
+      "type": "map",
+      "label": "Pyruvate metabolism",
+      "x": 963,
+      "y": 295,
+      "w": 115,
+      "h": 25,
+      "bgcolor": "#FFFFFF",
+      "shape": "roundrectangle"
+    },
+    {
+      "id": "n120",
+      "type": "ortholog",
+      "label": "K00605",
+      "kos": [
+        "K00605"
+      ],
+      "x": 904,
+      "y": 515,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n122",
+      "type": "map",
+      "label": "Porphyrin metabolism",
+      "x": 958,
+      "y": 624,
+      "w": 81,
+      "h": 34,
+      "bgcolor": "#FFFFFF",
+      "shape": "roundrectangle"
+    },
+    {
+      "id": "n123",
+      "type": "ortholog",
+      "label": "K00382",
+      "kos": [
+        "K00382"
+      ],
+      "x": 1040,
+      "y": 539,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n125",
+      "type": "ortholog",
+      "label": "K00552",
+      "kos": [
+        "K00552"
+      ],
+      "x": 508,
+      "y": 622,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n126",
+      "type": "ortholog",
+      "label": "K17989...",
+      "kos": [
+        "K17989",
+        "K01754"
+      ],
+      "x": 708,
+      "y": 305,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n128",
+      "type": "compound",
+      "label": "C02972",
+      "compound": "C02972",
+      "x": 1039,
+      "y": 482,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n129",
+      "type": "compound",
+      "label": "C02051",
+      "compound": "C02051",
+      "x": 1039,
+      "y": 599,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n130",
+      "type": "compound",
+      "label": "C00258",
+      "compound": "C00258",
+      "x": 204,
+      "y": 192,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n131",
+      "type": "compound",
+      "label": "C00114",
+      "compound": "C00114",
+      "x": 101,
+      "y": 369,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n132",
+      "type": "compound",
+      "label": "C00576",
+      "compound": "C00576",
+      "x": 101,
+      "y": 474,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n133",
+      "type": "compound",
+      "label": "C00719",
+      "compound": "C00719",
+      "x": 101,
+      "y": 576,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n134",
+      "type": "compound",
+      "label": "C00197",
+      "compound": "C00197",
+      "x": 360,
+      "y": 191,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n135",
+      "type": "compound",
+      "label": "C00300",
+      "compound": "C00300",
+      "x": 404,
+      "y": 482,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n136",
+      "type": "compound",
+      "label": "C01026",
+      "compound": "C01026",
+      "x": 252,
+      "y": 576,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n138",
+      "type": "ortholog",
+      "label": "K01620",
+      "kos": [
+        "K01620"
+      ],
+      "x": 681,
+      "y": 644,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n139",
+      "type": "compound",
+      "label": "C05519",
+      "compound": "C05519",
+      "x": 745,
+      "y": 654,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n140",
+      "type": "compound",
+      "label": "C00581",
+      "compound": "C00581",
+      "x": 493,
+      "y": 482,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n141",
+      "type": "compound",
+      "label": "C00049",
+      "compound": "C00049",
+      "x": 341,
+      "y": 970,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n142",
+      "type": "compound",
+      "label": "C03232",
+      "compound": "C03232",
+      "x": 484,
+      "y": 192,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n143",
+      "type": "compound",
+      "label": "C02291",
+      "compound": "C02291",
+      "x": 480,
+      "y": 359,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n144",
+      "type": "compound",
+      "label": "C00097",
+      "compound": "C00097",
+      "x": 480,
+      "y": 430,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n146",
+      "type": "compound",
+      "label": "C01005",
+      "compound": "C01005",
+      "x": 615,
+      "y": 192,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n147",
+      "type": "compound",
+      "label": "C00037",
+      "compound": "C00037",
+      "x": 615,
+      "y": 575,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n148",
+      "type": "compound",
+      "label": "C00188",
+      "compound": "C00188",
+      "x": 618,
+      "y": 789,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n149",
+      "type": "compound",
+      "label": "C00109",
+      "compound": "C00109",
+      "x": 486,
+      "y": 789,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n150",
+      "type": "compound",
+      "label": "C03082",
+      "compound": "C03082",
+      "x": 477,
+      "y": 970,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n151",
+      "type": "compound",
+      "label": "C00065",
+      "compound": "C00065",
+      "x": 615,
+      "y": 294,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n152",
+      "type": "compound",
+      "label": "C00048",
+      "compound": "C00048",
+      "x": 716,
+      "y": 482,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n153",
+      "type": "compound",
+      "label": "C01102",
+      "compound": "C01102",
+      "x": 618,
+      "y": 849,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n154",
+      "type": "compound",
+      "label": "C03508",
+      "compound": "C03508",
+      "x": 745,
+      "y": 718,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n155",
+      "type": "compound",
+      "label": "C00263",
+      "compound": "C00263",
+      "x": 618,
+      "y": 905,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n156",
+      "type": "compound",
+      "label": "C00441",
+      "compound": "C00441",
+      "x": 618,
+      "y": 970,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n157",
+      "type": "compound",
+      "label": "C00740",
+      "compound": "C00740",
+      "x": 807,
+      "y": 232,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n158",
+      "type": "compound",
+      "label": "C00022",
+      "compound": "C00022",
+      "x": 807,
+      "y": 294,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n159",
+      "type": "compound",
+      "label": "C00011",
+      "compound": "C00011",
+      "x": 834,
+      "y": 526,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n160",
+      "type": "compound",
+      "label": "C00430",
+      "compound": "C00430",
+      "x": 845,
+      "y": 624,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n161",
+      "type": "compound",
+      "label": "C00168",
+      "compound": "C00168",
+      "x": 80,
+      "y": 192,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n162",
+      "type": "compound",
+      "label": "C00014",
+      "compound": "C00014",
+      "x": 873,
+      "y": 482,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n163",
+      "type": "compound",
+      "label": "C00101",
+      "compound": "C00101",
+      "x": 873,
+      "y": 546,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n165",
+      "type": "compound",
+      "label": "C01888",
+      "compound": "C01888",
+      "x": 862,
+      "y": 718,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n166",
+      "type": "compound",
+      "label": "C00546",
+      "compound": "C00546",
+      "x": 862,
+      "y": 789,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n167",
+      "type": "compound",
+      "label": "C00143",
+      "compound": "C00143",
+      "x": 904,
+      "y": 445,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n168",
+      "type": "compound",
+      "label": "C01242",
+      "compound": "C01242",
+      "x": 904,
+      "y": 576,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n169",
+      "type": "compound",
+      "label": "C03194",
+      "compound": "C03194",
+      "x": 958,
+      "y": 718,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n186",
+      "type": "ortholog",
+      "label": "K11440",
+      "kos": [
+        "K11440"
+      ],
+      "x": 126,
+      "y": 429,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n190",
+      "type": "map",
+      "label": "Glycerophospholipid metabolism",
+      "x": 224,
+      "y": 369,
+      "w": 118,
+      "h": 34,
+      "bgcolor": "#FFFFFF",
+      "shape": "roundrectangle"
+    },
+    {
+      "id": "n192",
+      "type": "ortholog",
+      "label": "K08688",
+      "kos": [
+        "K08688"
+      ],
+      "x": 404,
+      "y": 513,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n193",
+      "type": "map",
+      "label": "Arginine and proline metabolism",
+      "x": 275,
+      "y": 482,
+      "w": 118,
+      "h": 34,
+      "bgcolor": "#FFFFFF",
+      "shape": "roundrectangle"
+    },
+    {
+      "id": "n195",
+      "type": "ortholog",
+      "label": "K17103...",
+      "kos": [
+        "K17103",
+        "K00998"
+      ],
+      "x": 377,
+      "y": 327,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n196",
+      "type": "compound",
+      "label": "C02737",
+      "compound": "C02737",
+      "x": 377,
+      "y": 369,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n198",
+      "type": "compound",
+      "label": "C00078",
+      "compound": "C00078",
+      "x": 769,
+      "y": 336,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n199",
+      "type": "ortholog",
+      "label": "K01695...",
+      "kos": [
+        "K01695",
+        "K01696",
+        "K06001",
+        "K01694"
+      ],
+      "x": 674,
+      "y": 337,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n201",
+      "type": "map",
+      "label": "Pyruvate metabolism",
+      "x": 910,
+      "y": 336,
+      "w": 135,
+      "h": 25,
+      "bgcolor": "#FFFFFF",
+      "shape": "roundrectangle"
+    },
+    {
+      "id": "n202",
+      "type": "ortholog",
+      "label": "K00830",
+      "kos": [
+        "K00830"
+      ],
+      "x": 276,
+      "y": 280,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n203",
+      "type": "ortholog",
+      "label": "K01697...",
+      "kos": [
+        "K01697",
+        "K10150"
+      ],
+      "x": 532,
+      "y": 361,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n204",
+      "type": "map",
+      "label": "TITLE:Glycine, serine and threonine metabolism",
+      "x": 226,
+      "y": 58,
+      "w": 372,
+      "h": 25,
+      "bgcolor": "#FFFFFF",
+      "shape": "roundrectangle"
+    },
+    {
+      "id": "n205",
+      "type": "map",
+      "label": "Citrate cycle (TCA cycle)",
+      "x": 942,
+      "y": 265,
+      "w": 75,
+      "h": 25,
+      "bgcolor": "#FFFFFF",
+      "shape": "roundrectangle"
+    },
+    {
+      "id": "n207",
+      "type": "ortholog",
+      "label": "K00827...",
+      "kos": [
+        "K00827",
+        "K00830",
+        "K14272"
+      ],
+      "x": 741,
+      "y": 529,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n209",
+      "type": "compound",
+      "label": "C00986",
+      "compound": "C00986",
+      "x": 754,
+      "y": 887,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n210",
+      "type": "ortholog",
+      "label": "K13745",
+      "kos": [
+        "K13745"
+      ],
+      "x": 755,
+      "y": 925,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n212",
+      "type": "map",
+      "label": "Arginine and proline metabolism",
+      "x": 890,
+      "y": 887,
+      "w": 118,
+      "h": 34,
+      "bgcolor": "#FFFFFF",
+      "shape": "roundrectangle"
+    },
+    {
+      "id": "n214",
+      "type": "compound",
+      "label": "C00631",
+      "compound": "C00631",
+      "x": 204,
+      "y": 135,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n216",
+      "type": "ortholog",
+      "label": "K00865...",
+      "kos": [
+        "K00865",
+        "K11529"
+      ],
+      "x": 204,
+      "y": 169,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n217",
+      "type": "ortholog",
+      "label": "K01834...",
+      "kos": [
+        "K01834",
+        "K15634",
+        "K01837"
+      ],
+      "x": 277,
+      "y": 125,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n219",
+      "type": "ortholog",
+      "label": "K15783",
+      "kos": [
+        "K15783"
+      ],
+      "x": 935,
+      "y": 1017,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n220",
+      "type": "compound",
+      "label": "C19929",
+      "compound": "C19929",
+      "x": 881,
+      "y": 1016,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n222",
+      "type": "ortholog",
+      "label": "K15784",
+      "kos": [
+        "K15784"
+      ],
+      "x": 812,
+      "y": 1017,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n224",
+      "type": "ortholog",
+      "label": "K15785",
+      "kos": [
+        "K15785"
+      ],
+      "x": 683,
+      "y": 1017,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n226",
+      "type": "ortholog",
+      "label": "K15786",
+      "kos": [
+        "K15786"
+      ],
+      "x": 476,
+      "y": 1017,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n227",
+      "type": "ortholog",
+      "label": "K15633...",
+      "kos": [
+        "K15633",
+        "K15635"
+      ],
+      "x": 277,
+      "y": 146,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n228",
+      "type": "ortholog",
+      "label": "K02437",
+      "kos": [
+        "K02437"
+      ],
+      "x": 973,
+      "y": 526,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n231",
+      "type": "ortholog",
+      "label": "K18896...",
+      "kos": [
+        "K18896",
+        "K24071"
+      ],
+      "x": 405,
+      "y": 638,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n232",
+      "type": "ortholog",
+      "label": "K18897...",
+      "kos": [
+        "K18897",
+        "K24071"
+      ],
+      "x": 249,
+      "y": 539,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n234",
+      "type": "ortholog",
+      "label": "K13042",
+      "kos": [
+        "K13042"
+      ],
+      "x": 168,
+      "y": 638,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n236",
+      "type": "ortholog",
+      "label": "K16066",
+      "kos": [
+        "K16066"
+      ],
+      "x": 745,
+      "y": 683,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n237",
+      "type": "map",
+      "label": "Propanoate metabolism",
+      "x": 289,
+      "y": 825,
+      "w": 127,
+      "h": 25,
+      "bgcolor": "#FFFFFF",
+      "shape": "roundrectangle"
+    },
+    {
+      "id": "n241",
+      "type": "ortholog",
+      "label": "K20801",
+      "kos": [
+        "K20801"
+      ],
+      "x": 681,
+      "y": 665,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n242",
+      "type": "ortholog",
+      "label": "K00309",
+      "kos": [
+        "K00309"
+      ],
+      "x": 327,
+      "y": 558,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n243",
+      "type": "ortholog",
+      "label": "K25220",
+      "kos": [
+        "K25220"
+      ],
+      "x": 168,
+      "y": 577,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n245",
+      "type": "map",
+      "label": "D-Amino acid metabolism",
+      "x": 975,
+      "y": 234,
+      "w": 142,
+      "h": 25,
+      "bgcolor": "#FFFFFF",
+      "shape": "roundrectangle"
+    },
+    {
+      "id": "n246",
+      "type": "ortholog",
+      "label": "K00302...",
+      "kos": [
+        "K00302",
+        "K00303",
+        "K00304",
+        "K00305"
+      ],
+      "x": 534,
+      "y": 566,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n247",
+      "type": "ortholog",
+      "label": "K00479...",
+      "kos": [
+        "K00479",
+        "K21832"
+      ],
+      "x": 168,
+      "y": 596,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n248",
+      "type": "ortholog",
+      "label": "K21833...",
+      "kos": [
+        "K21833",
+        "K21834",
+        "K25960",
+        "K25961"
+      ],
+      "x": 327,
+      "y": 596,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n249",
+      "type": "compound",
+      "label": "C00213",
+      "compound": "C00213",
+      "x": 404,
+      "y": 575,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n250",
+      "type": "ortholog",
+      "label": "K21833...",
+      "kos": [
+        "K21833",
+        "K21834",
+        "K25960",
+        "K25961"
+      ],
+      "x": 534,
+      "y": 587,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n252",
+      "type": "compound",
+      "label": "C00101",
+      "compound": "C00101",
+      "x": 663,
+      "y": 404,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n254",
+      "type": "compound",
+      "label": "C23135",
+      "compound": "C23135",
+      "x": 881,
+      "y": 1059,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n256",
+      "type": "ortholog",
+      "label": "K15783",
+      "kos": [
+        "K15783"
+      ],
+      "x": 935,
+      "y": 1060,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n257",
+      "type": "ortholog",
+      "label": "K15784",
+      "kos": [
+        "K15784"
+      ],
+      "x": 812,
+      "y": 1060,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n258",
+      "type": "compound",
+      "label": "C23136",
+      "compound": "C23136",
+      "x": 754,
+      "y": 1059,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e0",
+      "source": "n132",
+      "target": "n56",
+      "reactionId": "rn:R08211",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e1",
+      "source": "n56",
+      "target": "n133",
+      "reactionId": "rn:R08211",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e2",
+      "source": "n151",
+      "target": "n57",
+      "reactionId": "rn:R00589",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e3",
+      "source": "n57",
+      "target": "n157",
+      "reactionId": "rn:R00589",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e4",
+      "source": "n61",
+      "target": "n59",
+      "reactionId": "rn:R08050",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e5",
+      "source": "n59",
+      "target": "n58",
+      "reactionId": "rn:R08050",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e6",
+      "source": "n131",
+      "target": "n60",
+      "reactionId": "rn:R07409",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e7",
+      "source": "n60",
+      "target": "n132",
+      "reactionId": "rn:R07409",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e8",
+      "source": "n62",
+      "target": "n64",
+      "reactionId": "rn:R06979",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e9",
+      "source": "n64",
+      "target": "n61",
+      "reactionId": "rn:R06979",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e10",
+      "source": "n63",
+      "target": "n65",
+      "reactionId": "rn:R06978",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e11",
+      "source": "n65",
+      "target": "n62",
+      "reactionId": "rn:R06978",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e12",
+      "source": "n156",
+      "target": "n66",
+      "reactionId": "rn:R06977",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e13",
+      "source": "n66",
+      "target": "n63",
+      "reactionId": "rn:R06977",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e14",
+      "source": "n131",
+      "target": "n67",
+      "reactionId": "rn:R01022",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e15",
+      "source": "n67",
+      "target": "n132",
+      "reactionId": "rn:R01022",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e16",
+      "source": "n131",
+      "target": "n68",
+      "reactionId": "rn:R01025",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e17",
+      "source": "n68",
+      "target": "n132",
+      "reactionId": "rn:R01025",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e18",
+      "source": "n132",
+      "target": "n70",
+      "reactionId": "rn:R02565 rn:R02566",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e19",
+      "source": "n70",
+      "target": "n133",
+      "reactionId": "rn:R02565 rn:R02566",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e20",
+      "source": "n130",
+      "target": "n71",
+      "reactionId": "rn:R01514",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e21",
+      "source": "n71",
+      "target": "n134",
+      "reactionId": "rn:R01514",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e22",
+      "source": "n133",
+      "target": "n74",
+      "reactionId": "rn:R02821",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e23",
+      "source": "n74",
+      "target": "n136",
+      "reactionId": "rn:R02821",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e24",
+      "source": "n151",
+      "target": "n76",
+      "reactionId": "rn:R00588",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e25",
+      "source": "n76",
+      "target": "n147",
+      "reactionId": "rn:R00588",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e26",
+      "source": "n151",
+      "target": "n77",
+      "reactionId": "rn:R00585",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e27",
+      "source": "n77",
+      "target": "n161",
+      "reactionId": "rn:R00585",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e28",
+      "source": "n140",
+      "target": "n79",
+      "reactionId": "rn:R01883",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e29",
+      "source": "n79",
+      "target": "n135",
+      "reactionId": "rn:R01883",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e30",
+      "source": "n134",
+      "target": "n80",
+      "reactionId": "rn:R01513",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e31",
+      "source": "n80",
+      "target": "n142",
+      "reactionId": "rn:R01513",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e32",
+      "source": "n130",
+      "target": "n81",
+      "reactionId": "rn:R01388",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e33",
+      "source": "n81",
+      "target": "n161",
+      "reactionId": "rn:R01388",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e34",
+      "source": "n136",
+      "target": "n82",
+      "reactionId": "rn:R01565",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e35",
+      "source": "n82",
+      "target": "n249",
+      "reactionId": "rn:R01565",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e36",
+      "source": "n151",
+      "target": "n83",
+      "reactionId": "rn:R01290",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e37",
+      "source": "n83",
+      "target": "n143",
+      "reactionId": "rn:R01290",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e38",
+      "source": "n143",
+      "target": "n84",
+      "reactionId": "rn:R01001",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e39",
+      "source": "n84",
+      "target": "n144",
+      "reactionId": "rn:R01001",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e40",
+      "source": "n147",
+      "target": "n138",
+      "reactionId": "rn:R06171",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e41",
+      "source": "n138",
+      "target": "n139",
+      "reactionId": "rn:R06171",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e42",
+      "source": "n147",
+      "target": "n85",
+      "reactionId": "rn:R00565",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e43",
+      "source": "n85",
+      "target": "n140",
+      "reactionId": "rn:R00565",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e44",
+      "source": "n141",
+      "target": "n86",
+      "reactionId": "rn:R00480",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e45",
+      "source": "n86",
+      "target": "n150",
+      "reactionId": "rn:R00480",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e46",
+      "source": "n146",
+      "target": "n88",
+      "reactionId": "rn:R04173",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e47",
+      "source": "n88",
+      "target": "n142",
+      "reactionId": "rn:R04173",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e48",
+      "source": "n249",
+      "target": "n89",
+      "reactionId": "rn:R00610",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e49",
+      "source": "n89",
+      "target": "n147",
+      "reactionId": "rn:R00610",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e50",
+      "source": "n249",
+      "target": "n90",
+      "reactionId": "rn:R00611",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e51",
+      "source": "n90",
+      "target": "n147",
+      "reactionId": "rn:R00611",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e52",
+      "source": "n146",
+      "target": "n91",
+      "reactionId": "rn:R00582",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e53",
+      "source": "n91",
+      "target": "n151",
+      "reactionId": "rn:R00582",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e54",
+      "source": "n167",
+      "target": "n92",
+      "reactionId": "rn:R00945",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e55",
+      "source": "n147",
+      "target": "n92",
+      "reactionId": "rn:R00945",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e56",
+      "source": "n92",
+      "target": "n252",
+      "reactionId": "rn:R00945",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e57",
+      "source": "n92",
+      "target": "n151",
+      "reactionId": "rn:R00945",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e58",
+      "source": "n148",
+      "target": "n93",
+      "reactionId": "rn:R00996",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e59",
+      "source": "n93",
+      "target": "n149",
+      "reactionId": "rn:R00996",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e60",
+      "source": "n148",
+      "target": "n94",
+      "reactionId": "rn:R00751",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e61",
+      "source": "n94",
+      "target": "n147",
+      "reactionId": "rn:R00751",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e62",
+      "source": "n147",
+      "target": "n96",
+      "reactionId": "rn:R00366",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e63",
+      "source": "n96",
+      "target": "n152",
+      "reactionId": "rn:R00366",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e64",
+      "source": "n153",
+      "target": "n97",
+      "reactionId": "rn:R01466",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e65",
+      "source": "n97",
+      "target": "n148",
+      "reactionId": "rn:R01466",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e66",
+      "source": "n147",
+      "target": "n98",
+      "reactionId": "rn:R00372",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e67",
+      "source": "n98",
+      "target": "n152",
+      "reactionId": "rn:R00372",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e68",
+      "source": "n148",
+      "target": "n99",
+      "reactionId": "rn:R01465",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e69",
+      "source": "n99",
+      "target": "n154",
+      "reactionId": "rn:R01465",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e70",
+      "source": "n147",
+      "target": "n102",
+      "reactionId": "rn:R00371",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e71",
+      "source": "n102",
+      "target": "n154",
+      "reactionId": "rn:R00371",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e72",
+      "source": "n150",
+      "target": "n103",
+      "reactionId": "rn:R02291",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e73",
+      "source": "n103",
+      "target": "n156",
+      "reactionId": "rn:R02291",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e74",
+      "source": "n151",
+      "target": "n104",
+      "reactionId": "rn:R00589",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e75",
+      "source": "n104",
+      "target": "n157",
+      "reactionId": "rn:R00589",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e76",
+      "source": "n151",
+      "target": "n105",
+      "reactionId": "rn:R00220",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e77",
+      "source": "n105",
+      "target": "n158",
+      "reactionId": "rn:R00220",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e78",
+      "source": "n155",
+      "target": "n109",
+      "reactionId": "rn:R01771",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e79",
+      "source": "n109",
+      "target": "n153",
+      "reactionId": "rn:R01771",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e80",
+      "source": "n147",
+      "target": "n111",
+      "reactionId": "rn:R03425",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e81",
+      "source": "n129",
+      "target": "n111",
+      "reactionId": "rn:R03425",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e82",
+      "source": "n111",
+      "target": "n168",
+      "reactionId": "rn:R03425",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e83",
+      "source": "n111",
+      "target": "n159",
+      "reactionId": "rn:R03425",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e84",
+      "source": "n147",
+      "target": "n112",
+      "reactionId": "rn:R00830",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e85",
+      "source": "n112",
+      "target": "n160",
+      "reactionId": "rn:R00830",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e86",
+      "source": "n155",
+      "target": "n113",
+      "reactionId": "rn:R01773 rn:R01775",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e87",
+      "source": "n113",
+      "target": "n156",
+      "reactionId": "rn:R01773 rn:R01775",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e88",
+      "source": "n157",
+      "target": "n114",
+      "reactionId": "rn:R00221",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e89",
+      "source": "n114",
+      "target": "n158",
+      "reactionId": "rn:R00221",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e90",
+      "source": "n165",
+      "target": "n115",
+      "reactionId": "rn:R02529",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e91",
+      "source": "n115",
+      "target": "n166",
+      "reactionId": "rn:R02529",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e92",
+      "source": "n130",
+      "target": "n116",
+      "reactionId": "rn:R01388 rn:R01392",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e93",
+      "source": "n116",
+      "target": "n161",
+      "reactionId": "rn:R01388 rn:R01392",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e94",
+      "source": "n165",
+      "target": "n117",
+      "reactionId": "rn:R02529",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e95",
+      "source": "n117",
+      "target": "n166",
+      "reactionId": "rn:R02529",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e96",
+      "source": "n168",
+      "target": "n120",
+      "reactionId": "rn:R04125",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e97",
+      "source": "n163",
+      "target": "n120",
+      "reactionId": "rn:R04125",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e98",
+      "source": "n120",
+      "target": "n167",
+      "reactionId": "rn:R04125",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e99",
+      "source": "n120",
+      "target": "n162",
+      "reactionId": "rn:R04125",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e100",
+      "source": "n120",
+      "target": "n128",
+      "reactionId": "rn:R04125",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e101",
+      "source": "n128",
+      "target": "n123",
+      "reactionId": "rn:R03815",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e102",
+      "source": "n123",
+      "target": "n129",
+      "reactionId": "rn:R03815",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e103",
+      "source": "n147",
+      "target": "n125",
+      "reactionId": "rn:R00367",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e104",
+      "source": "n125",
+      "target": "n249",
+      "reactionId": "rn:R00367",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e105",
+      "source": "n151",
+      "target": "n126",
+      "reactionId": "rn:R00220",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e106",
+      "source": "n126",
+      "target": "n158",
+      "reactionId": "rn:R00220",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e107",
+      "source": "n131",
+      "target": "n186",
+      "reactionId": "rn:R08557 rn:R08558",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e108",
+      "source": "n186",
+      "target": "n132",
+      "reactionId": "rn:R08557 rn:R08558",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e109",
+      "source": "n135",
+      "target": "n192",
+      "reactionId": "rn:R01566",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e110",
+      "source": "n192",
+      "target": "n249",
+      "reactionId": "rn:R01566",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e111",
+      "source": "n151",
+      "target": "n195",
+      "reactionId": "rn:R01800",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e112",
+      "source": "n195",
+      "target": "n196",
+      "reactionId": "rn:R01800",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e113",
+      "source": "n151",
+      "target": "n199",
+      "reactionId": "rn:R02722",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e114",
+      "source": "n199",
+      "target": "n198",
+      "reactionId": "rn:R02722",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e115",
+      "source": "n151",
+      "target": "n202",
+      "reactionId": "rn:R00588",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e116",
+      "source": "n202",
+      "target": "n161",
+      "reactionId": "rn:R00588",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e117",
+      "source": "n151",
+      "target": "n203",
+      "reactionId": "rn:R00891",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e118",
+      "source": "n203",
+      "target": "n144",
+      "reactionId": "rn:R00891",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e119",
+      "source": "n147",
+      "target": "n207",
+      "reactionId": "rn:R00372",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e120",
+      "source": "n207",
+      "target": "n152",
+      "reactionId": "rn:R00372",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e121",
+      "source": "n63",
+      "target": "n210",
+      "reactionId": "rn:R07650",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e122",
+      "source": "n210",
+      "target": "n209",
+      "reactionId": "rn:R07650",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e123",
+      "source": "n130",
+      "target": "n216",
+      "reactionId": "rn:R08572",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e124",
+      "source": "n216",
+      "target": "n214",
+      "reactionId": "rn:R08572",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e125",
+      "source": "n214",
+      "target": "n217",
+      "reactionId": "rn:R01518",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e126",
+      "source": "n217",
+      "target": "n134",
+      "reactionId": "rn:R01518",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e127",
+      "source": "n61",
+      "target": "n219",
+      "reactionId": "rn:R09800",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e128",
+      "source": "n219",
+      "target": "n220",
+      "reactionId": "rn:R09800",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e129",
+      "source": "n220",
+      "target": "n222",
+      "reactionId": "rn:R09801",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e130",
+      "source": "n222",
+      "target": "n63",
+      "reactionId": "rn:R09801",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e131",
+      "source": "n63",
+      "target": "n224",
+      "reactionId": "rn:R06977",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e132",
+      "source": "n224",
+      "target": "n156",
+      "reactionId": "rn:R06977",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e133",
+      "source": "n156",
+      "target": "n226",
+      "reactionId": "rn:R09805",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e134",
+      "source": "n226",
+      "target": "n141",
+      "reactionId": "rn:R09805",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e135",
+      "source": "n214",
+      "target": "n227",
+      "reactionId": "rn:R01518",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e136",
+      "source": "n227",
+      "target": "n134",
+      "reactionId": "rn:R01518",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e137",
+      "source": "n147",
+      "target": "n231",
+      "reactionId": "rn:R10060",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e138",
+      "source": "n231",
+      "target": "n136",
+      "reactionId": "rn:R10060",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e139",
+      "source": "n249",
+      "target": "n232",
+      "reactionId": "rn:R10061",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e140",
+      "source": "n232",
+      "target": "n133",
+      "reactionId": "rn:R10061",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e141",
+      "source": "n136",
+      "target": "n234",
+      "reactionId": "rn:R07244",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e142",
+      "source": "n234",
+      "target": "n133",
+      "reactionId": "rn:R07244",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e143",
+      "source": "n139",
+      "target": "n236",
+      "reactionId": "rn:R10851",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e144",
+      "source": "n236",
+      "target": "n154",
+      "reactionId": "rn:R10851",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e145",
+      "source": "n139",
+      "target": "n241",
+      "reactionId": "rn:R06171",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e146",
+      "source": "n241",
+      "target": "n147",
+      "reactionId": "rn:R06171",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e147",
+      "source": "n136",
+      "target": "n242",
+      "reactionId": "rn:R01564",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e148",
+      "source": "n242",
+      "target": "n249",
+      "reactionId": "rn:R01564",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e149",
+      "source": "n133",
+      "target": "n243",
+      "reactionId": "rn:R12787",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e150",
+      "source": "n243",
+      "target": "n136",
+      "reactionId": "rn:R12787",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e151",
+      "source": "n249",
+      "target": "n246",
+      "reactionId": "rn:R12967",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e152",
+      "source": "n246",
+      "target": "n147",
+      "reactionId": "rn:R12967",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e153",
+      "source": "n133",
+      "target": "n247",
+      "reactionId": "rn:R13016",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e154",
+      "source": "n247",
+      "target": "n136",
+      "reactionId": "rn:R13016",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e155",
+      "source": "n136",
+      "target": "n248",
+      "reactionId": "rn:R13028",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e156",
+      "source": "n248",
+      "target": "n249",
+      "reactionId": "rn:R13028",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e157",
+      "source": "n249",
+      "target": "n250",
+      "reactionId": "rn:R13029",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e158",
+      "source": "n250",
+      "target": "n147",
+      "reactionId": "rn:R13029",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e159",
+      "source": "n58",
+      "target": "n256",
+      "reactionId": "rn:R13638",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e160",
+      "source": "n256",
+      "target": "n254",
+      "reactionId": "rn:R13638",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e161",
+      "source": "n254",
+      "target": "n257",
+      "reactionId": "rn:R13639",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e162",
+      "source": "n257",
+      "target": "n258",
+      "reactionId": "rn:R13639",
+      "reactionType": "irreversible"
+    }
+  ],
+  "bbox": {
+    "minX": 0,
+    "minY": 0,
+    "maxX": 1103,
+    "maxY": 1081
+  },
+  "koToEntries": {
+    "K17755": [
+      "n56",
+      "n67"
+    ],
+    "K12235": [
+      "n57"
+    ],
+    "K10674": [
+      "n59"
+    ],
+    "K00499": [
+      "n60"
+    ],
+    "K06720": [
+      "n64"
+    ],
+    "K06718": [
+      "n65"
+    ],
+    "K00836": [
+      "n66"
+    ],
+    "K00108": [
+      "n68"
+    ],
+    "K00130": [
+      "n70"
+    ],
+    "K14085": [
+      "n70"
+    ],
+    "K15918": [
+      "n71"
+    ],
+    "K00544": [
+      "n74"
+    ],
+    "K00830": [
+      "n76",
+      "n77",
+      "n202",
+      "n207"
+    ],
+    "K13290": [
+      "n77"
+    ],
+    "K00542": [
+      "n79"
+    ],
+    "K00058": [
+      "n80"
+    ],
+    "K00018": [
+      "n81"
+    ],
+    "K15893": [
+      "n81"
+    ],
+    "K00315": [
+      "n82"
+    ],
+    "K01697": [
+      "n83",
+      "n203"
+    ],
+    "K10150": [
+      "n83",
+      "n203"
+    ],
+    "K01758": [
+      "n84"
+    ],
+    "K17217": [
+      "n84"
+    ],
+    "K00613": [
+      "n85"
+    ],
+    "K00928": [
+      "n86"
+    ],
+    "K12524": [
+      "n86",
+      "n113"
+    ],
+    "K12525": [
+      "n86",
+      "n113"
+    ],
+    "K12526": [
+      "n86"
+    ],
+    "K00831": [
+      "n88"
+    ],
+    "K28205": [
+      "n88"
+    ],
+    "K00306": [
+      "n89"
+    ],
+    "K00301": [
+      "n89"
+    ],
+    "K00302": [
+      "n89",
+      "n246"
+    ],
+    "K00303": [
+      "n89",
+      "n246"
+    ],
+    "K00304": [
+      "n89",
+      "n246"
+    ],
+    "K00305": [
+      "n89",
+      "n246"
+    ],
+    "K00314": [
+      "n90"
+    ],
+    "K01079": [
+      "n91"
+    ],
+    "K02203": [
+      "n91",
+      "n109"
+    ],
+    "K22305": [
+      "n91"
+    ],
+    "K25528": [
+      "n91"
+    ],
+    "K00600": [
+      "n92"
+    ],
+    "K17989": [
+      "n93",
+      "n105",
+      "n126"
+    ],
+    "K01754": [
+      "n93",
+      "n126"
+    ],
+    "K01620": [
+      "n94",
+      "n138"
+    ],
+    "K00273": [
+      "n96"
+    ],
+    "K01733": [
+      "n97"
+    ],
+    "K14272": [
+      "n98",
+      "n207"
+    ],
+    "K15789": [
+      "n99"
+    ],
+    "K00060": [
+      "n99"
+    ],
+    "K00639": [
+      "n102"
+    ],
+    "K00133": [
+      "n103"
+    ],
+    "K25316": [
+      "n104"
+    ],
+    "K25317": [
+      "n104"
+    ],
+    "K01752": [
+      "n105"
+    ],
+    "K00872": [
+      "n109"
+    ],
+    "K02204": [
+      "n109"
+    ],
+    "K00281": [
+      "n111"
+    ],
+    "K00282": [
+      "n111"
+    ],
+    "K00283": [
+      "n111"
+    ],
+    "K00643": [
+      "n112"
+    ],
+    "K00003": [
+      "n113"
+    ],
+    "K20498": [
+      "n114"
+    ],
+    "K01753": [
+      "n114"
+    ],
+    "K00274": [
+      "n115"
+    ],
+    "K15919": [
+      "n116"
+    ],
+    "K00049": [
+      "n116"
+    ],
+    "K12972": [
+      "n116"
+    ],
+    "K00090": [
+      "n116"
+    ],
+    "K22982": [
+      "n116"
+    ],
+    "K00276": [
+      "n117"
+    ],
+    "K00605": [
+      "n120"
+    ],
+    "K00382": [
+      "n123"
+    ],
+    "K00552": [
+      "n125"
+    ],
+    "K11440": [
+      "n186"
+    ],
+    "K08688": [
+      "n192"
+    ],
+    "K17103": [
+      "n195"
+    ],
+    "K00998": [
+      "n195"
+    ],
+    "K01695": [
+      "n199"
+    ],
+    "K01696": [
+      "n199"
+    ],
+    "K06001": [
+      "n199"
+    ],
+    "K01694": [
+      "n199"
+    ],
+    "K00827": [
+      "n207"
+    ],
+    "K13745": [
+      "n210"
+    ],
+    "K00865": [
+      "n216"
+    ],
+    "K11529": [
+      "n216"
+    ],
+    "K01834": [
+      "n217"
+    ],
+    "K15634": [
+      "n217"
+    ],
+    "K01837": [
+      "n217"
+    ],
+    "K15783": [
+      "n219",
+      "n256"
+    ],
+    "K15784": [
+      "n222",
+      "n257"
+    ],
+    "K15785": [
+      "n224"
+    ],
+    "K15786": [
+      "n226"
+    ],
+    "K15633": [
+      "n227"
+    ],
+    "K15635": [
+      "n227"
+    ],
+    "K02437": [
+      "n228"
+    ],
+    "K18896": [
+      "n231"
+    ],
+    "K24071": [
+      "n231",
+      "n232"
+    ],
+    "K18897": [
+      "n232"
+    ],
+    "K13042": [
+      "n234"
+    ],
+    "K16066": [
+      "n236"
+    ],
+    "K20801": [
+      "n241"
+    ],
+    "K00309": [
+      "n242"
+    ],
+    "K25220": [
+      "n243"
+    ],
+    "K00479": [
+      "n247"
+    ],
+    "K21832": [
+      "n247"
+    ],
+    "K21833": [
+      "n248",
+      "n250"
+    ],
+    "K21834": [
+      "n248",
+      "n250"
+    ],
+    "K25960": [
+      "n248",
+      "n250"
+    ],
+    "K25961": [
+      "n248",
+      "n250"
+    ]
+  }
+}

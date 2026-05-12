@@ -1,0 +1,3889 @@
+{
+  "generatedAt": "2026-05-12T07:10:16.762Z",
+  "keggEntryCount": 11709,
+  "tierCount": {
+    "assembly": 9,
+    "strain": 1,
+    "species": 36,
+    "genus": 0,
+    "none": 0
+  },
+  "intraSpeciesDuplicateGroups": 5,
+  "strainsInDuplicateGroups": 11,
+  "matches": [
+    {
+      "gcf": "GCF_014131735.1",
+      "strainKey": "Lactiplantibacillus plantarum KCTC 3108",
+      "genus": "Lactiplantibacillus",
+      "species": "plantarum",
+      "strainId": "KCTC 3108",
+      "tier": "species",
+      "bestKeggCode": "lpl",
+      "bestKeggName": "Lactiplantibacillus plantarum WCFS1 (Lactobacillus plantarum WCFS1)",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "lpl",
+          "name": "Lactiplantibacillus plantarum WCFS1 (Lactobacillus plantarum WCFS1)",
+          "tnumber": "T00115",
+          "assembly": "GCA_000203855.3"
+        },
+        {
+          "code": "lpj",
+          "name": "Lactiplantibacillus plantarum JDM1 (Lactobacillus plantarum JDM1)",
+          "tnumber": "T00946",
+          "assembly": "GCA_000023085.1"
+        },
+        {
+          "code": "lps",
+          "name": "Lactiplantibacillus plantarum ST-III (Lactobacillus plantarum subsp. plantarum ST-III)",
+          "tnumber": "T01324",
+          "assembly": "GCA_000148815.2"
+        },
+        {
+          "code": "lpt",
+          "name": "Lactiplantibacillus plantarum ZJ316 (Lactobacillus plantarum ZJ316)",
+          "tnumber": "T02458",
+          "assembly": "GCA_000338115.2"
+        },
+        {
+          "code": "lpr",
+          "name": "Lactiplantibacillus plantarum subsp. plantarum P-8 (Lactobacillus plantarum subsp. plantarum P-8)",
+          "tnumber": "T02670",
+          "assembly": "GCA_000392485.2"
+        },
+        {
+          "code": "lpz",
+          "name": "Lactiplantibacillus plantarum 16 (Lactobacillus plantarum 16)",
+          "tnumber": "T02698",
+          "assembly": "GCA_000412205.1"
+        },
+        {
+          "code": "lpb",
+          "name": "Lactiplantibacillus plantarum B21 (Lactobacillus plantarum B21)",
+          "tnumber": "T03680",
+          "assembly": "GCA_000931425.2"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_000143745.1",
+      "strainKey": "Lactiplantibacillus plantarum KCCM 12116",
+      "genus": "Lactiplantibacillus",
+      "species": "plantarum",
+      "strainId": "KCCM 12116",
+      "tier": "species",
+      "bestKeggCode": "lpl",
+      "bestKeggName": "Lactiplantibacillus plantarum WCFS1 (Lactobacillus plantarum WCFS1)",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "lpl",
+          "name": "Lactiplantibacillus plantarum WCFS1 (Lactobacillus plantarum WCFS1)",
+          "tnumber": "T00115",
+          "assembly": "GCA_000203855.3"
+        },
+        {
+          "code": "lpj",
+          "name": "Lactiplantibacillus plantarum JDM1 (Lactobacillus plantarum JDM1)",
+          "tnumber": "T00946",
+          "assembly": "GCA_000023085.1"
+        },
+        {
+          "code": "lps",
+          "name": "Lactiplantibacillus plantarum ST-III (Lactobacillus plantarum subsp. plantarum ST-III)",
+          "tnumber": "T01324",
+          "assembly": "GCA_000148815.2"
+        },
+        {
+          "code": "lpt",
+          "name": "Lactiplantibacillus plantarum ZJ316 (Lactobacillus plantarum ZJ316)",
+          "tnumber": "T02458",
+          "assembly": "GCA_000338115.2"
+        },
+        {
+          "code": "lpr",
+          "name": "Lactiplantibacillus plantarum subsp. plantarum P-8 (Lactobacillus plantarum subsp. plantarum P-8)",
+          "tnumber": "T02670",
+          "assembly": "GCA_000392485.2"
+        },
+        {
+          "code": "lpz",
+          "name": "Lactiplantibacillus plantarum 16 (Lactobacillus plantarum 16)",
+          "tnumber": "T02698",
+          "assembly": "GCA_000412205.1"
+        },
+        {
+          "code": "lpb",
+          "name": "Lactiplantibacillus plantarum B21 (Lactobacillus plantarum B21)",
+          "tnumber": "T03680",
+          "assembly": "GCA_000931425.2"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_001433855.1",
+      "strainKey": "Levilactobacillus brevis KCTC 3498",
+      "genus": "Levilactobacillus",
+      "species": "brevis",
+      "strainId": "KCTC 3498",
+      "tier": "species",
+      "bestKeggCode": "lbr",
+      "bestKeggName": "Levilactobacillus brevis ATCC 367 (Lactobacillus brevis ATCC 367)",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "lbr",
+          "name": "Levilactobacillus brevis ATCC 367 (Lactobacillus brevis ATCC 367)",
+          "tnumber": "T00406",
+          "assembly": "GCA_000014465.1"
+        },
+        {
+          "code": "lbk",
+          "name": "Levilactobacillus brevis KB290 (Lactobacillus brevis KB290)",
+          "tnumber": "T02528",
+          "assembly": "GCA_000359625.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_000829035.1",
+      "strainKey": "Lacticaseibacillus paracasei KCTC 3510",
+      "genus": "Lacticaseibacillus",
+      "species": "paracasei",
+      "strainId": "KCTC 3510",
+      "tier": "assembly",
+      "bestKeggCode": "lpap",
+      "bestKeggName": "Lacticaseibacillus paracasei subsp. paracasei JCM 8130",
+      "bestKeggAssembly": "GCA_000829035.1",
+      "candidates": [
+        {
+          "code": "lca",
+          "name": "Lacticaseibacillus paracasei ATCC 334 (Lactobacillus paracasei ATCC 334)",
+          "tnumber": "T00407",
+          "assembly": "GCA_000014525.1"
+        },
+        {
+          "code": "lcb",
+          "name": "Lacticaseibacillus paracasei BL23 (Lactobacillus casei BL23)",
+          "tnumber": "T00723",
+          "assembly": "GCA_000026485.1"
+        },
+        {
+          "code": "lcz",
+          "name": "Lacticaseibacillus paracasei Zhang (Lactobacillus casei Zhang)",
+          "tnumber": "T01280",
+          "assembly": "GCA_000019245.3"
+        },
+        {
+          "code": "lcs",
+          "name": "Lacticaseibacillus paracasei BD-II (Lactobacillus casei BD-II)",
+          "tnumber": "T01955",
+          "assembly": "GCA_000194765.1"
+        },
+        {
+          "code": "lce",
+          "name": "Lacticaseibacillus paracasei LC2W (Lactobacillus casei LC2W)",
+          "tnumber": "T01956",
+          "assembly": "GCA_000194785.1"
+        },
+        {
+          "code": "lcw",
+          "name": "Lacticaseibacillus paracasei W56 (Lactobacillus casei W56)",
+          "tnumber": "T02337",
+          "assembly": "GCA_000318035.1"
+        },
+        {
+          "code": "lcl",
+          "name": "Lacticaseibacillus paracasei LOCK919 (Lactobacillus casei LOCK919)",
+          "tnumber": "T02729",
+          "assembly": "GCA_000418515.1"
+        },
+        {
+          "code": "lpi",
+          "name": "Lacticaseibacillus paracasei subsp. paracasei 8700:2",
+          "tnumber": "T02808",
+          "assembly": "GCA_000155515.2"
+        },
+        {
+          "code": "lpq",
+          "name": "Lacticaseibacillus paracasei N1115 (Lactobacillus paracasei N1115)",
+          "tnumber": "T03050",
+          "assembly": "GCA_000582665.1"
+        },
+        {
+          "code": "lpap",
+          "name": "Lacticaseibacillus paracasei subsp. paracasei JCM 8130",
+          "tnumber": "T04768",
+          "assembly": "GCA_000829035.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_000159495.1",
+      "strainKey": "Lacticaseibacillus paracasei KCCM 40995",
+      "genus": "Lacticaseibacillus",
+      "species": "paracasei",
+      "strainId": "KCCM 40995",
+      "tier": "species",
+      "bestKeggCode": "lca",
+      "bestKeggName": "Lacticaseibacillus paracasei ATCC 334 (Lactobacillus paracasei ATCC 334)",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "lca",
+          "name": "Lacticaseibacillus paracasei ATCC 334 (Lactobacillus paracasei ATCC 334)",
+          "tnumber": "T00407",
+          "assembly": "GCA_000014525.1"
+        },
+        {
+          "code": "lcb",
+          "name": "Lacticaseibacillus paracasei BL23 (Lactobacillus casei BL23)",
+          "tnumber": "T00723",
+          "assembly": "GCA_000026485.1"
+        },
+        {
+          "code": "lcz",
+          "name": "Lacticaseibacillus paracasei Zhang (Lactobacillus casei Zhang)",
+          "tnumber": "T01280",
+          "assembly": "GCA_000019245.3"
+        },
+        {
+          "code": "lcs",
+          "name": "Lacticaseibacillus paracasei BD-II (Lactobacillus casei BD-II)",
+          "tnumber": "T01955",
+          "assembly": "GCA_000194765.1"
+        },
+        {
+          "code": "lce",
+          "name": "Lacticaseibacillus paracasei LC2W (Lactobacillus casei LC2W)",
+          "tnumber": "T01956",
+          "assembly": "GCA_000194785.1"
+        },
+        {
+          "code": "lcw",
+          "name": "Lacticaseibacillus paracasei W56 (Lactobacillus casei W56)",
+          "tnumber": "T02337",
+          "assembly": "GCA_000318035.1"
+        },
+        {
+          "code": "lcl",
+          "name": "Lacticaseibacillus paracasei LOCK919 (Lactobacillus casei LOCK919)",
+          "tnumber": "T02729",
+          "assembly": "GCA_000418515.1"
+        },
+        {
+          "code": "lpi",
+          "name": "Lacticaseibacillus paracasei subsp. paracasei 8700:2",
+          "tnumber": "T02808",
+          "assembly": "GCA_000155515.2"
+        },
+        {
+          "code": "lpq",
+          "name": "Lacticaseibacillus paracasei N1115 (Lactobacillus paracasei N1115)",
+          "tnumber": "T03050",
+          "assembly": "GCA_000582665.1"
+        },
+        {
+          "code": "lpap",
+          "name": "Lacticaseibacillus paracasei subsp. paracasei JCM 8130",
+          "tnumber": "T04768",
+          "assembly": "GCA_000829035.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_029823065.1",
+      "strainKey": "Lentilactobacillus parabuchneri KCTC 3503",
+      "genus": "Lentilactobacillus",
+      "species": "parabuchneri",
+      "strainId": "KCTC 3503",
+      "tier": "species",
+      "bestKeggCode": "lpar",
+      "bestKeggName": "Lentilactobacillus parabuchneri FAM21731 (Lactobacillus parabuchneri FAM21731)",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "lpar",
+          "name": "Lentilactobacillus parabuchneri FAM21731 (Lactobacillus parabuchneri FAM21731)",
+          "tnumber": "T04617",
+          "assembly": "GCA_001922025.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_007989165.1",
+      "strainKey": "Latilactobacillus sakei KCTC 3603",
+      "genus": "Latilactobacillus",
+      "species": "sakei",
+      "strainId": "KCTC 3603",
+      "tier": "species",
+      "bestKeggCode": "lsa",
+      "bestKeggName": "Latilactobacillus sakei subsp. sakei 23K (Lactobacillus sakei 23K)",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "lsa",
+          "name": "Latilactobacillus sakei subsp. sakei 23K (Lactobacillus sakei 23K)",
+          "tnumber": "T00299",
+          "assembly": "GCA_000026065.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_003641185.1",
+      "strainKey": "Lactiplantibacillus pentosus KCTC 3120",
+      "genus": "Lactiplantibacillus",
+      "species": "pentosus",
+      "strainId": "KCTC 3120",
+      "tier": "species",
+      "bestKeggCode": "lpg",
+      "bestKeggName": "Lactiplantibacillus pentosus BGM48",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "lpg",
+          "name": "Lactiplantibacillus pentosus BGM48",
+          "tnumber": "T05251",
+          "assembly": "GCA_002850015.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_004354795.1",
+      "strainKey": "Lentilactobacillus hilgardii KCTC 3500",
+      "genus": "Lentilactobacillus",
+      "species": "hilgardii",
+      "strainId": "KCTC 3500",
+      "tier": "species",
+      "bestKeggCode": "lhil",
+      "bestKeggName": "Lentilactobacillus hilgardii LMG 07934",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "lhil",
+          "name": "Lentilactobacillus hilgardii LMG 07934",
+          "tnumber": "T06851",
+          "assembly": "GCA_011765585.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_002706745.1",
+      "strainKey": "Complanilactobacillus farciminis KCTC 3681",
+      "genus": "Complanilactobacillus",
+      "species": "farciminis",
+      "strainId": "KCTC 3681",
+      "tier": "assembly",
+      "bestKeggCode": "lfm",
+      "bestKeggName": "Companilactobacillus farciminis KCTC 3681 = DSM 20184 (Lactobacillus farciminis KCTC 3681 = DSM 20184)",
+      "bestKeggAssembly": "GCA_002706745.1",
+      "candidates": [
+        {
+          "code": "lfm",
+          "name": "Companilactobacillus farciminis KCTC 3681 = DSM 20184 (Lactobacillus farciminis KCTC 3681 = DSM 20184)",
+          "tnumber": "T06098",
+          "assembly": "GCA_002706745.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_004101845.1",
+      "strainKey": "Latilactobacillus curvatus KCTC 3767",
+      "genus": "Latilactobacillus",
+      "species": "curvatus",
+      "strainId": "KCTC 3767",
+      "tier": "species",
+      "bestKeggCode": "lcv",
+      "bestKeggName": "Latilactobacillus curvatus FBA2 (Lactobacillus curvatus FBA2)",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "lcv",
+          "name": "Latilactobacillus curvatus FBA2 (Lactobacillus curvatus FBA2)",
+          "tnumber": "T04808",
+          "assembly": "GCA_001663835.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_000011045.1",
+      "strainKey": "Lacticaseibacillus rhamnosus KCTC 5033",
+      "genus": "Lacticaseibacillus",
+      "species": "rhamnosus",
+      "strainId": "KCTC 5033",
+      "tier": "assembly",
+      "bestKeggCode": "lrg",
+      "bestKeggName": "Lacticaseibacillus rhamnosus GG (Lactobacillus rhamnosus GG)",
+      "bestKeggAssembly": "GCA_000011045.1",
+      "candidates": [
+        {
+          "code": "lrh",
+          "name": "Lacticaseibacillus rhamnosus GG (Lactobacillus rhamnosus GG)",
+          "tnumber": "T00987",
+          "assembly": "GCA_000026505.1"
+        },
+        {
+          "code": "lrl",
+          "name": "Lacticaseibacillus rhamnosus Lc 705 (Lactobacillus rhamnosus Lc 705)",
+          "tnumber": "T00990",
+          "assembly": "GCA_000026525.1"
+        },
+        {
+          "code": "lra",
+          "name": "Lacticaseibacillus rhamnosus ATCC 8530 (Lactobacillus rhamnosus ATCC 8530)",
+          "tnumber": "T01961",
+          "assembly": "GCA_000233755.1"
+        },
+        {
+          "code": "lrg",
+          "name": "Lacticaseibacillus rhamnosus GG (Lactobacillus rhamnosus GG)",
+          "tnumber": "T02100",
+          "assembly": "GCA_000011045.1"
+        },
+        {
+          "code": "lro",
+          "name": "Lacticaseibacillus rhamnosus LOCK900 (Lactobacillus rhamnosus LOCK900)",
+          "tnumber": "T02730",
+          "assembly": "GCA_000418475.1"
+        },
+        {
+          "code": "lrc",
+          "name": "Lacticaseibacillus rhamnosus LOCK908 (Lactobacillus rhamnosus LOCK908)",
+          "tnumber": "T02731",
+          "assembly": "GCA_000418495.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_054131685.1",
+      "strainKey": "Lacticaseibacillus rhamnosus KCCM 32405",
+      "genus": "Lacticaseibacillus",
+      "species": "rhamnosus",
+      "strainId": "KCCM 32405",
+      "tier": "species",
+      "bestKeggCode": "lrh",
+      "bestKeggName": "Lacticaseibacillus rhamnosus GG (Lactobacillus rhamnosus GG)",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "lrh",
+          "name": "Lacticaseibacillus rhamnosus GG (Lactobacillus rhamnosus GG)",
+          "tnumber": "T00987",
+          "assembly": "GCA_000026505.1"
+        },
+        {
+          "code": "lrl",
+          "name": "Lacticaseibacillus rhamnosus Lc 705 (Lactobacillus rhamnosus Lc 705)",
+          "tnumber": "T00990",
+          "assembly": "GCA_000026525.1"
+        },
+        {
+          "code": "lra",
+          "name": "Lacticaseibacillus rhamnosus ATCC 8530 (Lactobacillus rhamnosus ATCC 8530)",
+          "tnumber": "T01961",
+          "assembly": "GCA_000233755.1"
+        },
+        {
+          "code": "lrg",
+          "name": "Lacticaseibacillus rhamnosus GG (Lactobacillus rhamnosus GG)",
+          "tnumber": "T02100",
+          "assembly": "GCA_000011045.1"
+        },
+        {
+          "code": "lro",
+          "name": "Lacticaseibacillus rhamnosus LOCK900 (Lactobacillus rhamnosus LOCK900)",
+          "tnumber": "T02730",
+          "assembly": "GCA_000418475.1"
+        },
+        {
+          "code": "lrc",
+          "name": "Lacticaseibacillus rhamnosus LOCK908 (Lactobacillus rhamnosus LOCK908)",
+          "tnumber": "T02731",
+          "assembly": "GCA_000418495.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_000011985.1",
+      "strainKey": "Lactobacillus acidophilus KCCM 32820",
+      "genus": "Lactobacillus",
+      "species": "acidophilus",
+      "strainId": "KCCM 32820",
+      "tier": "assembly",
+      "bestKeggCode": "lac",
+      "bestKeggName": "Lactobacillus acidophilus NCFM",
+      "bestKeggAssembly": "GCA_000011985.1",
+      "candidates": [
+        {
+          "code": "lac",
+          "name": "Lactobacillus acidophilus NCFM",
+          "tnumber": "T00231",
+          "assembly": "GCA_000011985.1"
+        },
+        {
+          "code": "lai",
+          "name": "Lactobacillus amylovorus 30SC (Lactobacillus acidophilus 30SC)",
+          "tnumber": "T01436",
+          "assembly": "GCA_000191545.1"
+        },
+        {
+          "code": "lad",
+          "name": "Lactobacillus acidophilus La-14",
+          "tnumber": "T02647",
+          "assembly": "GCA_000389675.2"
+        },
+        {
+          "code": "laf",
+          "name": "Lactobacillus acidophilus FSI4",
+          "tnumber": "T03681",
+          "assembly": "GCA_000934625.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_000829055.1",
+      "strainKey": "Lacticaseibacillus casei KCCM 12452",
+      "genus": "Lacticaseibacillus",
+      "species": "casei",
+      "strainId": "KCCM 12452",
+      "tier": "species",
+      "bestKeggCode": "lcx",
+      "bestKeggName": "Lacticaseibacillus casei 12A (Lactobacillus casei 12A)",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "lcx",
+          "name": "Lacticaseibacillus casei 12A (Lactobacillus casei 12A)",
+          "tnumber": "T03665",
+          "assembly": "GCA_000309565.2"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_000056065.1",
+      "strainKey": "Lactobacillus delbrueckii subsp. bulgaricus KCCM 35463",
+      "genus": "Lactobacillus",
+      "species": "delbrueckii subsp. bulgaricus",
+      "strainId": "KCCM 35463",
+      "tier": "assembly",
+      "bestKeggCode": "ldb",
+      "bestKeggName": "Lactobacillus delbrueckii subsp. bulgaricus ATCC 11842",
+      "bestKeggAssembly": "GCA_000056065.1",
+      "candidates": [
+        {
+          "code": "ldb",
+          "name": "Lactobacillus delbrueckii subsp. bulgaricus ATCC 11842",
+          "tnumber": "T00364",
+          "assembly": "GCA_000056065.1"
+        },
+        {
+          "code": "lbu",
+          "name": "Lactobacillus delbrueckii subsp. bulgaricus ATCC BAA-365",
+          "tnumber": "T00419",
+          "assembly": "GCA_000014405.1"
+        },
+        {
+          "code": "lde",
+          "name": "Lactobacillus delbrueckii subsp. bulgaricus ND02",
+          "tnumber": "T01360",
+          "assembly": "GCA_000182835.1"
+        },
+        {
+          "code": "ldl",
+          "name": "Lactobacillus delbrueckii subsp. bulgaricus 2038",
+          "tnumber": "T01957",
+          "assembly": "GCA_000191165.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_013394085.1",
+      "strainKey": "Limosilactobacillus fermentum KCCM 35469",
+      "genus": "Limosilactobacillus",
+      "species": "fermentum",
+      "strainId": "KCCM 35469",
+      "tier": "species",
+      "bestKeggCode": "lfe",
+      "bestKeggName": "Limosilactobacillus fermentum IFO 3956 (Lactobacillus fermentum IFO 3956)",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "lfe",
+          "name": "Limosilactobacillus fermentum IFO 3956 (Lactobacillus fermentum IFO 3956)",
+          "tnumber": "T00699",
+          "assembly": "GCA_000010145.1"
+        },
+        {
+          "code": "lfr",
+          "name": "Limosilactobacillus fermentum CECT 5716 (Lactobacillus fermentum CECT 5716)",
+          "tnumber": "T01958",
+          "assembly": "GCA_000210515.1"
+        },
+        {
+          "code": "lff",
+          "name": "Limosilactobacillus fermentum F-6 (Lactobacillus fermentum F-6)",
+          "tnumber": "T02669",
+          "assembly": "GCA_000397165.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_001434945.1",
+      "strainKey": "Lactobacillus helveticus KCCM 40989",
+      "genus": "Lactobacillus",
+      "species": "helveticus",
+      "strainId": "KCCM 40989",
+      "tier": "species",
+      "bestKeggCode": "lhe",
+      "bestKeggName": "Lactobacillus helveticus DPC 4571",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "lhe",
+          "name": "Lactobacillus helveticus DPC 4571",
+          "tnumber": "T00625",
+          "assembly": "GCA_000015385.1"
+        },
+        {
+          "code": "lhl",
+          "name": "Lactobacillus helveticus H10",
+          "tnumber": "T01959",
+          "assembly": "GCA_000189515.1"
+        },
+        {
+          "code": "lhr",
+          "name": "Lactobacillus helveticus R0052",
+          "tnumber": "T02217",
+          "assembly": "GCA_000165775.3"
+        },
+        {
+          "code": "lhv",
+          "name": "Lactobacillus helveticus CNRZ32",
+          "tnumber": "T02744",
+          "assembly": "GCA_000422165.1"
+        },
+        {
+          "code": "lhh",
+          "name": "Lactobacillus helveticus H9",
+          "tnumber": "T03040",
+          "assembly": "GCA_000525715.1"
+        },
+        {
+          "code": "lhd",
+          "name": "Lactobacillus helveticus KLDS1.8701",
+          "tnumber": "T03777",
+          "assembly": "GCA_000961015.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_000159355.1",
+      "strainKey": "Lactobacillus johnsonii KCCM 32825",
+      "genus": "Lactobacillus",
+      "species": "johnsonii",
+      "strainId": "KCCM 32825",
+      "tier": "species",
+      "bestKeggCode": "ljo",
+      "bestKeggName": "Lactobacillus johnsonii NCC 533",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "ljo",
+          "name": "Lactobacillus johnsonii NCC 533",
+          "tnumber": "T00158",
+          "assembly": "GCA_000008065.1"
+        },
+        {
+          "code": "ljf",
+          "name": "Lactobacillus johnsonii FI9785",
+          "tnumber": "T01120",
+          "assembly": "GCA_000091405.1"
+        },
+        {
+          "code": "ljh",
+          "name": "Lactobacillus johnsonii DPC 6026",
+          "tnumber": "T01960",
+          "assembly": "GCA_000204985.1"
+        },
+        {
+          "code": "ljn",
+          "name": "Lactobacillus johnsonii N6.2",
+          "tnumber": "T02941",
+          "assembly": "GCA_000498675.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_000016825.1",
+      "strainKey": "Limosilactobacillus reuteri KCCM 40717",
+      "genus": "Limosilactobacillus",
+      "species": "reuteri",
+      "strainId": "KCCM 40717",
+      "tier": "assembly",
+      "bestKeggCode": "lre",
+      "bestKeggName": "Limosilactobacillus reuteri subsp. reuteri DSM 20016",
+      "bestKeggAssembly": "GCA_000016825.1",
+      "candidates": [
+        {
+          "code": "lre",
+          "name": "Limosilactobacillus reuteri subsp. reuteri DSM 20016",
+          "tnumber": "T00535",
+          "assembly": "GCA_000016825.1"
+        },
+        {
+          "code": "lrf",
+          "name": "Limosilactobacillus reuteri subsp. reuteri JCM 1112 (Lactobacillus reuteri JCM 1112)",
+          "tnumber": "T00735",
+          "assembly": "GCA_000010005.1"
+        },
+        {
+          "code": "lru",
+          "name": "Limosilactobacillus reuteri SD2112",
+          "tnumber": "T01551",
+          "assembly": "GCA_000159455.2"
+        },
+        {
+          "code": "lrt",
+          "name": "Limosilactobacillus reuteri I5007 (Lactobacillus reuteri I5007)",
+          "tnumber": "T02701",
+          "assembly": "GCA_000410995.1"
+        },
+        {
+          "code": "lrr",
+          "name": "Limosilactobacillus reuteri TD1 (Lactobacillus reuteri TD1)",
+          "tnumber": "T02745",
+          "assembly": "GCA_000439275.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_000159395.1",
+      "strainKey": "Ligilactobacillus salivarius KCCM 40210",
+      "genus": "Ligilactobacillus",
+      "species": "salivarius",
+      "strainId": "KCCM 40210",
+      "tier": "species",
+      "bestKeggCode": "lsl",
+      "bestKeggName": "Ligilactobacillus salivarius UCC118 (Lactobacillus salivarius UCC118)",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "lsl",
+          "name": "Ligilactobacillus salivarius UCC118 (Lactobacillus salivarius UCC118)",
+          "tnumber": "T00337",
+          "assembly": "GCA_000008925.1"
+        },
+        {
+          "code": "lsi",
+          "name": "Ligilactobacillus salivarius CECT 5713 (Lactobacillus salivarius CECT 5713)",
+          "tnumber": "T01962",
+          "assembly": "GCA_000143435.1"
+        },
+        {
+          "code": "lsj",
+          "name": "Ligilactobacillus salivarius JCM1046 (Lactobacillus salivarius JCM1046)",
+          "tnumber": "T03340",
+          "assembly": "GCA_000758365.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_040050875.1",
+      "strainKey": "Lactobacillus gasseri KCTC3163",
+      "genus": "Lactobacillus",
+      "species": "gasseri",
+      "strainId": "KCTC3163",
+      "tier": "species",
+      "bestKeggCode": "lga",
+      "bestKeggName": "Lactobacillus gasseri ATCC 33323",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "lga",
+          "name": "Lactobacillus gasseri ATCC 33323",
+          "tnumber": "T00410",
+          "assembly": "GCA_000014425.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_000392875.1",
+      "strainKey": "Enterococcus faecalis KCCM 12117",
+      "genus": "Enterococcus",
+      "species": "faecalis",
+      "strainId": "KCCM 12117",
+      "tier": "species",
+      "bestKeggCode": "efa",
+      "bestKeggName": "Enterococcus faecalis V583",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "efa",
+          "name": "Enterococcus faecalis V583",
+          "tnumber": "T00123",
+          "assembly": "GCA_000007785.1"
+        },
+        {
+          "code": "efl",
+          "name": "Enterococcus faecalis 62",
+          "tnumber": "T01881",
+          "assembly": "GCA_000211255.2"
+        },
+        {
+          "code": "efi",
+          "name": "Enterococcus faecalis OG1RF",
+          "tnumber": "T01882",
+          "assembly": "GCA_000172575.2"
+        },
+        {
+          "code": "efd",
+          "name": "Enterococcus faecalis D32",
+          "tnumber": "T02172",
+          "assembly": "GCA_000281195.1"
+        },
+        {
+          "code": "efs",
+          "name": "Enterococcus faecalis Symbioflor 1",
+          "tnumber": "T02399",
+          "assembly": "GCA_000317915.1"
+        },
+        {
+          "code": "ene",
+          "name": "Enterococcus faecalis 7L76",
+          "tnumber": "T02585",
+          "assembly": "GCA_000210115.1"
+        },
+        {
+          "code": "efn",
+          "name": "Enterococcus faecalis DENG1",
+          "tnumber": "T03043",
+          "assembly": "GCA_000550745.1"
+        },
+        {
+          "code": "efq",
+          "name": "Enterococcus faecalis ATCC 29212",
+          "tnumber": "T03320",
+          "assembly": "GCA_000742975.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_900639365.1",
+      "strainKey": "Enterococcus faecium KCCM 12118",
+      "genus": "Enterococcus",
+      "species": "faecium",
+      "strainId": "KCCM 12118",
+      "tier": "species",
+      "bestKeggCode": "efc",
+      "bestKeggName": "Enterococcus faecium Aus0004",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "efc",
+          "name": "Enterococcus faecium Aus0004",
+          "tnumber": "T01772",
+          "assembly": "GCA_000250945.2"
+        },
+        {
+          "code": "efu",
+          "name": "Enterococcus faecium DO",
+          "tnumber": "T02120",
+          "assembly": "GCA_000174395.2"
+        },
+        {
+          "code": "efm",
+          "name": "Enterococcus faecium ATCC 8459 = NRRL B-2354",
+          "tnumber": "T02454",
+          "assembly": "GCA_000336405.1"
+        },
+        {
+          "code": "efau",
+          "name": "Enterococcus faecium Aus0085",
+          "tnumber": "T02788",
+          "assembly": "GCA_000444405.1"
+        },
+        {
+          "code": "eft",
+          "name": "Enterococcus faecium T110",
+          "tnumber": "T03257",
+          "assembly": "GCA_000737555.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_001436895.1",
+      "strainKey": "Weissella confusa KCTC 3499",
+      "genus": "Weissella",
+      "species": "confusa",
+      "strainId": "KCTC 3499",
+      "tier": "species",
+      "bestKeggCode": "wcf",
+      "bestKeggName": "Weissella confusa VTT E-133279",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "wcf",
+          "name": "Weissella confusa VTT E-133279",
+          "tnumber": "T05951",
+          "assembly": "GCA_004771075.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_009885055.1",
+      "strainKey": "Lactococcus lactis KCTC 2013",
+      "genus": "Lactococcus",
+      "species": "lactis",
+      "strainId": "KCTC 2013",
+      "tier": "species",
+      "bestKeggCode": "lla",
+      "bestKeggName": "Lactococcus lactis subsp. lactis Il1403",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "lla",
+          "name": "Lactococcus lactis subsp. lactis Il1403",
+          "tnumber": "T00045",
+          "assembly": "GCA_000006865.1"
+        },
+        {
+          "code": "llc",
+          "name": "Lactococcus lactis subsp. cremoris SK11",
+          "tnumber": "T00420",
+          "assembly": "GCA_000014545.1"
+        },
+        {
+          "code": "llm",
+          "name": "Lactococcus lactis subsp. cremoris MG1363",
+          "tnumber": "T00475",
+          "assembly": "GCA_000009425.1"
+        },
+        {
+          "code": "llk",
+          "name": "Lactococcus lactis subsp. lactis KF147",
+          "tnumber": "T01141",
+          "assembly": "GCA_000025045.1"
+        },
+        {
+          "code": "llt",
+          "name": "Lactococcus lactis subsp. lactis CV56",
+          "tnumber": "T01964",
+          "assembly": "GCA_000192705.1"
+        },
+        {
+          "code": "llr",
+          "name": "Lactococcus lactis subsp. cremoris A76",
+          "tnumber": "T01965",
+          "assembly": "GCA_000236475.1"
+        },
+        {
+          "code": "lln",
+          "name": "Lactococcus lactis subsp. cremoris NZ9000",
+          "tnumber": "T02131",
+          "assembly": "GCA_000143205.1"
+        },
+        {
+          "code": "lli",
+          "name": "Lactococcus lactis subsp. cremoris UC509.9",
+          "tnumber": "T02415",
+          "assembly": "GCA_000312685.1"
+        },
+        {
+          "code": "lls",
+          "name": "Lactococcus lactis subsp. lactis IO-1",
+          "tnumber": "T02485",
+          "assembly": "GCA_000344575.1"
+        },
+        {
+          "code": "llw",
+          "name": "Lactococcus cremoris subsp. cremoris KW2 (Lactococcus lactis subsp. cremoris KW2)",
+          "tnumber": "T02848",
+          "assembly": "GCA_000468955.1"
+        },
+        {
+          "code": "lld",
+          "name": "Lactococcus lactis subsp. lactis KLDS 4.0325",
+          "tnumber": "T02882",
+          "assembly": "GCA_000479375.3"
+        },
+        {
+          "code": "llx",
+          "name": "Lactococcus lactis subsp. lactis NCDO 2118",
+          "tnumber": "T03437",
+          "assembly": "GCA_000478255.2"
+        },
+        {
+          "code": "llj",
+          "name": "Lactococcus lactis AI06",
+          "tnumber": "T03480",
+          "assembly": "GCA_000761115.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_029023865.1",
+      "strainKey": "Lactococcus lactis KCCM 41572",
+      "genus": "Lactococcus",
+      "species": "lactis",
+      "strainId": "KCCM 41572",
+      "tier": "species",
+      "bestKeggCode": "lla",
+      "bestKeggName": "Lactococcus lactis subsp. lactis Il1403",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "lla",
+          "name": "Lactococcus lactis subsp. lactis Il1403",
+          "tnumber": "T00045",
+          "assembly": "GCA_000006865.1"
+        },
+        {
+          "code": "llc",
+          "name": "Lactococcus lactis subsp. cremoris SK11",
+          "tnumber": "T00420",
+          "assembly": "GCA_000014545.1"
+        },
+        {
+          "code": "llm",
+          "name": "Lactococcus lactis subsp. cremoris MG1363",
+          "tnumber": "T00475",
+          "assembly": "GCA_000009425.1"
+        },
+        {
+          "code": "llk",
+          "name": "Lactococcus lactis subsp. lactis KF147",
+          "tnumber": "T01141",
+          "assembly": "GCA_000025045.1"
+        },
+        {
+          "code": "llt",
+          "name": "Lactococcus lactis subsp. lactis CV56",
+          "tnumber": "T01964",
+          "assembly": "GCA_000192705.1"
+        },
+        {
+          "code": "llr",
+          "name": "Lactococcus lactis subsp. cremoris A76",
+          "tnumber": "T01965",
+          "assembly": "GCA_000236475.1"
+        },
+        {
+          "code": "lln",
+          "name": "Lactococcus lactis subsp. cremoris NZ9000",
+          "tnumber": "T02131",
+          "assembly": "GCA_000143205.1"
+        },
+        {
+          "code": "lli",
+          "name": "Lactococcus lactis subsp. cremoris UC509.9",
+          "tnumber": "T02415",
+          "assembly": "GCA_000312685.1"
+        },
+        {
+          "code": "lls",
+          "name": "Lactococcus lactis subsp. lactis IO-1",
+          "tnumber": "T02485",
+          "assembly": "GCA_000344575.1"
+        },
+        {
+          "code": "llw",
+          "name": "Lactococcus cremoris subsp. cremoris KW2 (Lactococcus lactis subsp. cremoris KW2)",
+          "tnumber": "T02848",
+          "assembly": "GCA_000468955.1"
+        },
+        {
+          "code": "lld",
+          "name": "Lactococcus lactis subsp. lactis KLDS 4.0325",
+          "tnumber": "T02882",
+          "assembly": "GCA_000479375.3"
+        },
+        {
+          "code": "llx",
+          "name": "Lactococcus lactis subsp. lactis NCDO 2118",
+          "tnumber": "T03437",
+          "assembly": "GCA_000478255.2"
+        },
+        {
+          "code": "llj",
+          "name": "Lactococcus lactis AI06",
+          "tnumber": "T03480",
+          "assembly": "GCA_000761115.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_000014445.1",
+      "strainKey": "Leuconostoc mesenteroides KCTC 3505",
+      "genus": "Leuconostoc",
+      "species": "mesenteroides",
+      "strainId": "KCTC 3505",
+      "tier": "assembly",
+      "bestKeggCode": "lme",
+      "bestKeggName": "Leuconostoc mesenteroides subsp. mesenteroides ATCC 8293",
+      "bestKeggAssembly": "GCA_000014445.1",
+      "candidates": [
+        {
+          "code": "lme",
+          "name": "Leuconostoc mesenteroides subsp. mesenteroides ATCC 8293",
+          "tnumber": "T00411",
+          "assembly": "GCA_000014445.1"
+        },
+        {
+          "code": "lmm",
+          "name": "Leuconostoc mesenteroides subsp. mesenteroides J18",
+          "tnumber": "T01768",
+          "assembly": "GCA_000234825.3"
+        },
+        {
+          "code": "lmk",
+          "name": "Leuconostoc mesenteroides KFRI-MG",
+          "tnumber": "T02997",
+          "assembly": "GCA_000512955.1"
+        },
+        {
+          "code": "lsu",
+          "name": "Leuconostoc suionicum DSM 20241 (Leuconostoc mesenteroides subsp. suionicum DSM 20241)",
+          "tnumber": "T05489",
+          "assembly": "GCA_001891125.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_010120595.1",
+      "strainKey": "Streptococcus thermophilus KCCM 40430",
+      "genus": "Streptococcus",
+      "species": "thermophilus",
+      "strainId": "KCCM 40430",
+      "tier": "species",
+      "bestKeggCode": "stc",
+      "bestKeggName": "Streptococcus thermophilus CNRZ1066",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "stc",
+          "name": "Streptococcus thermophilus CNRZ1066",
+          "tnumber": "T00212",
+          "assembly": "GCA_000011845.1"
+        },
+        {
+          "code": "stl",
+          "name": "Streptococcus thermophilus LMG 18311",
+          "tnumber": "T00213",
+          "assembly": "GCA_000011825.1"
+        },
+        {
+          "code": "ste",
+          "name": "Streptococcus thermophilus LMD-9",
+          "tnumber": "T00414",
+          "assembly": "GCA_000014485.1"
+        },
+        {
+          "code": "stn",
+          "name": "Streptococcus thermophilus ND03",
+          "tnumber": "T01978",
+          "assembly": "GCA_000182875.1"
+        },
+        {
+          "code": "stu",
+          "name": "Streptococcus thermophilus JIM 8232",
+          "tnumber": "T02026",
+          "assembly": "GCA_000253395.1"
+        },
+        {
+          "code": "stw",
+          "name": "Streptococcus thermophilus MN-ZLW-002",
+          "tnumber": "T02116",
+          "assembly": "GCA_000262675.1"
+        },
+        {
+          "code": "sthe",
+          "name": "Streptococcus thermophilus ASCC 1275",
+          "tnumber": "T03360",
+          "assembly": "GCA_000698885.1"
+        },
+        {
+          "code": "sths",
+          "name": "Streptococcus thermophilus S9",
+          "tnumber": "T04785",
+          "assembly": "GCA_001514435.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_000219765.1",
+      "strainKey": "Streptococcus equi subsp. zooepidemicus KCCM 40305",
+      "genus": "Streptococcus",
+      "species": "equi subsp. zooepidemicus",
+      "strainId": "KCCM 40305",
+      "tier": "assembly",
+      "bestKeggCode": "sezo",
+      "bestKeggName": "Streptococcus equi subsp. zooepidemicus ATCC 35246",
+      "bestKeggAssembly": "GCA_000219765.1",
+      "candidates": [
+        {
+          "code": "sez",
+          "name": "Streptococcus equi subsp. zooepidemicus MGCS10565",
+          "tnumber": "T00746",
+          "assembly": "GCA_000020765.1"
+        },
+        {
+          "code": "seq",
+          "name": "Streptococcus equi subsp. zooepidemicus H70",
+          "tnumber": "T00871",
+          "assembly": "GCA_000026605.1"
+        },
+        {
+          "code": "sezo",
+          "name": "Streptococcus equi subsp. zooepidemicus ATCC 35246",
+          "tnumber": "T02355",
+          "assembly": "GCA_000219765.1"
+        },
+        {
+          "code": "sequ",
+          "name": "Streptococcus equi subsp. zooepidemicus CY",
+          "tnumber": "T03306",
+          "assembly": "GCA_000696505.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_003813065.1",
+      "strainKey": "Bifidobacterium breve KCCM42255",
+      "genus": "Bifidobacterium",
+      "species": "breve",
+      "strainId": "KCCM42255",
+      "tier": "species",
+      "bestKeggCode": "bbv",
+      "bestKeggName": "Bifidobacterium breve ACS-071-V-Sch8b",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "bbv",
+          "name": "Bifidobacterium breve ACS-071-V-Sch8b",
+          "tnumber": "T01844",
+          "assembly": "GCA_000213865.1"
+        },
+        {
+          "code": "bbru",
+          "name": "Bifidobacterium breve UCC2003",
+          "tnumber": "T02534",
+          "assembly": "GCA_000220135.1"
+        },
+        {
+          "code": "bbre",
+          "name": "Bifidobacterium breve 12L",
+          "tnumber": "T03118",
+          "assembly": "GCA_000568955.2"
+        },
+        {
+          "code": "bbrv",
+          "name": "Bifidobacterium breve 689b",
+          "tnumber": "T03119",
+          "assembly": "GCA_000569055.1"
+        },
+        {
+          "code": "bbrj",
+          "name": "Bifidobacterium breve JCM 7017",
+          "tnumber": "T03120",
+          "assembly": "GCA_000568975.1"
+        },
+        {
+          "code": "bbrc",
+          "name": "Bifidobacterium breve JCM 7019",
+          "tnumber": "T03121",
+          "assembly": "GCA_000569015.1"
+        },
+        {
+          "code": "bbrn",
+          "name": "Bifidobacterium breve NCFB 2258",
+          "tnumber": "T03122",
+          "assembly": "GCA_000569035.1"
+        },
+        {
+          "code": "bbrs",
+          "name": "Bifidobacterium breve S27",
+          "tnumber": "T03123",
+          "assembly": "GCA_000569075.1"
+        },
+        {
+          "code": "bbrd",
+          "name": "Bifidobacterium breve DSM 20213 = JCM 1192",
+          "tnumber": "T04525",
+          "assembly": "GCA_001025175.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_000260715.1",
+      "strainKey": "Bifidobacterium animalis KCCM11209",
+      "genus": "Bifidobacterium",
+      "species": "animalis",
+      "strainId": "KCCM11209",
+      "tier": "assembly",
+      "bestKeggCode": "bni",
+      "bestKeggName": "Bifidobacterium animalis subsp. animalis ATCC 25527",
+      "bestKeggAssembly": "GCA_000260715.1",
+      "candidates": [
+        {
+          "code": "bla",
+          "name": "Bifidobacterium animalis subsp. lactis AD011",
+          "tnumber": "T00819",
+          "assembly": "GCA_000021425.1"
+        },
+        {
+          "code": "blc",
+          "name": "Bifidobacterium animalis subsp. lactis Bl-04",
+          "tnumber": "T00923",
+          "assembly": "GCA_000022705.1"
+        },
+        {
+          "code": "blt",
+          "name": "Bifidobacterium animalis subsp. lactis DSM 10140",
+          "tnumber": "T00924",
+          "assembly": "GCA_000022965.1"
+        },
+        {
+          "code": "bbb",
+          "name": "Bifidobacterium animalis subsp. lactis BB-12",
+          "tnumber": "T01840",
+          "assembly": "GCA_000025245.2"
+        },
+        {
+          "code": "bbc",
+          "name": "Bifidobacterium animalis subsp. lactis BLC1",
+          "tnumber": "T01841",
+          "assembly": "GCA_000224965.2"
+        },
+        {
+          "code": "bnm",
+          "name": "Bifidobacterium animalis subsp. lactis CNCM I-2494",
+          "tnumber": "T01842",
+          "assembly": "GCA_000220885.1"
+        },
+        {
+          "code": "blv",
+          "name": "Bifidobacterium animalis subsp. lactis V9",
+          "tnumber": "T01843",
+          "assembly": "GCA_000092765.1"
+        },
+        {
+          "code": "bni",
+          "name": "Bifidobacterium animalis subsp. animalis ATCC 25527",
+          "tnumber": "T02047",
+          "assembly": "GCA_000260715.1"
+        },
+        {
+          "code": "blw",
+          "name": "Bifidobacterium animalis subsp. lactis B420",
+          "tnumber": "T02079",
+          "assembly": "GCA_000277325.1"
+        },
+        {
+          "code": "bls",
+          "name": "Bifidobacterium animalis subsp. lactis Bi-07",
+          "tnumber": "T02080",
+          "assembly": "GCA_000277345.1"
+        },
+        {
+          "code": "bani",
+          "name": "Bifidobacterium animalis subsp. lactis Bl12",
+          "tnumber": "T02712",
+          "assembly": "GCA_000414215.2"
+        },
+        {
+          "code": "banl",
+          "name": "Bifidobacterium animalis subsp. lactis ATCC 27673",
+          "tnumber": "T02862",
+          "assembly": "GCA_000471945.1"
+        },
+        {
+          "code": "banm",
+          "name": "Bifidobacterium animalis RH",
+          "tnumber": "T03481",
+          "assembly": "GCA_000695895.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_000771105.1",
+      "strainKey": "Bifidobacterium longum KCCM11953",
+      "genus": "Bifidobacterium",
+      "species": "longum",
+      "strainId": "KCCM11953",
+      "tier": "species",
+      "bestKeggCode": "blo",
+      "bestKeggName": "Bifidobacterium longum NCC2705",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "blo",
+          "name": "Bifidobacterium longum NCC2705",
+          "tnumber": "T00094",
+          "assembly": "GCA_000007525.1"
+        },
+        {
+          "code": "blj",
+          "name": "Bifidobacterium longum DJO10A",
+          "tnumber": "T00707",
+          "assembly": "GCA_000008945.1"
+        },
+        {
+          "code": "bln",
+          "name": "Bifidobacterium longum subsp. infantis ATCC 15697 (JGI)",
+          "tnumber": "T00794",
+          "assembly": "GCA_000020425.1"
+        },
+        {
+          "code": "bll",
+          "name": "Bifidobacterium longum subsp. longum JDM301",
+          "tnumber": "T01240",
+          "assembly": "GCA_000092325.1"
+        },
+        {
+          "code": "blb",
+          "name": "Bifidobacterium longum subsp. longum BBMN68",
+          "tnumber": "T01345",
+          "assembly": "GCA_000166315.1"
+        },
+        {
+          "code": "blm",
+          "name": "Bifidobacterium longum subsp. longum JCM 1217",
+          "tnumber": "T01419",
+          "assembly": "GCA_000196555.1"
+        },
+        {
+          "code": "blf",
+          "name": "Bifidobacterium longum subsp. infantis 157F",
+          "tnumber": "T01420",
+          "assembly": "GCA_000196575.1"
+        },
+        {
+          "code": "blk",
+          "name": "Bifidobacterium longum subsp. longum KACC 91563",
+          "tnumber": "T01845",
+          "assembly": "GCA_000219455.1"
+        },
+        {
+          "code": "blon",
+          "name": "Bifidobacterium longum subsp. infantis ATCC 15697 (Tokyo)",
+          "tnumber": "T02092",
+          "assembly": "GCA_000269965.1"
+        },
+        {
+          "code": "blg",
+          "name": "Bifidobacterium longum subsp. longum F8",
+          "tnumber": "T02580",
+          "assembly": "GCA_000210755.1"
+        },
+        {
+          "code": "blx",
+          "name": "Bifidobacterium longum BXY01",
+          "tnumber": "T03387",
+          "assembly": "GCA_000730205.1"
+        },
+        {
+          "code": "blz",
+          "name": "Bifidobacterium longum subsp. longum GT15",
+          "tnumber": "T03452",
+          "assembly": "GCA_000772485.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_000466525.1",
+      "strainKey": "Bifidobacterium bifidum KCCM12096",
+      "genus": "Bifidobacterium",
+      "species": "bifidum",
+      "strainId": "KCCM12096",
+      "tier": "species",
+      "bestKeggCode": "bbi",
+      "bestKeggName": "Bifidobacterium bifidum S17",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "bbi",
+          "name": "Bifidobacterium bifidum S17",
+          "tnumber": "T01328",
+          "assembly": "GCA_000164965.1"
+        },
+        {
+          "code": "bbp",
+          "name": "Bifidobacterium bifidum PRL2010",
+          "tnumber": "T01340",
+          "assembly": "GCA_000165905.1"
+        },
+        {
+          "code": "bbf",
+          "name": "Bifidobacterium bifidum BGN4",
+          "tnumber": "T02135",
+          "assembly": "GCA_000265095.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_031316715.1",
+      "strainKey": "Bacillus coagulans KCCM 11715",
+      "genus": "Bacillus",
+      "species": "coagulans",
+      "strainId": "KCCM 11715",
+      "tier": "species",
+      "bestKeggCode": "bck",
+      "bestKeggName": "Heyndrickxia coagulans 2-6 (Bacillus coagulans 2-6)",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "bck",
+          "name": "Heyndrickxia coagulans 2-6 (Bacillus coagulans 2-6)",
+          "tnumber": "T01527",
+          "assembly": "GCA_000217835.1"
+        },
+        {
+          "code": "bag",
+          "name": "Heyndrickxia coagulans 36D1 (Bacillus coagulans 36D1)",
+          "tnumber": "T01628",
+          "assembly": "GCA_000169195.2"
+        },
+        {
+          "code": "bcoa",
+          "name": "Heyndrickxia coagulans DSM 1 = ATCC 7050 (Bacillus coagulans DSM 1 = ATCC 7050)",
+          "tnumber": "T03712",
+          "assembly": "GCA_000832905.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_006094295.1",
+      "strainKey": "Bacillus cereus KCTC 3624",
+      "genus": "Bacillus",
+      "species": "cereus",
+      "strainId": "KCTC 3624",
+      "tier": "species",
+      "bestKeggCode": "bce",
+      "bestKeggName": "Bacillus cereus ATCC 14579",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "bce",
+          "name": "Bacillus cereus ATCC 14579",
+          "tnumber": "T00127",
+          "assembly": "GCA_000007825.1"
+        },
+        {
+          "code": "bca",
+          "name": "Bacillus cereus ATCC 10987",
+          "tnumber": "T00162",
+          "assembly": "GCA_000008005.1"
+        },
+        {
+          "code": "bcz",
+          "name": "Bacillus cereus E33L (zebra killer)",
+          "tnumber": "T00198",
+          "assembly": "GCA_000011625.1"
+        },
+        {
+          "code": "bcr",
+          "name": "Bacillus cereus AH187",
+          "tnumber": "T00799",
+          "assembly": "GCA_000021225.1"
+        },
+        {
+          "code": "bcb",
+          "name": "Bacillus cereus B4264",
+          "tnumber": "T00805",
+          "assembly": "GCA_000021205.1"
+        },
+        {
+          "code": "bcu",
+          "name": "Bacillus cereus AH820",
+          "tnumber": "T00814",
+          "assembly": "GCA_000021785.1"
+        },
+        {
+          "code": "bcg",
+          "name": "Bacillus cereus G9842",
+          "tnumber": "T00815",
+          "assembly": "GCA_000021305.1"
+        },
+        {
+          "code": "bcq",
+          "name": "Bacillus cereus Q1",
+          "tnumber": "T00852",
+          "assembly": "GCA_000013065.1"
+        },
+        {
+          "code": "bcx",
+          "name": "Bacillus cereus 03BB102",
+          "tnumber": "T00869",
+          "assembly": "GCA_000022505.1"
+        },
+        {
+          "code": "bal",
+          "name": "Bacillus cereus biovar anthracis CI",
+          "tnumber": "T01279",
+          "assembly": "GCA_000143605.1"
+        },
+        {
+          "code": "bnc",
+          "name": "Bacillus cereus NC7401",
+          "tnumber": "T01686",
+          "assembly": "GCA_000283675.1"
+        },
+        {
+          "code": "bcf",
+          "name": "Bacillus cereus F837/76",
+          "tnumber": "T01703",
+          "assembly": "GCA_000239195.1"
+        },
+        {
+          "code": "bcer",
+          "name": "Bacillus cereus FRI-35",
+          "tnumber": "T02291",
+          "assembly": "GCA_000292415.1"
+        },
+        {
+          "code": "bcef",
+          "name": "Bacillus cereus FT9",
+          "tnumber": "T03417",
+          "assembly": "GCA_000724585.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_053713335.1",
+      "strainKey": "Bacillus subtilis KACC 10854",
+      "genus": "Bacillus",
+      "species": "subtilis",
+      "strainId": "KACC 10854",
+      "tier": "species",
+      "bestKeggCode": "bsu",
+      "bestKeggName": "Bacillus subtilis subsp. subtilis 168",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "bsu",
+          "name": "Bacillus subtilis subsp. subtilis 168",
+          "tnumber": "T00010",
+          "assembly": "GCF_000009045.1"
+        },
+        {
+          "code": "bss",
+          "name": "Bacillus subtilis subsp. spizizenii W23",
+          "tnumber": "T01302",
+          "assembly": "GCA_000146565.1"
+        },
+        {
+          "code": "bsn",
+          "name": "Bacillus subtilis BSn5",
+          "tnumber": "T01417",
+          "assembly": "GCA_000186745.1"
+        },
+        {
+          "code": "bst",
+          "name": "Bacillus spizizenii TU-B-10 (Bacillus subtilis subsp. spizizenii TU-B-10)",
+          "tnumber": "T01635",
+          "assembly": "GCA_000227465.1"
+        },
+        {
+          "code": "bsr",
+          "name": "Bacillus subtilis subsp. subtilis RO-NN-1",
+          "tnumber": "T01837",
+          "assembly": "GCA_000227485.1"
+        },
+        {
+          "code": "bsq",
+          "name": "Bacillus subtilis QB928",
+          "tnumber": "T02292",
+          "assembly": "GCA_000293765.1"
+        },
+        {
+          "code": "bsl",
+          "name": "Bacillus subtilis subsp. subtilis BSP1",
+          "tnumber": "T02384",
+          "assembly": "GCA_000321395.1"
+        },
+        {
+          "code": "bsx",
+          "name": "Bacillus subtilis XF-1",
+          "tnumber": "T02459",
+          "assembly": "GCA_000338735.1"
+        },
+        {
+          "code": "bsh",
+          "name": "Bacillus subtilis subsp. subtilis 6051-HGW",
+          "tnumber": "T02503",
+          "assembly": "GCA_000344745.1"
+        },
+        {
+          "code": "bsy",
+          "name": "Bacillus subtilis subsp. subtilis BAB-1",
+          "tnumber": "T02520",
+          "assembly": "GCA_000349795.1"
+        },
+        {
+          "code": "bso",
+          "name": "Bacillus subtilis subsp. natto BEST195",
+          "tnumber": "T02607",
+          "assembly": "GCA_000209795.2"
+        },
+        {
+          "code": "bsp",
+          "name": "Bacillus subtilis PY79",
+          "tnumber": "T02937",
+          "assembly": "GCA_000497485.1"
+        },
+        {
+          "code": "bsut",
+          "name": "Bacillus subtilis subsp. subtilis AG1839",
+          "tnumber": "T03442",
+          "assembly": "GCA_000699525.1"
+        },
+        {
+          "code": "bsul",
+          "name": "Bacillus subtilis subsp. subtilis JH642 AG174",
+          "tnumber": "T03443",
+          "assembly": "GCA_000699465.1"
+        },
+        {
+          "code": "bsus",
+          "name": "Bacillus subtilis subsp. subtilis OH 131.1",
+          "tnumber": "T03469",
+          "assembly": "GCA_000706705.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_054100915.1",
+      "strainKey": "Bacillus amyloliquefaciens KACC 12067",
+      "genus": "Bacillus",
+      "species": "amyloliquefaciens",
+      "strainId": "KACC 12067",
+      "tier": "species",
+      "bestKeggCode": "bao",
+      "bestKeggName": "Bacillus amyloliquefaciens DSM 7",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "bao",
+          "name": "Bacillus amyloliquefaciens DSM 7",
+          "tnumber": "T01321",
+          "assembly": "GCA_000196735.1"
+        },
+        {
+          "code": "baq",
+          "name": "Bacillus velezensis CAU B946 (Bacillus amyloliquefaciens subsp. plantarum CAU B946)",
+          "tnumber": "T01692",
+          "assembly": "GCA_000283695.1"
+        },
+        {
+          "code": "baz",
+          "name": "Bacillus amyloliquefaciens TA208",
+          "tnumber": "T01824",
+          "assembly": "GCA_000195515.1"
+        },
+        {
+          "code": "bql",
+          "name": "Bacillus amyloliquefaciens LL3",
+          "tnumber": "T01835",
+          "assembly": "GCA_000204275.1"
+        },
+        {
+          "code": "bxh",
+          "name": "Bacillus amyloliquefaciens XH7",
+          "tnumber": "T01836",
+          "assembly": "GCA_000221645.1"
+        },
+        {
+          "code": "bya",
+          "name": "Bacillus velezensis YAU B9601-Y2 (Bacillus amyloliquefaciens subsp. plantarum YAU B9601-Y2)",
+          "tnumber": "T02050",
+          "assembly": "GCA_000284395.1"
+        },
+        {
+          "code": "bqy",
+          "name": "Bacillus velezensis YAU B9601-Y2 (Bacillus amyloliquefaciens Y2)",
+          "tnumber": "T02108",
+          "assembly": "GCA_000262385.1"
+        },
+        {
+          "code": "bami",
+          "name": "Bacillus amyloliquefaciens IT-45",
+          "tnumber": "T02462",
+          "assembly": "GCA_000242855.2"
+        },
+        {
+          "code": "baml",
+          "name": "Bacillus velezensis UCMB5036 (Bacillus amyloliquefaciens subsp. plantarum UCMB5036)",
+          "tnumber": "T02480",
+          "assembly": "GCA_000341875.1"
+        },
+        {
+          "code": "bamc",
+          "name": "Bacillus amyloliquefaciens CC178",
+          "tnumber": "T02893",
+          "assembly": "GCA_000494835.1"
+        },
+        {
+          "code": "bamf",
+          "name": "Bacillus amyloliquefaciens LFB112",
+          "tnumber": "T02965",
+          "assembly": "GCA_000508265.1"
+        },
+        {
+          "code": "bamy",
+          "name": "Bacillus velezensis SQR9 (Bacillus amyloliquefaciens SQR9)",
+          "tnumber": "T03384",
+          "assembly": "GCA_000685725.1"
+        },
+        {
+          "code": "lao",
+          "name": "Lentibacillus amyloliquefaciens LAM0015",
+          "tnumber": "T04204",
+          "assembly": "GCA_001307805.2"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_001461835.1",
+      "strainKey": "Bacillus velezensis KACC 18228",
+      "genus": "Bacillus",
+      "species": "velezensis",
+      "strainId": "KACC 18228",
+      "tier": "species",
+      "bestKeggCode": "bay",
+      "bestKeggName": "Bacillus velezensis FZB42",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "bay",
+          "name": "Bacillus velezensis FZB42",
+          "tnumber": "T00582",
+          "assembly": "GCA_000015785.2"
+        },
+        {
+          "code": "baq",
+          "name": "Bacillus velezensis CAU B946 (Bacillus amyloliquefaciens subsp. plantarum CAU B946)",
+          "tnumber": "T01692",
+          "assembly": "GCA_000283695.1"
+        },
+        {
+          "code": "bya",
+          "name": "Bacillus velezensis YAU B9601-Y2 (Bacillus amyloliquefaciens subsp. plantarum YAU B9601-Y2)",
+          "tnumber": "T02050",
+          "assembly": "GCA_000284395.1"
+        },
+        {
+          "code": "bqy",
+          "name": "Bacillus velezensis YAU B9601-Y2 (Bacillus amyloliquefaciens Y2)",
+          "tnumber": "T02108",
+          "assembly": "GCA_000262385.1"
+        },
+        {
+          "code": "bamp",
+          "name": "Bacillus velezensis AS43.3",
+          "tnumber": "T02382",
+          "assembly": "GCA_000319475.1"
+        },
+        {
+          "code": "baml",
+          "name": "Bacillus velezensis UCMB5036 (Bacillus amyloliquefaciens subsp. plantarum UCMB5036)",
+          "tnumber": "T02480",
+          "assembly": "GCA_000341875.1"
+        },
+        {
+          "code": "bama",
+          "name": "Bacillus velezensis UCMB5033 (Bacillus methylotrophicus UCMB5033)",
+          "tnumber": "T02795",
+          "assembly": "GCA_000455565.1"
+        },
+        {
+          "code": "bamn",
+          "name": "Bacillus velezensis UCMB5113 (Bacillus methylotrophicus UCMB5113)",
+          "tnumber": "T02796",
+          "assembly": "GCA_000455585.1"
+        },
+        {
+          "code": "bamb",
+          "name": "Bacillus velezensis NAU-B3",
+          "tnumber": "T02859",
+          "assembly": "GCA_000493375.1"
+        },
+        {
+          "code": "bamt",
+          "name": "Bacillus velezensis TrigoCor1448",
+          "tnumber": "T03161",
+          "assembly": "GCA_000583065.1"
+        },
+        {
+          "code": "bamy",
+          "name": "Bacillus velezensis SQR9 (Bacillus amyloliquefaciens SQR9)",
+          "tnumber": "T03384",
+          "assembly": "GCA_000685725.1"
+        },
+        {
+          "code": "bmp",
+          "name": "Bacillus velezensis JS25R (Bacillus methylotrophicus JS25R)",
+          "tnumber": "T03423",
+          "assembly": "GCA_000769555.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_003697165.2",
+      "strainKey": "Escherichia coli KCTC 2441",
+      "genus": "Escherichia",
+      "species": "coli",
+      "strainId": "KCTC 2441",
+      "tier": "species",
+      "bestKeggCode": "eco",
+      "bestKeggName": "Escherichia coli K-12 MG1655",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "eco",
+          "name": "Escherichia coli K-12 MG1655",
+          "tnumber": "T00007",
+          "assembly": "GCF_000005845.2"
+        },
+        {
+          "code": "ece",
+          "name": "Escherichia coli O157:H7 EDL933 (EHEC)",
+          "tnumber": "T00044",
+          "assembly": "GCA_000006665.1"
+        },
+        {
+          "code": "ecs",
+          "name": "Escherichia coli O157:H7 Sakai (EHEC)",
+          "tnumber": "T00048",
+          "assembly": "GCF_000008865.2"
+        },
+        {
+          "code": "ecj",
+          "name": "Escherichia coli K-12 W3110",
+          "tnumber": "T00068",
+          "assembly": "GCA_000010245.1"
+        },
+        {
+          "code": "ecc",
+          "name": "Escherichia coli O6:K2:H1 CFT073 (UPEC)",
+          "tnumber": "T00106",
+          "assembly": "GCA_000007445.1"
+        },
+        {
+          "code": "eci",
+          "name": "Escherichia coli O18:K1:H7 UTI89 (UPEC)",
+          "tnumber": "T00338",
+          "assembly": "GCA_000013265.1"
+        },
+        {
+          "code": "ecp",
+          "name": "Escherichia coli O6:K15:H31 536 (UPEC)",
+          "tnumber": "T00373",
+          "assembly": "GCA_000013305.1"
+        },
+        {
+          "code": "ecv",
+          "name": "Escherichia coli APEC O1 (Avian pathogenic Escherichia coli)",
+          "tnumber": "T00425",
+          "assembly": "GCA_000014845.1"
+        },
+        {
+          "code": "ecw",
+          "name": "Escherichia coli O139:H28 E24377A (ETEC)",
+          "tnumber": "T00590",
+          "assembly": "GCA_000017745.1"
+        },
+        {
+          "code": "ecx",
+          "name": "Escherichia coli O9 HS (commensal strain)",
+          "tnumber": "T00591",
+          "assembly": "GCA_000017765.1"
+        },
+        {
+          "code": "ecd",
+          "name": "Escherichia coli K-12 DH10B",
+          "tnumber": "T00666",
+          "assembly": "GCA_000019425.1"
+        },
+        {
+          "code": "ecm",
+          "name": "Escherichia coli SMS-3-5 (environmental isolate)",
+          "tnumber": "T00672",
+          "assembly": "GCA_000019645.1"
+        },
+        {
+          "code": "ecl",
+          "name": "Escherichia coli ATCC 8739",
+          "tnumber": "T00697",
+          "assembly": "GCA_000019385.1"
+        },
+        {
+          "code": "ecf",
+          "name": "Escherichia coli O157:H7 EC4115 (EHEC)",
+          "tnumber": "T00778",
+          "assembly": "GCA_000021125.1"
+        },
+        {
+          "code": "ecy",
+          "name": "Escherichia coli O152:H28 SE11 (commensal strain)",
+          "tnumber": "T00784",
+          "assembly": "GCA_000010385.1"
+        },
+        {
+          "code": "ecg",
+          "name": "Escherichia coli O127:H6 E2348/69 (EPEC)",
+          "tnumber": "T00796",
+          "assembly": "GCA_000026545.1"
+        },
+        {
+          "code": "eck",
+          "name": "Escherichia coli 55989 (EAEC)",
+          "tnumber": "T00826",
+          "assembly": "GCA_000026245.1"
+        },
+        {
+          "code": "ecq",
+          "name": "Escherichia coli O81 ED1a (commensal strain)",
+          "tnumber": "T00827",
+          "assembly": "GCA_000026305.1"
+        },
+        {
+          "code": "ecr",
+          "name": "Escherichia coli O8 IAI1 (commensal strain)",
+          "tnumber": "T00828",
+          "assembly": "GCA_000026265.1"
+        },
+        {
+          "code": "ect",
+          "name": "Escherichia coli O7:K1 IAI39 (ExPEC)",
+          "tnumber": "T00829",
+          "assembly": "GCA_000026345.1"
+        },
+        {
+          "code": "ecz",
+          "name": "Escherichia coli O45:K1:H7 S88 (ExPEC)",
+          "tnumber": "T00830",
+          "assembly": "GCA_000026285.2"
+        },
+        {
+          "code": "eum",
+          "name": "Escherichia coli O17:K52:H18 UMN026 (ExPEC)",
+          "tnumber": "T00831",
+          "assembly": "GCA_000026325.2"
+        },
+        {
+          "code": "elf",
+          "name": "Escherichia coli LF82",
+          "tnumber": "T00854",
+          "assembly": "GCA_000284495.1"
+        },
+        {
+          "code": "ebw",
+          "name": "Escherichia coli BW2952 (K-12 MC41000 with placMu50 fusion)",
+          "tnumber": "T00913",
+          "assembly": "GCA_000022345.1"
+        },
+        {
+          "code": "ebl",
+          "name": "Escherichia coli BL21(DE3)",
+          "tnumber": "T00931",
+          "assembly": "GCA_000022665.2"
+        },
+        {
+          "code": "ebd",
+          "name": "Escherichia coli BL21-Gold(DE3)pLysS AG",
+          "tnumber": "T00939",
+          "assembly": "GCA_000023665.1"
+        },
+        {
+          "code": "ebr",
+          "name": "Escherichia coli B REL606",
+          "tnumber": "T00944",
+          "assembly": "GCA_000017985.1"
+        },
+        {
+          "code": "etw",
+          "name": "Escherichia coli O157:H7 TW14359 (EHEC)",
+          "tnumber": "T00949",
+          "assembly": "GCA_000022225.1"
+        },
+        {
+          "code": "eoh",
+          "name": "Escherichia coli O103:H2 12009 (EHEC)",
+          "tnumber": "T01096",
+          "assembly": "GCA_000010745.1"
+        },
+        {
+          "code": "eoi",
+          "name": "Escherichia coli O111:H- 11128 (EHEC)",
+          "tnumber": "T01097",
+          "assembly": "GCA_000010765.1"
+        },
+        {
+          "code": "eoj",
+          "name": "Escherichia coli O26:H11 11368 (EHEC)",
+          "tnumber": "T01098",
+          "assembly": "GCA_000091005.1"
+        },
+        {
+          "code": "eok",
+          "name": "Escherichia coli O55:H7 CB9615 (atypical EPEC)",
+          "tnumber": "T01190",
+          "assembly": "GCA_000025165.1"
+        },
+        {
+          "code": "eab",
+          "name": "Escherichia coli ABU 83972",
+          "tnumber": "T01995",
+          "assembly": "GCA_000148365.1"
+        },
+        {
+          "code": "edh",
+          "name": "Escherichia coli DH1",
+          "tnumber": "T01996",
+          "assembly": "GCA_000023365.1"
+        },
+        {
+          "code": "eih",
+          "name": "Escherichia coli O18:K1:H7 IHE3034 (ExPEC)",
+          "tnumber": "T01997",
+          "assembly": "GCA_000025745.1"
+        },
+        {
+          "code": "ena",
+          "name": "Escherichia coli NA114 (UPEC)",
+          "tnumber": "T01998",
+          "assembly": "GCA_000214765.3"
+        },
+        {
+          "code": "eoc",
+          "name": "Escherichia coli O7:K1 CE10",
+          "tnumber": "T01999",
+          "assembly": "GCA_000227625.1"
+        },
+        {
+          "code": "elu",
+          "name": "Escherichia coli UM146",
+          "tnumber": "T02000",
+          "assembly": "GCA_000148605.1"
+        },
+        {
+          "code": "eun",
+          "name": "Escherichia coli UMNK88 (ETEC, porcine)",
+          "tnumber": "T02001",
+          "assembly": "GCA_000212715.2"
+        },
+        {
+          "code": "elw",
+          "name": "Escherichia coli W",
+          "tnumber": "T02002",
+          "assembly": "GCA_000184185.1"
+        },
+        {
+          "code": "elc",
+          "name": "Escherichia coli clone D i14",
+          "tnumber": "T02003",
+          "assembly": "GCA_000233895.1"
+        },
+        {
+          "code": "eld",
+          "name": "Escherichia coli clone D i2",
+          "tnumber": "T02004",
+          "assembly": "GCA_000233875.1"
+        },
+        {
+          "code": "elp",
+          "name": "Escherichia coli P12b",
+          "tnumber": "T02030",
+          "assembly": "GCA_000257275.1"
+        },
+        {
+          "code": "elr",
+          "name": "Escherichia coli O55:H7 RM12579 (EPEC)",
+          "tnumber": "T02066",
+          "assembly": "GCA_000245515.1"
+        },
+        {
+          "code": "elo",
+          "name": "Escherichia coli O44:H18 042 (EAEC)",
+          "tnumber": "T02067",
+          "assembly": "GCA_000027125.1"
+        },
+        {
+          "code": "eln",
+          "name": "Escherichia coli O83:H1 NRG 857C (AIEC)",
+          "tnumber": "T02068",
+          "assembly": "GCA_000183345.1"
+        },
+        {
+          "code": "elh",
+          "name": "Escherichia coli O78:H11:K80 H10407 (ETEC)",
+          "tnumber": "T02069",
+          "assembly": "GCA_000210475.1"
+        },
+        {
+          "code": "ese",
+          "name": "Escherichia coli O150:H5 SE15 (commensal)",
+          "tnumber": "T02077",
+          "assembly": "GCA_000010485.1"
+        },
+        {
+          "code": "ebe",
+          "name": "Escherichia coli BL21(DE3)",
+          "tnumber": "T02096",
+          "assembly": "GCA_000009565.2"
+        },
+        {
+          "code": "ell",
+          "name": "Escherichia coli W",
+          "tnumber": "T02101",
+          "assembly": "GCA_000258145.1"
+        },
+        {
+          "code": "edj",
+          "name": "Escherichia coli DH1",
+          "tnumber": "T02102",
+          "assembly": "GCA_000270105.1"
+        },
+        {
+          "code": "ekf",
+          "name": "Escherichia coli KO11FL",
+          "tnumber": "T02104",
+          "assembly": "GCA_000258025.1"
+        },
+        {
+          "code": "elx",
+          "name": "Escherichia coli O157:H7 Xuzhou21 (EHEC)",
+          "tnumber": "T02122",
+          "assembly": "GCA_000262125.1"
+        },
+        {
+          "code": "eso",
+          "name": "Escherichia coli O104:H4 2009EL-2071 (EAEC)",
+          "tnumber": "T02256",
+          "assembly": "GCA_000299475.1"
+        },
+        {
+          "code": "esl",
+          "name": "Escherichia coli O104:H4 2011C-3493 (EAEC)",
+          "tnumber": "T02257",
+          "assembly": "GCA_000299455.1"
+        },
+        {
+          "code": "esm",
+          "name": "Escherichia coli O104:H4 2009EL-2050 (EAEC)",
+          "tnumber": "T02316",
+          "assembly": "GCA_000299255.1"
+        },
+        {
+          "code": "ecoa",
+          "name": "Escherichia coli APEC O78 (APEC)",
+          "tnumber": "T02445",
+          "assembly": "GCA_000332755.1"
+        },
+        {
+          "code": "ecok",
+          "name": "Escherichia coli K-12 MDS42",
+          "tnumber": "T02541",
+          "assembly": "GCA_000350185.1"
+        },
+        {
+          "code": "ecol",
+          "name": "Escherichia coli LY180",
+          "tnumber": "T02846",
+          "assembly": "GCA_000468515.1"
+        },
+        {
+          "code": "ecoi",
+          "name": "Escherichia coli O18:K1 PMV-1 (ExPEC)",
+          "tnumber": "T02847",
+          "assembly": "GCA_000493595.1"
+        },
+        {
+          "code": "ecoj",
+          "name": "Escherichia coli JJ1886",
+          "tnumber": "T02896",
+          "assembly": "GCA_000493755.1"
+        },
+        {
+          "code": "ecoo",
+          "name": "Escherichia coli O145:H28 RM13514 (EHEC)",
+          "tnumber": "T03010",
+          "assembly": "GCA_000520035.1"
+        },
+        {
+          "code": "ecoh",
+          "name": "Escherichia coli O145:H28 RM13516 (EHEC)",
+          "tnumber": "T03011",
+          "assembly": "GCA_000520055.1"
+        },
+        {
+          "code": "ecos",
+          "name": "Escherichia coli O25b:K100:H4-ST131 EC958 (UPEC)",
+          "tnumber": "T04373",
+          "assembly": "GCA_000285655.3"
+        },
+        {
+          "code": "ecob",
+          "name": "Escherichia coli SHuffle B C3029",
+          "tnumber": "T09610",
+          "assembly": "GCA_001559635.1"
+        },
+        {
+          "code": "ecoc",
+          "name": "Escherichia coli SHuffle K-12 C3026",
+          "tnumber": "T09611",
+          "assembly": "GCA_001559675.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_000982435.1",
+      "strainKey": "Escherichia coli DH5a",
+      "genus": "Escherichia",
+      "species": "coli",
+      "strainId": "DH5a",
+      "tier": "species",
+      "bestKeggCode": "eco",
+      "bestKeggName": "Escherichia coli K-12 MG1655",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "eco",
+          "name": "Escherichia coli K-12 MG1655",
+          "tnumber": "T00007",
+          "assembly": "GCF_000005845.2"
+        },
+        {
+          "code": "ece",
+          "name": "Escherichia coli O157:H7 EDL933 (EHEC)",
+          "tnumber": "T00044",
+          "assembly": "GCA_000006665.1"
+        },
+        {
+          "code": "ecs",
+          "name": "Escherichia coli O157:H7 Sakai (EHEC)",
+          "tnumber": "T00048",
+          "assembly": "GCF_000008865.2"
+        },
+        {
+          "code": "ecj",
+          "name": "Escherichia coli K-12 W3110",
+          "tnumber": "T00068",
+          "assembly": "GCA_000010245.1"
+        },
+        {
+          "code": "ecc",
+          "name": "Escherichia coli O6:K2:H1 CFT073 (UPEC)",
+          "tnumber": "T00106",
+          "assembly": "GCA_000007445.1"
+        },
+        {
+          "code": "eci",
+          "name": "Escherichia coli O18:K1:H7 UTI89 (UPEC)",
+          "tnumber": "T00338",
+          "assembly": "GCA_000013265.1"
+        },
+        {
+          "code": "ecp",
+          "name": "Escherichia coli O6:K15:H31 536 (UPEC)",
+          "tnumber": "T00373",
+          "assembly": "GCA_000013305.1"
+        },
+        {
+          "code": "ecv",
+          "name": "Escherichia coli APEC O1 (Avian pathogenic Escherichia coli)",
+          "tnumber": "T00425",
+          "assembly": "GCA_000014845.1"
+        },
+        {
+          "code": "ecw",
+          "name": "Escherichia coli O139:H28 E24377A (ETEC)",
+          "tnumber": "T00590",
+          "assembly": "GCA_000017745.1"
+        },
+        {
+          "code": "ecx",
+          "name": "Escherichia coli O9 HS (commensal strain)",
+          "tnumber": "T00591",
+          "assembly": "GCA_000017765.1"
+        },
+        {
+          "code": "ecd",
+          "name": "Escherichia coli K-12 DH10B",
+          "tnumber": "T00666",
+          "assembly": "GCA_000019425.1"
+        },
+        {
+          "code": "ecm",
+          "name": "Escherichia coli SMS-3-5 (environmental isolate)",
+          "tnumber": "T00672",
+          "assembly": "GCA_000019645.1"
+        },
+        {
+          "code": "ecl",
+          "name": "Escherichia coli ATCC 8739",
+          "tnumber": "T00697",
+          "assembly": "GCA_000019385.1"
+        },
+        {
+          "code": "ecf",
+          "name": "Escherichia coli O157:H7 EC4115 (EHEC)",
+          "tnumber": "T00778",
+          "assembly": "GCA_000021125.1"
+        },
+        {
+          "code": "ecy",
+          "name": "Escherichia coli O152:H28 SE11 (commensal strain)",
+          "tnumber": "T00784",
+          "assembly": "GCA_000010385.1"
+        },
+        {
+          "code": "ecg",
+          "name": "Escherichia coli O127:H6 E2348/69 (EPEC)",
+          "tnumber": "T00796",
+          "assembly": "GCA_000026545.1"
+        },
+        {
+          "code": "eck",
+          "name": "Escherichia coli 55989 (EAEC)",
+          "tnumber": "T00826",
+          "assembly": "GCA_000026245.1"
+        },
+        {
+          "code": "ecq",
+          "name": "Escherichia coli O81 ED1a (commensal strain)",
+          "tnumber": "T00827",
+          "assembly": "GCA_000026305.1"
+        },
+        {
+          "code": "ecr",
+          "name": "Escherichia coli O8 IAI1 (commensal strain)",
+          "tnumber": "T00828",
+          "assembly": "GCA_000026265.1"
+        },
+        {
+          "code": "ect",
+          "name": "Escherichia coli O7:K1 IAI39 (ExPEC)",
+          "tnumber": "T00829",
+          "assembly": "GCA_000026345.1"
+        },
+        {
+          "code": "ecz",
+          "name": "Escherichia coli O45:K1:H7 S88 (ExPEC)",
+          "tnumber": "T00830",
+          "assembly": "GCA_000026285.2"
+        },
+        {
+          "code": "eum",
+          "name": "Escherichia coli O17:K52:H18 UMN026 (ExPEC)",
+          "tnumber": "T00831",
+          "assembly": "GCA_000026325.2"
+        },
+        {
+          "code": "elf",
+          "name": "Escherichia coli LF82",
+          "tnumber": "T00854",
+          "assembly": "GCA_000284495.1"
+        },
+        {
+          "code": "ebw",
+          "name": "Escherichia coli BW2952 (K-12 MC41000 with placMu50 fusion)",
+          "tnumber": "T00913",
+          "assembly": "GCA_000022345.1"
+        },
+        {
+          "code": "ebl",
+          "name": "Escherichia coli BL21(DE3)",
+          "tnumber": "T00931",
+          "assembly": "GCA_000022665.2"
+        },
+        {
+          "code": "ebd",
+          "name": "Escherichia coli BL21-Gold(DE3)pLysS AG",
+          "tnumber": "T00939",
+          "assembly": "GCA_000023665.1"
+        },
+        {
+          "code": "ebr",
+          "name": "Escherichia coli B REL606",
+          "tnumber": "T00944",
+          "assembly": "GCA_000017985.1"
+        },
+        {
+          "code": "etw",
+          "name": "Escherichia coli O157:H7 TW14359 (EHEC)",
+          "tnumber": "T00949",
+          "assembly": "GCA_000022225.1"
+        },
+        {
+          "code": "eoh",
+          "name": "Escherichia coli O103:H2 12009 (EHEC)",
+          "tnumber": "T01096",
+          "assembly": "GCA_000010745.1"
+        },
+        {
+          "code": "eoi",
+          "name": "Escherichia coli O111:H- 11128 (EHEC)",
+          "tnumber": "T01097",
+          "assembly": "GCA_000010765.1"
+        },
+        {
+          "code": "eoj",
+          "name": "Escherichia coli O26:H11 11368 (EHEC)",
+          "tnumber": "T01098",
+          "assembly": "GCA_000091005.1"
+        },
+        {
+          "code": "eok",
+          "name": "Escherichia coli O55:H7 CB9615 (atypical EPEC)",
+          "tnumber": "T01190",
+          "assembly": "GCA_000025165.1"
+        },
+        {
+          "code": "eab",
+          "name": "Escherichia coli ABU 83972",
+          "tnumber": "T01995",
+          "assembly": "GCA_000148365.1"
+        },
+        {
+          "code": "edh",
+          "name": "Escherichia coli DH1",
+          "tnumber": "T01996",
+          "assembly": "GCA_000023365.1"
+        },
+        {
+          "code": "eih",
+          "name": "Escherichia coli O18:K1:H7 IHE3034 (ExPEC)",
+          "tnumber": "T01997",
+          "assembly": "GCA_000025745.1"
+        },
+        {
+          "code": "ena",
+          "name": "Escherichia coli NA114 (UPEC)",
+          "tnumber": "T01998",
+          "assembly": "GCA_000214765.3"
+        },
+        {
+          "code": "eoc",
+          "name": "Escherichia coli O7:K1 CE10",
+          "tnumber": "T01999",
+          "assembly": "GCA_000227625.1"
+        },
+        {
+          "code": "elu",
+          "name": "Escherichia coli UM146",
+          "tnumber": "T02000",
+          "assembly": "GCA_000148605.1"
+        },
+        {
+          "code": "eun",
+          "name": "Escherichia coli UMNK88 (ETEC, porcine)",
+          "tnumber": "T02001",
+          "assembly": "GCA_000212715.2"
+        },
+        {
+          "code": "elw",
+          "name": "Escherichia coli W",
+          "tnumber": "T02002",
+          "assembly": "GCA_000184185.1"
+        },
+        {
+          "code": "elc",
+          "name": "Escherichia coli clone D i14",
+          "tnumber": "T02003",
+          "assembly": "GCA_000233895.1"
+        },
+        {
+          "code": "eld",
+          "name": "Escherichia coli clone D i2",
+          "tnumber": "T02004",
+          "assembly": "GCA_000233875.1"
+        },
+        {
+          "code": "elp",
+          "name": "Escherichia coli P12b",
+          "tnumber": "T02030",
+          "assembly": "GCA_000257275.1"
+        },
+        {
+          "code": "elr",
+          "name": "Escherichia coli O55:H7 RM12579 (EPEC)",
+          "tnumber": "T02066",
+          "assembly": "GCA_000245515.1"
+        },
+        {
+          "code": "elo",
+          "name": "Escherichia coli O44:H18 042 (EAEC)",
+          "tnumber": "T02067",
+          "assembly": "GCA_000027125.1"
+        },
+        {
+          "code": "eln",
+          "name": "Escherichia coli O83:H1 NRG 857C (AIEC)",
+          "tnumber": "T02068",
+          "assembly": "GCA_000183345.1"
+        },
+        {
+          "code": "elh",
+          "name": "Escherichia coli O78:H11:K80 H10407 (ETEC)",
+          "tnumber": "T02069",
+          "assembly": "GCA_000210475.1"
+        },
+        {
+          "code": "ese",
+          "name": "Escherichia coli O150:H5 SE15 (commensal)",
+          "tnumber": "T02077",
+          "assembly": "GCA_000010485.1"
+        },
+        {
+          "code": "ebe",
+          "name": "Escherichia coli BL21(DE3)",
+          "tnumber": "T02096",
+          "assembly": "GCA_000009565.2"
+        },
+        {
+          "code": "ell",
+          "name": "Escherichia coli W",
+          "tnumber": "T02101",
+          "assembly": "GCA_000258145.1"
+        },
+        {
+          "code": "edj",
+          "name": "Escherichia coli DH1",
+          "tnumber": "T02102",
+          "assembly": "GCA_000270105.1"
+        },
+        {
+          "code": "ekf",
+          "name": "Escherichia coli KO11FL",
+          "tnumber": "T02104",
+          "assembly": "GCA_000258025.1"
+        },
+        {
+          "code": "elx",
+          "name": "Escherichia coli O157:H7 Xuzhou21 (EHEC)",
+          "tnumber": "T02122",
+          "assembly": "GCA_000262125.1"
+        },
+        {
+          "code": "eso",
+          "name": "Escherichia coli O104:H4 2009EL-2071 (EAEC)",
+          "tnumber": "T02256",
+          "assembly": "GCA_000299475.1"
+        },
+        {
+          "code": "esl",
+          "name": "Escherichia coli O104:H4 2011C-3493 (EAEC)",
+          "tnumber": "T02257",
+          "assembly": "GCA_000299455.1"
+        },
+        {
+          "code": "esm",
+          "name": "Escherichia coli O104:H4 2009EL-2050 (EAEC)",
+          "tnumber": "T02316",
+          "assembly": "GCA_000299255.1"
+        },
+        {
+          "code": "ecoa",
+          "name": "Escherichia coli APEC O78 (APEC)",
+          "tnumber": "T02445",
+          "assembly": "GCA_000332755.1"
+        },
+        {
+          "code": "ecok",
+          "name": "Escherichia coli K-12 MDS42",
+          "tnumber": "T02541",
+          "assembly": "GCA_000350185.1"
+        },
+        {
+          "code": "ecol",
+          "name": "Escherichia coli LY180",
+          "tnumber": "T02846",
+          "assembly": "GCA_000468515.1"
+        },
+        {
+          "code": "ecoi",
+          "name": "Escherichia coli O18:K1 PMV-1 (ExPEC)",
+          "tnumber": "T02847",
+          "assembly": "GCA_000493595.1"
+        },
+        {
+          "code": "ecoj",
+          "name": "Escherichia coli JJ1886",
+          "tnumber": "T02896",
+          "assembly": "GCA_000493755.1"
+        },
+        {
+          "code": "ecoo",
+          "name": "Escherichia coli O145:H28 RM13514 (EHEC)",
+          "tnumber": "T03010",
+          "assembly": "GCA_000520035.1"
+        },
+        {
+          "code": "ecoh",
+          "name": "Escherichia coli O145:H28 RM13516 (EHEC)",
+          "tnumber": "T03011",
+          "assembly": "GCA_000520055.1"
+        },
+        {
+          "code": "ecos",
+          "name": "Escherichia coli O25b:K100:H4-ST131 EC958 (UPEC)",
+          "tnumber": "T04373",
+          "assembly": "GCA_000285655.3"
+        },
+        {
+          "code": "ecob",
+          "name": "Escherichia coli SHuffle B C3029",
+          "tnumber": "T09610",
+          "assembly": "GCA_001559635.1"
+        },
+        {
+          "code": "ecoc",
+          "name": "Escherichia coli SHuffle K-12 C3026",
+          "tnumber": "T09611",
+          "assembly": "GCA_001559675.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_000022665.1",
+      "strainKey": "Escherichia coli BL21",
+      "genus": "Escherichia",
+      "species": "coli",
+      "strainId": "BL21",
+      "tier": "strain",
+      "bestKeggCode": "ebl",
+      "bestKeggName": "Escherichia coli BL21(DE3)",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "eco",
+          "name": "Escherichia coli K-12 MG1655",
+          "tnumber": "T00007",
+          "assembly": "GCF_000005845.2"
+        },
+        {
+          "code": "ece",
+          "name": "Escherichia coli O157:H7 EDL933 (EHEC)",
+          "tnumber": "T00044",
+          "assembly": "GCA_000006665.1"
+        },
+        {
+          "code": "ecs",
+          "name": "Escherichia coli O157:H7 Sakai (EHEC)",
+          "tnumber": "T00048",
+          "assembly": "GCF_000008865.2"
+        },
+        {
+          "code": "ecj",
+          "name": "Escherichia coli K-12 W3110",
+          "tnumber": "T00068",
+          "assembly": "GCA_000010245.1"
+        },
+        {
+          "code": "ecc",
+          "name": "Escherichia coli O6:K2:H1 CFT073 (UPEC)",
+          "tnumber": "T00106",
+          "assembly": "GCA_000007445.1"
+        },
+        {
+          "code": "eci",
+          "name": "Escherichia coli O18:K1:H7 UTI89 (UPEC)",
+          "tnumber": "T00338",
+          "assembly": "GCA_000013265.1"
+        },
+        {
+          "code": "ecp",
+          "name": "Escherichia coli O6:K15:H31 536 (UPEC)",
+          "tnumber": "T00373",
+          "assembly": "GCA_000013305.1"
+        },
+        {
+          "code": "ecv",
+          "name": "Escherichia coli APEC O1 (Avian pathogenic Escherichia coli)",
+          "tnumber": "T00425",
+          "assembly": "GCA_000014845.1"
+        },
+        {
+          "code": "ecw",
+          "name": "Escherichia coli O139:H28 E24377A (ETEC)",
+          "tnumber": "T00590",
+          "assembly": "GCA_000017745.1"
+        },
+        {
+          "code": "ecx",
+          "name": "Escherichia coli O9 HS (commensal strain)",
+          "tnumber": "T00591",
+          "assembly": "GCA_000017765.1"
+        },
+        {
+          "code": "ecd",
+          "name": "Escherichia coli K-12 DH10B",
+          "tnumber": "T00666",
+          "assembly": "GCA_000019425.1"
+        },
+        {
+          "code": "ecm",
+          "name": "Escherichia coli SMS-3-5 (environmental isolate)",
+          "tnumber": "T00672",
+          "assembly": "GCA_000019645.1"
+        },
+        {
+          "code": "ecl",
+          "name": "Escherichia coli ATCC 8739",
+          "tnumber": "T00697",
+          "assembly": "GCA_000019385.1"
+        },
+        {
+          "code": "ecf",
+          "name": "Escherichia coli O157:H7 EC4115 (EHEC)",
+          "tnumber": "T00778",
+          "assembly": "GCA_000021125.1"
+        },
+        {
+          "code": "ecy",
+          "name": "Escherichia coli O152:H28 SE11 (commensal strain)",
+          "tnumber": "T00784",
+          "assembly": "GCA_000010385.1"
+        },
+        {
+          "code": "ecg",
+          "name": "Escherichia coli O127:H6 E2348/69 (EPEC)",
+          "tnumber": "T00796",
+          "assembly": "GCA_000026545.1"
+        },
+        {
+          "code": "eck",
+          "name": "Escherichia coli 55989 (EAEC)",
+          "tnumber": "T00826",
+          "assembly": "GCA_000026245.1"
+        },
+        {
+          "code": "ecq",
+          "name": "Escherichia coli O81 ED1a (commensal strain)",
+          "tnumber": "T00827",
+          "assembly": "GCA_000026305.1"
+        },
+        {
+          "code": "ecr",
+          "name": "Escherichia coli O8 IAI1 (commensal strain)",
+          "tnumber": "T00828",
+          "assembly": "GCA_000026265.1"
+        },
+        {
+          "code": "ect",
+          "name": "Escherichia coli O7:K1 IAI39 (ExPEC)",
+          "tnumber": "T00829",
+          "assembly": "GCA_000026345.1"
+        },
+        {
+          "code": "ecz",
+          "name": "Escherichia coli O45:K1:H7 S88 (ExPEC)",
+          "tnumber": "T00830",
+          "assembly": "GCA_000026285.2"
+        },
+        {
+          "code": "eum",
+          "name": "Escherichia coli O17:K52:H18 UMN026 (ExPEC)",
+          "tnumber": "T00831",
+          "assembly": "GCA_000026325.2"
+        },
+        {
+          "code": "elf",
+          "name": "Escherichia coli LF82",
+          "tnumber": "T00854",
+          "assembly": "GCA_000284495.1"
+        },
+        {
+          "code": "ebw",
+          "name": "Escherichia coli BW2952 (K-12 MC41000 with placMu50 fusion)",
+          "tnumber": "T00913",
+          "assembly": "GCA_000022345.1"
+        },
+        {
+          "code": "ebl",
+          "name": "Escherichia coli BL21(DE3)",
+          "tnumber": "T00931",
+          "assembly": "GCA_000022665.2"
+        },
+        {
+          "code": "ebd",
+          "name": "Escherichia coli BL21-Gold(DE3)pLysS AG",
+          "tnumber": "T00939",
+          "assembly": "GCA_000023665.1"
+        },
+        {
+          "code": "ebr",
+          "name": "Escherichia coli B REL606",
+          "tnumber": "T00944",
+          "assembly": "GCA_000017985.1"
+        },
+        {
+          "code": "etw",
+          "name": "Escherichia coli O157:H7 TW14359 (EHEC)",
+          "tnumber": "T00949",
+          "assembly": "GCA_000022225.1"
+        },
+        {
+          "code": "eoh",
+          "name": "Escherichia coli O103:H2 12009 (EHEC)",
+          "tnumber": "T01096",
+          "assembly": "GCA_000010745.1"
+        },
+        {
+          "code": "eoi",
+          "name": "Escherichia coli O111:H- 11128 (EHEC)",
+          "tnumber": "T01097",
+          "assembly": "GCA_000010765.1"
+        },
+        {
+          "code": "eoj",
+          "name": "Escherichia coli O26:H11 11368 (EHEC)",
+          "tnumber": "T01098",
+          "assembly": "GCA_000091005.1"
+        },
+        {
+          "code": "eok",
+          "name": "Escherichia coli O55:H7 CB9615 (atypical EPEC)",
+          "tnumber": "T01190",
+          "assembly": "GCA_000025165.1"
+        },
+        {
+          "code": "eab",
+          "name": "Escherichia coli ABU 83972",
+          "tnumber": "T01995",
+          "assembly": "GCA_000148365.1"
+        },
+        {
+          "code": "edh",
+          "name": "Escherichia coli DH1",
+          "tnumber": "T01996",
+          "assembly": "GCA_000023365.1"
+        },
+        {
+          "code": "eih",
+          "name": "Escherichia coli O18:K1:H7 IHE3034 (ExPEC)",
+          "tnumber": "T01997",
+          "assembly": "GCA_000025745.1"
+        },
+        {
+          "code": "ena",
+          "name": "Escherichia coli NA114 (UPEC)",
+          "tnumber": "T01998",
+          "assembly": "GCA_000214765.3"
+        },
+        {
+          "code": "eoc",
+          "name": "Escherichia coli O7:K1 CE10",
+          "tnumber": "T01999",
+          "assembly": "GCA_000227625.1"
+        },
+        {
+          "code": "elu",
+          "name": "Escherichia coli UM146",
+          "tnumber": "T02000",
+          "assembly": "GCA_000148605.1"
+        },
+        {
+          "code": "eun",
+          "name": "Escherichia coli UMNK88 (ETEC, porcine)",
+          "tnumber": "T02001",
+          "assembly": "GCA_000212715.2"
+        },
+        {
+          "code": "elw",
+          "name": "Escherichia coli W",
+          "tnumber": "T02002",
+          "assembly": "GCA_000184185.1"
+        },
+        {
+          "code": "elc",
+          "name": "Escherichia coli clone D i14",
+          "tnumber": "T02003",
+          "assembly": "GCA_000233895.1"
+        },
+        {
+          "code": "eld",
+          "name": "Escherichia coli clone D i2",
+          "tnumber": "T02004",
+          "assembly": "GCA_000233875.1"
+        },
+        {
+          "code": "elp",
+          "name": "Escherichia coli P12b",
+          "tnumber": "T02030",
+          "assembly": "GCA_000257275.1"
+        },
+        {
+          "code": "elr",
+          "name": "Escherichia coli O55:H7 RM12579 (EPEC)",
+          "tnumber": "T02066",
+          "assembly": "GCA_000245515.1"
+        },
+        {
+          "code": "elo",
+          "name": "Escherichia coli O44:H18 042 (EAEC)",
+          "tnumber": "T02067",
+          "assembly": "GCA_000027125.1"
+        },
+        {
+          "code": "eln",
+          "name": "Escherichia coli O83:H1 NRG 857C (AIEC)",
+          "tnumber": "T02068",
+          "assembly": "GCA_000183345.1"
+        },
+        {
+          "code": "elh",
+          "name": "Escherichia coli O78:H11:K80 H10407 (ETEC)",
+          "tnumber": "T02069",
+          "assembly": "GCA_000210475.1"
+        },
+        {
+          "code": "ese",
+          "name": "Escherichia coli O150:H5 SE15 (commensal)",
+          "tnumber": "T02077",
+          "assembly": "GCA_000010485.1"
+        },
+        {
+          "code": "ebe",
+          "name": "Escherichia coli BL21(DE3)",
+          "tnumber": "T02096",
+          "assembly": "GCA_000009565.2"
+        },
+        {
+          "code": "ell",
+          "name": "Escherichia coli W",
+          "tnumber": "T02101",
+          "assembly": "GCA_000258145.1"
+        },
+        {
+          "code": "edj",
+          "name": "Escherichia coli DH1",
+          "tnumber": "T02102",
+          "assembly": "GCA_000270105.1"
+        },
+        {
+          "code": "ekf",
+          "name": "Escherichia coli KO11FL",
+          "tnumber": "T02104",
+          "assembly": "GCA_000258025.1"
+        },
+        {
+          "code": "elx",
+          "name": "Escherichia coli O157:H7 Xuzhou21 (EHEC)",
+          "tnumber": "T02122",
+          "assembly": "GCA_000262125.1"
+        },
+        {
+          "code": "eso",
+          "name": "Escherichia coli O104:H4 2009EL-2071 (EAEC)",
+          "tnumber": "T02256",
+          "assembly": "GCA_000299475.1"
+        },
+        {
+          "code": "esl",
+          "name": "Escherichia coli O104:H4 2011C-3493 (EAEC)",
+          "tnumber": "T02257",
+          "assembly": "GCA_000299455.1"
+        },
+        {
+          "code": "esm",
+          "name": "Escherichia coli O104:H4 2009EL-2050 (EAEC)",
+          "tnumber": "T02316",
+          "assembly": "GCA_000299255.1"
+        },
+        {
+          "code": "ecoa",
+          "name": "Escherichia coli APEC O78 (APEC)",
+          "tnumber": "T02445",
+          "assembly": "GCA_000332755.1"
+        },
+        {
+          "code": "ecok",
+          "name": "Escherichia coli K-12 MDS42",
+          "tnumber": "T02541",
+          "assembly": "GCA_000350185.1"
+        },
+        {
+          "code": "ecol",
+          "name": "Escherichia coli LY180",
+          "tnumber": "T02846",
+          "assembly": "GCA_000468515.1"
+        },
+        {
+          "code": "ecoi",
+          "name": "Escherichia coli O18:K1 PMV-1 (ExPEC)",
+          "tnumber": "T02847",
+          "assembly": "GCA_000493595.1"
+        },
+        {
+          "code": "ecoj",
+          "name": "Escherichia coli JJ1886",
+          "tnumber": "T02896",
+          "assembly": "GCA_000493755.1"
+        },
+        {
+          "code": "ecoo",
+          "name": "Escherichia coli O145:H28 RM13514 (EHEC)",
+          "tnumber": "T03010",
+          "assembly": "GCA_000520035.1"
+        },
+        {
+          "code": "ecoh",
+          "name": "Escherichia coli O145:H28 RM13516 (EHEC)",
+          "tnumber": "T03011",
+          "assembly": "GCA_000520055.1"
+        },
+        {
+          "code": "ecos",
+          "name": "Escherichia coli O25b:K100:H4-ST131 EC958 (UPEC)",
+          "tnumber": "T04373",
+          "assembly": "GCA_000285655.3"
+        },
+        {
+          "code": "ecob",
+          "name": "Escherichia coli SHuffle B C3029",
+          "tnumber": "T09610",
+          "assembly": "GCA_001559635.1"
+        },
+        {
+          "code": "ecoc",
+          "name": "Escherichia coli SHuffle K-12 C3026",
+          "tnumber": "T09611",
+          "assembly": "GCA_001559675.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_040254315.1",
+      "strainKey": "Staphylococcus aureus KCTC 3881",
+      "genus": "Staphylococcus",
+      "species": "aureus",
+      "strainId": "KCTC 3881",
+      "tier": "species",
+      "bestKeggCode": "sau",
+      "bestKeggName": "Staphylococcus aureus subsp. aureus N315, hospital-acquired methicillin-resistant, vancomycin-susceptible",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "sau",
+          "name": "Staphylococcus aureus subsp. aureus N315, hospital-acquired methicillin-resistant, vancomycin-susceptible",
+          "tnumber": "T00051",
+          "assembly": "GCA_000009645.1"
+        },
+        {
+          "code": "sav",
+          "name": "Staphylococcus aureus subsp. aureus Mu50, methicillin-resistant, vancomycin-intermediate resistance",
+          "tnumber": "T00052",
+          "assembly": "GCA_000009665.1"
+        },
+        {
+          "code": "sam",
+          "name": "Staphylococcus aureus subsp. aureus MW2, community-acquired methicillin-resistant",
+          "tnumber": "T00086",
+          "assembly": "GCA_000011265.1"
+        },
+        {
+          "code": "sar",
+          "name": "Staphylococcus aureus subsp. aureus MRSA252, methicillin-resistant",
+          "tnumber": "T00182",
+          "assembly": "GCA_000011505.1"
+        },
+        {
+          "code": "sas",
+          "name": "Staphylococcus aureus subsp. aureus MSSA476, methicillin-susceptible",
+          "tnumber": "T00183",
+          "assembly": "GCA_000011525.1"
+        },
+        {
+          "code": "sac",
+          "name": "Staphylococcus aureus subsp. aureus COL, methicillin-resistant",
+          "tnumber": "T00225",
+          "assembly": "GCA_000012045.1"
+        },
+        {
+          "code": "sab",
+          "name": "Staphylococcus aureus RF122/ET3-1, bovine mastitis-causing",
+          "tnumber": "T00303",
+          "assembly": "GCA_000009005.1"
+        },
+        {
+          "code": "saa",
+          "name": "Staphylococcus aureus subsp. aureus USA300_FPR3757, community-acquired methicillin-resistant",
+          "tnumber": "T00323",
+          "assembly": "GCA_000013465.1"
+        },
+        {
+          "code": "sao",
+          "name": "Staphylococcus aureus subsp. aureus NCTC 8325",
+          "tnumber": "T00324",
+          "assembly": "GCF_000013425.1"
+        },
+        {
+          "code": "saj",
+          "name": "Staphylococcus aureus subsp. aureus JH9, methicillin-resistant, vancomycin-intermediate resistance",
+          "tnumber": "T00522",
+          "assembly": "GCA_000016805.1"
+        },
+        {
+          "code": "sah",
+          "name": "Staphylococcus aureus subsp. aureus JH1, methicillin-resistant, vancomycin-susceptible",
+          "tnumber": "T00556",
+          "assembly": "GCA_000017125.1"
+        },
+        {
+          "code": "sae",
+          "name": "Staphylococcus aureus subsp. aureus Newman",
+          "tnumber": "T00557",
+          "assembly": "GCA_000010465.1"
+        },
+        {
+          "code": "saw",
+          "name": "Staphylococcus aureus subsp. aureus Mu3, methicillin-resistant, heterogeneous vancomycin-intermediate resistance",
+          "tnumber": "T00588",
+          "assembly": "GCA_000010445.1"
+        },
+        {
+          "code": "sax",
+          "name": "Staphylococcus aureus subsp. aureus USA300_TCH1516, community-acquired methicillin-resistant",
+          "tnumber": "T00629",
+          "assembly": "GCA_000017085.1"
+        },
+        {
+          "code": "sad",
+          "name": "Staphylococcus aureus subsp. aureus ED98",
+          "tnumber": "T01124",
+          "assembly": "GCA_000024585.1"
+        },
+        {
+          "code": "suu",
+          "name": "Staphylococcus aureus subsp. aureus M013, community-acquired methicillin-resistant",
+          "tnumber": "T01744",
+          "assembly": "GCA_000237125.3"
+        },
+        {
+          "code": "suv",
+          "name": "Staphylococcus aureus subsp. aureus VC40",
+          "tnumber": "T01745",
+          "assembly": "GCA_000245495.1"
+        },
+        {
+          "code": "sue",
+          "name": "Staphylococcus aureus subsp. aureus ED133",
+          "tnumber": "T01869",
+          "assembly": "GCA_000210315.1"
+        },
+        {
+          "code": "suj",
+          "name": "Staphylococcus aureus subsp. aureus JKD6159, community-acquired methicillin-resistant",
+          "tnumber": "T01870",
+          "assembly": "GCA_000144955.2"
+        },
+        {
+          "code": "suk",
+          "name": "Staphylococcus aureus subsp. aureus JKD6008, methicillin-resistant, vancomycin-intermediate resistance",
+          "tnumber": "T01886",
+          "assembly": "GCA_000145595.1"
+        },
+        {
+          "code": "suc",
+          "name": "Staphylococcus aureus subsp. aureus ECT-R 2, methicillin-sensitive",
+          "tnumber": "T01887",
+          "assembly": "GCA_000253135.1"
+        },
+        {
+          "code": "sut",
+          "name": "Staphylococcus aureus subsp. aureus T0131, methicillin-resistant",
+          "tnumber": "T01888",
+          "assembly": "GCA_000204665.1"
+        },
+        {
+          "code": "suq",
+          "name": "Staphylococcus aureus subsp. aureus TCH60",
+          "tnumber": "T01889",
+          "assembly": "GCA_000159535.2"
+        },
+        {
+          "code": "suz",
+          "name": "Staphylococcus aureus subsp. aureus 11819-97, community-acquired methicillin-resistant",
+          "tnumber": "T01950",
+          "assembly": "GCA_000239235.1"
+        },
+        {
+          "code": "sud",
+          "name": "Staphylococcus aureus subsp. aureus 71193, methicillin-sensitive",
+          "tnumber": "T02043",
+          "assembly": "GCA_000258685.1"
+        },
+        {
+          "code": "sux",
+          "name": "Staphylococcus aureus subsp. aureus HO 5096 0412, methicillin-resistant",
+          "tnumber": "T02059",
+          "assembly": "GCA_000284535.1"
+        },
+        {
+          "code": "suw",
+          "name": "Staphylococcus aureus subsp. aureus TW20, methicillin-resistant",
+          "tnumber": "T02060",
+          "assembly": "GCA_000027045.1"
+        },
+        {
+          "code": "suy",
+          "name": "Staphylococcus aureus 04-02981, methicillin-resistant",
+          "tnumber": "T02070",
+          "assembly": "GCA_000025145.2"
+        },
+        {
+          "code": "sug",
+          "name": "Staphylococcus aureus subsp. aureus ST398, methicillin-resistant",
+          "tnumber": "T02071",
+          "assembly": "GCA_000009585.1"
+        },
+        {
+          "code": "suf",
+          "name": "Staphylococcus aureus subsp. aureus LGA251, methicillin-resistant",
+          "tnumber": "T02085",
+          "assembly": "GCA_000237265.1"
+        },
+        {
+          "code": "saub",
+          "name": "Staphylococcus aureus 08BA02176, livestock-associated methicillin-resistant",
+          "tnumber": "T02339",
+          "assembly": "GCA_000296595.1"
+        },
+        {
+          "code": "saum",
+          "name": "Staphylococcus aureus M1, methicillin-resistant",
+          "tnumber": "T02618",
+          "assembly": "GCA_000367745.1"
+        },
+        {
+          "code": "sauc",
+          "name": "Staphylococcus aureus CA-347, methicillin-resistant",
+          "tnumber": "T02702",
+          "assembly": "GCA_000412775.1"
+        },
+        {
+          "code": "saur",
+          "name": "Staphylococcus aureus Bmb9393, methicillin-resistant",
+          "tnumber": "T02717",
+          "assembly": "GCA_000418345.1"
+        },
+        {
+          "code": "saua",
+          "name": "Staphylococcus aureus subsp. aureus 55/2053",
+          "tnumber": "T02810",
+          "assembly": "GCA_000160335.2"
+        },
+        {
+          "code": "saue",
+          "name": "Staphylococcus aureus subsp. aureus 6850, methicillin-sensitive",
+          "tnumber": "T02825",
+          "assembly": "GCA_000462955.1"
+        },
+        {
+          "code": "saun",
+          "name": "Staphylococcus aureus subsp. aureus CN1, community-associated methicillin-resistant",
+          "tnumber": "T02826",
+          "assembly": "GCA_000463055.1"
+        },
+        {
+          "code": "saus",
+          "name": "Staphylococcus aureus subsp. aureus SA40, community-associated methicillin-resistant",
+          "tnumber": "T02849",
+          "assembly": "GCA_000470865.1"
+        },
+        {
+          "code": "sauu",
+          "name": "Staphylococcus aureus subsp. aureus SA957, community-associated methicillin-resistant",
+          "tnumber": "T02850",
+          "assembly": "GCA_000470845.1"
+        },
+        {
+          "code": "sauz",
+          "name": "Staphylococcus aureus subsp. aureus Z172, methicillin-resistant, vancomycin-intermediate resistance",
+          "tnumber": "T02886",
+          "assembly": "GCA_000485885.1"
+        },
+        {
+          "code": "saui",
+          "name": "Staphylococcus aureus USA300-ISMMS1, methicillin-resistant",
+          "tnumber": "T03115",
+          "assembly": "GCA_000568455.1"
+        },
+        {
+          "code": "saut",
+          "name": "Staphylococcus aureus subsp. aureus ST228/10388, methicillin-resistant",
+          "tnumber": "T03143",
+          "assembly": "GCA_000967325.1"
+        },
+        {
+          "code": "sauj",
+          "name": "Staphylococcus aureus subsp. aureus ST228/10497, methicillin-resistant",
+          "tnumber": "T03144",
+          "assembly": "GCA_000967345.1"
+        },
+        {
+          "code": "sauk",
+          "name": "Staphylococcus aureus subsp. aureus ST228/15532, methicillin-resistant",
+          "tnumber": "T03145",
+          "assembly": "GCA_000967365.1"
+        },
+        {
+          "code": "sauq",
+          "name": "Staphylococcus aureus subsp. aureus ST228/16035, methicillin-resistant",
+          "tnumber": "T03146",
+          "assembly": "GCA_000382965.1"
+        },
+        {
+          "code": "sauv",
+          "name": "Staphylococcus aureus subsp. aureus ST228/18412, methicillin-resistant",
+          "tnumber": "T03147",
+          "assembly": "GCA_000967405.1"
+        },
+        {
+          "code": "sauw",
+          "name": "Staphylococcus aureus subsp. aureus ST228/16125, methicillin-resistant",
+          "tnumber": "T03148",
+          "assembly": "GCA_000382985.1"
+        },
+        {
+          "code": "saux",
+          "name": "Staphylococcus aureus subsp. aureus ST228/18341, methicillin-resistant",
+          "tnumber": "T03149",
+          "assembly": "GCA_000967385.1"
+        },
+        {
+          "code": "sauy",
+          "name": "Staphylococcus aureus subsp. aureus ST228/18583, methicillin-resistant",
+          "tnumber": "T03150",
+          "assembly": "GCA_000383005.1"
+        },
+        {
+          "code": "saud",
+          "name": "Staphylococcus aureus 502A",
+          "tnumber": "T03491",
+          "assembly": "GCA_000597965.1"
+        },
+        {
+          "code": "sauf",
+          "name": "Staphylococcus aureus subsp. aureus FDAARGOS_5",
+          "tnumber": "T03492",
+          "assembly": "GCA_000626615.3"
+        },
+        {
+          "code": "saug",
+          "name": "Staphylococcus aureus subsp. aureus SA268, community-associated methicillin-resistant",
+          "tnumber": "T03790",
+          "assembly": "GCA_000737615.1"
+        },
+        {
+          "code": "sams",
+          "name": "Staphylococcus aureus MS4",
+          "tnumber": "T04800",
+          "assembly": "GCA_001456215.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_001045685.1",
+      "strainKey": "Pseudomonas aeruginosa KCTC 1750",
+      "genus": "Pseudomonas",
+      "species": "aeruginosa",
+      "strainId": "KCTC 1750",
+      "tier": "species",
+      "bestKeggCode": "pae",
+      "bestKeggName": "Pseudomonas aeruginosa PAO1",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "pae",
+          "name": "Pseudomonas aeruginosa PAO1",
+          "tnumber": "T00035",
+          "assembly": "GCF_000006765.1"
+        },
+        {
+          "code": "pau",
+          "name": "Pseudomonas aeruginosa UCBPP-PA14",
+          "tnumber": "T00401",
+          "assembly": "GCA_000014625.1"
+        },
+        {
+          "code": "pap",
+          "name": "Pseudomonas paraeruginosa PA7 (Pseudomonas aeruginosa PA7)",
+          "tnumber": "T00569",
+          "assembly": "GCA_000017205.1"
+        },
+        {
+          "code": "pag",
+          "name": "Pseudomonas aeruginosa LESB58",
+          "tnumber": "T00818",
+          "assembly": "GCA_000026645.1"
+        },
+        {
+          "code": "paf",
+          "name": "Pseudomonas aeruginosa M18",
+          "tnumber": "T01973",
+          "assembly": "GCA_000226155.1"
+        },
+        {
+          "code": "pnc",
+          "name": "Pseudomonas aeruginosa NCGM2.S1",
+          "tnumber": "T01974",
+          "assembly": "GCA_000284555.1"
+        },
+        {
+          "code": "pdk",
+          "name": "Pseudomonas aeruginosa DK2",
+          "tnumber": "T02161",
+          "assembly": "GCA_000271365.1"
+        },
+        {
+          "code": "psg",
+          "name": "Pseudomonas aeruginosa B136-33",
+          "tnumber": "T02627",
+          "assembly": "GCA_000359505.1"
+        },
+        {
+          "code": "prp",
+          "name": "Pseudomonas aeruginosa RP73",
+          "tnumber": "T02711",
+          "assembly": "GCA_000414035.1"
+        },
+        {
+          "code": "paep",
+          "name": "Pseudomonas aeruginosa PA1",
+          "tnumber": "T02928",
+          "assembly": "GCA_000496605.2"
+        },
+        {
+          "code": "paer",
+          "name": "Pseudomonas aeruginosa PA1R",
+          "tnumber": "T02929",
+          "assembly": "GCA_000496645.1"
+        },
+        {
+          "code": "paem",
+          "name": "Pseudomonas aeruginosa MTB-1",
+          "tnumber": "T02951",
+          "assembly": "GCA_000504045.1"
+        },
+        {
+          "code": "pael",
+          "name": "Pseudomonas aeruginosa LES431",
+          "tnumber": "T02970",
+          "assembly": "GCA_000508765.1"
+        },
+        {
+          "code": "paes",
+          "name": "Pseudomonas aeruginosa SCV20265",
+          "tnumber": "T02971",
+          "assembly": "GCA_000510305.1"
+        },
+        {
+          "code": "paeu",
+          "name": "Pseudomonas aeruginosa PA38182",
+          "tnumber": "T03031",
+          "assembly": "GCA_000531435.1"
+        },
+        {
+          "code": "paeg",
+          "name": "Pseudomonas aeruginosa YL84",
+          "tnumber": "T03035",
+          "assembly": "GCA_000524595.1"
+        },
+        {
+          "code": "paev",
+          "name": "Pseudomonas aeruginosa PAO1-VE13",
+          "tnumber": "T03097",
+          "assembly": "GCA_000484545.1"
+        },
+        {
+          "code": "paec",
+          "name": "Pseudomonas aeruginosa c7447m",
+          "tnumber": "T03098",
+          "assembly": "GCA_000468935.1"
+        },
+        {
+          "code": "paei",
+          "name": "Pseudomonas aeruginosa PAO1-VE2",
+          "tnumber": "T03170",
+          "assembly": "GCA_000484495.1"
+        },
+        {
+          "code": "paeo",
+          "name": "Pseudomonas aeruginosa PAO581",
+          "tnumber": "T03171",
+          "assembly": "GCA_000468555.1"
+        },
+        {
+          "code": "paeb",
+          "name": "Pseudomonas aeruginosa NCGM 1900",
+          "tnumber": "T03789",
+          "assembly": "GCA_000829275.1"
+        },
+        {
+          "code": "sech",
+          "name": "Pseudomonas aeruginosa B18",
+          "tnumber": "T06681",
+          "assembly": "GCA_013395035.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_900187225.1",
+      "strainKey": "Listeria monocytogenes KCTC 3569",
+      "genus": "Listeria",
+      "species": "monocytogenes",
+      "strainId": "KCTC 3569",
+      "tier": "species",
+      "bestKeggCode": "lmo",
+      "bestKeggName": "Listeria monocytogenes EGD-e (serotype 1/2a)",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "lmo",
+          "name": "Listeria monocytogenes EGD-e (serotype 1/2a)",
+          "tnumber": "T00066",
+          "assembly": "GCF_000196035.1"
+        },
+        {
+          "code": "lmf",
+          "name": "Listeria monocytogenes F2365 (serotype 4b)",
+          "tnumber": "T00174",
+          "assembly": "GCA_000008285.1"
+        },
+        {
+          "code": "lmh",
+          "name": "Listeria monocytogenes HCC23 (serotype 4a)",
+          "tnumber": "T00801",
+          "assembly": "GCA_000021185.1"
+        },
+        {
+          "code": "lmc",
+          "name": "Listeria monocytogenes CLIP 80459 (serotype 4b)",
+          "tnumber": "T00898",
+          "assembly": "GCA_000026705.1"
+        },
+        {
+          "code": "lmn",
+          "name": "Listeria monocytogenes 08-5578 (serotype 1/2a)",
+          "tnumber": "T01157",
+          "assembly": "GCA_000093125.2"
+        },
+        {
+          "code": "lmy",
+          "name": "Listeria monocytogenes 08-5923 (serotype 1/2a)",
+          "tnumber": "T01164",
+          "assembly": "GCA_000022925.1"
+        },
+        {
+          "code": "lmt",
+          "name": "Listeria monocytogenes 10403S (serotype 1/2a)",
+          "tnumber": "T01984",
+          "assembly": "GCA_000168695.2"
+        },
+        {
+          "code": "lmg",
+          "name": "Listeria monocytogenes FSL R2-561",
+          "tnumber": "T01985",
+          "assembly": "GCA_000168575.2"
+        },
+        {
+          "code": "lms",
+          "name": "Listeria monocytogenes Finland 1998",
+          "tnumber": "T01986",
+          "assembly": "GCA_000168595.2"
+        },
+        {
+          "code": "lmj",
+          "name": "Listeria monocytogenes J0161",
+          "tnumber": "T01987",
+          "assembly": "GCA_000168635.2"
+        },
+        {
+          "code": "lmq",
+          "name": "Listeria monocytogenes M7 (serotype 4a)",
+          "tnumber": "T01988",
+          "assembly": "GCA_000218305.1"
+        },
+        {
+          "code": "lml",
+          "name": "Listeria monocytogenes L99 (serotype 4a)",
+          "tnumber": "T01989",
+          "assembly": "GCA_000209755.1"
+        },
+        {
+          "code": "lmp",
+          "name": "Listeria monocytogenes 07PF0776 (serotype 4b)",
+          "tnumber": "T02040",
+          "assembly": "GCA_000258905.1"
+        },
+        {
+          "code": "lmw",
+          "name": "Listeria monocytogenes SLCC2755 (serotype 1/2b)",
+          "tnumber": "T02219",
+          "assembly": "GCA_000197755.2"
+        },
+        {
+          "code": "lmx",
+          "name": "Listeria monocytogenes SLCC2372 (serotype 1/2c)",
+          "tnumber": "T02220",
+          "assembly": "GCA_000210815.2"
+        },
+        {
+          "code": "lmz",
+          "name": "Listeria monocytogenes serotype 7 SLCC2482",
+          "tnumber": "T02221",
+          "assembly": "GCA_000210795.2"
+        },
+        {
+          "code": "lmon",
+          "name": "Listeria monocytogenes SLCC2376 (serotype 4c)",
+          "tnumber": "T02222",
+          "assembly": "GCA_000307065.1"
+        },
+        {
+          "code": "lmoc",
+          "name": "Listeria monocytogenes SLCC5850 (serotype 1/2a)",
+          "tnumber": "T02223",
+          "assembly": "GCA_000307045.1"
+        },
+        {
+          "code": "lmos",
+          "name": "Listeria monocytogenes SLCC7179 (serotype 3a)",
+          "tnumber": "T02224",
+          "assembly": "GCA_000306985.1"
+        },
+        {
+          "code": "lmoa",
+          "name": "Listeria monocytogenes ATCC 19117 (serotype 4d)",
+          "tnumber": "T02239",
+          "assembly": "GCA_000307025.1"
+        },
+        {
+          "code": "lmoo",
+          "name": "Listeria monocytogenes SLCC2378 (serotype 4e)",
+          "tnumber": "T02240",
+          "assembly": "GCA_000307615.1"
+        },
+        {
+          "code": "lmoy",
+          "name": "Listeria monocytogenes SLCC2479 (serotype 3c)",
+          "tnumber": "T02241",
+          "assembly": "GCA_000307005.1"
+        },
+        {
+          "code": "lmot",
+          "name": "Listeria monocytogenes SLCC2540 (serotype 3b)",
+          "tnumber": "T02242",
+          "assembly": "GCA_000306905.1"
+        },
+        {
+          "code": "lmol",
+          "name": "Listeria monocytogenes L312 (serotype 4b)",
+          "tnumber": "T02247",
+          "assembly": "GCA_000307085.1"
+        },
+        {
+          "code": "lmog",
+          "name": "Listeria monocytogenes serotype 4b LL195",
+          "tnumber": "T02416",
+          "assembly": "GCA_000318055.1"
+        },
+        {
+          "code": "lmoe",
+          "name": "Listeria monocytogenes La111 (serotype 1/2a)",
+          "tnumber": "T02512",
+          "assembly": "GCA_000382925.1"
+        },
+        {
+          "code": "lmob",
+          "name": "Listeria monocytogenes N53-1 (serotype 1/2a)",
+          "tnumber": "T02513",
+          "assembly": "GCA_000382945.1"
+        },
+        {
+          "code": "lmoj",
+          "name": "Listeria monocytogenes J1816 (serotype 4b)",
+          "tnumber": "T02776",
+          "assembly": "GCA_000195435.4"
+        },
+        {
+          "code": "lmoz",
+          "name": "Listeria monocytogenes J1-220 (serotype 4b)",
+          "tnumber": "T02801",
+          "assembly": "GCA_000195395.6"
+        },
+        {
+          "code": "lmod",
+          "name": "Listeria monocytogenes EGD (serotype 1/2a)",
+          "tnumber": "T02872",
+          "assembly": "GCA_000582845.1"
+        },
+        {
+          "code": "lmow",
+          "name": "Listeria monocytogenes WSLC1001 (serotype 1/2a)",
+          "tnumber": "T03114",
+          "assembly": "GCA_000568475.1"
+        },
+        {
+          "code": "lmox",
+          "name": "Listeria monocytogenes WSLC1042 (serotype 4b)",
+          "tnumber": "T03151",
+          "assembly": "GCA_000568935.1"
+        },
+        {
+          "code": "lmoq",
+          "name": "Listeria monocytogenes 6179 (serotype 1/2a)",
+          "tnumber": "T03159",
+          "assembly": "GCA_028768565.1"
+        },
+        {
+          "code": "lmr",
+          "name": "Listeria monocytogenes R479a (serotype 1/2a)",
+          "tnumber": "T03180",
+          "assembly": "GCA_000613085.1"
+        },
+        {
+          "code": "lmok",
+          "name": "Listeria monocytogenes NE dc2014",
+          "tnumber": "T03477",
+          "assembly": "GCA_000600015.1"
+        },
+        {
+          "code": "lmv",
+          "name": "Listeria monocytogenes CFSAN006122",
+          "tnumber": "T03478",
+          "assembly": "GCA_000681515.2"
+        },
+        {
+          "code": "lmom",
+          "name": "Listeria monocytogenes Lm60 (serotype 1/2a)",
+          "tnumber": "T03479",
+          "assembly": "GCA_000746625.1"
+        }
+      ]
+    },
+    {
+      "gcf": "GCF_000163875.1",
+      "strainKey": "Streptomyces clavuligerus ATCC27064",
+      "genus": "Streptomyces",
+      "species": "clavuligerus",
+      "strainId": "ATCC27064",
+      "tier": "species",
+      "bestKeggCode": "sclf",
+      "bestKeggName": "Streptomyces clavuligerus F613-1",
+      "bestKeggAssembly": null,
+      "candidates": [
+        {
+          "code": "sclf",
+          "name": "Streptomyces clavuligerus F613-1",
+          "tnumber": "T04717",
+          "assembly": "GCA_001693675.1"
+        }
+      ]
+    }
+  ]
+}

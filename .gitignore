@@ -39,3 +39,15 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Local annotation workspace — large + regenerable. KEGG/KofamScan inputs and
+# scratch dirs. Final results live in public/* (committed).
+/data/genomes/
+/data/.annotate/
+/data/.logs/
+/data/.dl_tmp/
+# KofamScan raw mapper output — already post-processed into .kos.txt
+/data/ko/*.tsv
+
+# IDE / agent local config
+/.claude/launch.json

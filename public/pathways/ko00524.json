@@ -1,0 +1,3521 @@
+{
+  "id": "ko00524",
+  "title": "Neomycin, kanamycin and gentamicin biosynthesis",
+  "category": "Secondary metabolite",
+  "image": "https://www.kegg.jp/kegg/pathway/ko/ko00524.png",
+  "nodes": [
+    {
+      "id": "n5",
+      "type": "map",
+      "label": "TITLE:Neomycin, kanamycin and gentamicin biosynthesis",
+      "x": 253,
+      "y": 58,
+      "w": 425,
+      "h": 25,
+      "bgcolor": "#FFFFFF",
+      "shape": "roundrectangle"
+    },
+    {
+      "id": "n6",
+      "type": "compound",
+      "label": "C00031",
+      "compound": "C00031",
+      "x": 434,
+      "y": 110,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n7",
+      "type": "compound",
+      "label": "C00092",
+      "compound": "C00092",
+      "x": 434,
+      "y": 171,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n8",
+      "type": "compound",
+      "label": "C17209",
+      "compound": "C17209",
+      "x": 434,
+      "y": 232,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n9",
+      "type": "compound",
+      "label": "C17580",
+      "compound": "C17580",
+      "x": 434,
+      "y": 293,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n10",
+      "type": "compound",
+      "label": "C17581",
+      "compound": "C17581",
+      "x": 434,
+      "y": 354,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n11",
+      "type": "compound",
+      "label": "C02627",
+      "compound": "C02627",
+      "x": 434,
+      "y": 415,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n12",
+      "type": "compound",
+      "label": "C17582",
+      "compound": "C17582",
+      "x": 736,
+      "y": 602,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n13",
+      "type": "compound",
+      "label": "C01743",
+      "compound": "C01743",
+      "x": 736,
+      "y": 676,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n14",
+      "type": "map",
+      "label": "Streptomycin biosynthesis",
+      "x": 263,
+      "y": 172,
+      "w": 143,
+      "h": 25,
+      "bgcolor": "#FFFFFF",
+      "shape": "roundrectangle"
+    },
+    {
+      "id": "n16",
+      "type": "compound",
+      "label": "C17583",
+      "compound": "C17583",
+      "x": 736,
+      "y": 742,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n17",
+      "type": "compound",
+      "label": "C01441",
+      "compound": "C01441",
+      "x": 736,
+      "y": 803,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n18",
+      "type": "compound",
+      "label": "C18004",
+      "compound": "C18004",
+      "x": 736,
+      "y": 916,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n19",
+      "type": "compound",
+      "label": "C01759",
+      "compound": "C01759",
+      "x": 736,
+      "y": 977,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n20",
+      "type": "compound",
+      "label": "C17587",
+      "compound": "C17587",
+      "x": 834,
+      "y": 1039,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n21",
+      "type": "compound",
+      "label": "C00043",
+      "compound": "C00043",
+      "x": 961,
+      "y": 989,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n22",
+      "type": "compound",
+      "label": "C17588",
+      "compound": "C17588",
+      "x": 834,
+      "y": 1100,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n23",
+      "type": "compound",
+      "label": "C17589",
+      "compound": "C17589",
+      "x": 834,
+      "y": 1161,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n24",
+      "type": "compound",
+      "label": "C15652",
+      "compound": "C15652",
+      "x": 834,
+      "y": 1222,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n25",
+      "type": "compound",
+      "label": "C01737",
+      "compound": "C01737",
+      "x": 834,
+      "y": 1283,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n26",
+      "type": "compound",
+      "label": "C18005",
+      "compound": "C18005",
+      "x": 585,
+      "y": 977,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n27",
+      "type": "compound",
+      "label": "C17586",
+      "compound": "C17586",
+      "x": 474,
+      "y": 977,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n28",
+      "type": "compound",
+      "label": "C17585",
+      "compound": "C17585",
+      "x": 474,
+      "y": 1100,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n47",
+      "type": "map",
+      "label": "Amino sugar and nucleotide sugar metabolism",
+      "x": 251,
+      "y": 602,
+      "w": 152,
+      "h": 34,
+      "bgcolor": "#FFFFFF",
+      "shape": "roundrectangle"
+    },
+    {
+      "id": "n48",
+      "type": "compound",
+      "label": "C00229",
+      "compound": "C00229",
+      "x": 571,
+      "y": 1235,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n49",
+      "type": "compound",
+      "label": "C00025",
+      "compound": "C00025",
+      "x": 557,
+      "y": 1194,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n50",
+      "type": "compound",
+      "label": "C18006",
+      "compound": "C18006",
+      "x": 669,
+      "y": 1194,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n51",
+      "type": "compound",
+      "label": "C18007",
+      "compound": "C18007",
+      "x": 669,
+      "y": 1133,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n52",
+      "type": "compound",
+      "label": "C18008",
+      "compound": "C18008",
+      "x": 669,
+      "y": 1072,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n53",
+      "type": "compound",
+      "label": "C18009",
+      "compound": "C18009",
+      "x": 669,
+      "y": 1011,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n60",
+      "type": "ortholog",
+      "label": "K00844",
+      "kos": [
+        "K00844"
+      ],
+      "x": 409,
+      "y": 139,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n61",
+      "type": "ortholog",
+      "label": "K12407...",
+      "kos": [
+        "K12407",
+        "K00845",
+        "K25026"
+      ],
+      "x": 459,
+      "y": 139,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n62",
+      "type": "ortholog",
+      "label": "K13546",
+      "kos": [
+        "K13546"
+      ],
+      "x": 434,
+      "y": 200,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n63",
+      "type": "ortholog",
+      "label": "K13547",
+      "kos": [
+        "K13547"
+      ],
+      "x": 434,
+      "y": 261,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n64",
+      "type": "ortholog",
+      "label": "K13548",
+      "kos": [
+        "K13548"
+      ],
+      "x": 459,
+      "y": 322,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n65",
+      "type": "ortholog",
+      "label": "K13547",
+      "kos": [
+        "K13547"
+      ],
+      "x": 434,
+      "y": 383,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n66",
+      "type": "ortholog",
+      "label": "K13551...",
+      "kos": [
+        "K13551",
+        "K17078"
+      ],
+      "x": 737,
+      "y": 635,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n67",
+      "type": "ortholog",
+      "label": "K13552...",
+      "kos": [
+        "K13552",
+        "K20565",
+        "K20566",
+        "K20577"
+      ],
+      "x": 737,
+      "y": 710,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n68",
+      "type": "ortholog",
+      "label": "K13553...",
+      "kos": [
+        "K13553",
+        "K20567",
+        "K20568"
+      ],
+      "x": 737,
+      "y": 771,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n69",
+      "type": "ortholog",
+      "label": "K13554",
+      "kos": [
+        "K13554"
+      ],
+      "x": 737,
+      "y": 866,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n70",
+      "type": "ortholog",
+      "label": "K13555",
+      "kos": [
+        "K13555"
+      ],
+      "x": 737,
+      "y": 945,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n71",
+      "type": "ortholog",
+      "label": "K13559",
+      "kos": [
+        "K13559"
+      ],
+      "x": 607,
+      "y": 1195,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n72",
+      "type": "ortholog",
+      "label": "K13560",
+      "kos": [
+        "K13560"
+      ],
+      "x": 670,
+      "y": 1167,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n73",
+      "type": "ortholog",
+      "label": "K13559",
+      "kos": [
+        "K13559"
+      ],
+      "x": 670,
+      "y": 1106,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n74",
+      "type": "ortholog",
+      "label": "K13561...",
+      "kos": [
+        "K13561",
+        "K13562"
+      ],
+      "x": 670,
+      "y": 1045,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n75",
+      "type": "ortholog",
+      "label": "K13563",
+      "kos": [
+        "K13563"
+      ],
+      "x": 635,
+      "y": 978,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n76",
+      "type": "ortholog",
+      "label": "K13564",
+      "kos": [
+        "K13564"
+      ],
+      "x": 530,
+      "y": 978,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n77",
+      "type": "ortholog",
+      "label": "K13556",
+      "kos": [
+        "K13556"
+      ],
+      "x": 835,
+      "y": 1009,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n78",
+      "type": "ortholog",
+      "label": "K17078",
+      "kos": [
+        "K17078"
+      ],
+      "x": 835,
+      "y": 1069,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n79",
+      "type": "ortholog",
+      "label": "K20567",
+      "kos": [
+        "K20567"
+      ],
+      "x": 835,
+      "y": 1190,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n80",
+      "type": "ortholog",
+      "label": "K13549",
+      "kos": [
+        "K13549"
+      ],
+      "x": 409,
+      "y": 322,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n81",
+      "type": "ortholog",
+      "label": "K20565",
+      "kos": [
+        "K20565"
+      ],
+      "x": 835,
+      "y": 1129,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n83",
+      "type": "ortholog",
+      "label": "K13550",
+      "kos": [
+        "K13550"
+      ],
+      "x": 537,
+      "y": 416,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n84",
+      "type": "compound",
+      "label": "C20353",
+      "compound": "C20353",
+      "x": 736,
+      "y": 415,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n86",
+      "type": "compound",
+      "label": "C20350",
+      "compound": "C20350",
+      "x": 736,
+      "y": 537,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n87",
+      "type": "ortholog",
+      "label": "K20566",
+      "kos": [
+        "K20566"
+      ],
+      "x": 737,
+      "y": 444,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n88",
+      "type": "compound",
+      "label": "C20351",
+      "compound": "C20351",
+      "x": 736,
+      "y": 476,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n90",
+      "type": "ortholog",
+      "label": "K20568",
+      "kos": [
+        "K20568"
+      ],
+      "x": 737,
+      "y": 505,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n91",
+      "type": "ortholog",
+      "label": "K13557",
+      "kos": [
+        "K13557"
+      ],
+      "x": 835,
+      "y": 1251,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n93",
+      "type": "ortholog",
+      "label": "K20573",
+      "kos": [
+        "K20573"
+      ],
+      "x": 835,
+      "y": 804,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n94",
+      "type": "compound",
+      "label": "C00825",
+      "compound": "C00825",
+      "x": 1012,
+      "y": 803,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n95",
+      "type": "compound",
+      "label": "C20509",
+      "compound": "C20509",
+      "x": 1178,
+      "y": 637,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n96",
+      "type": "compound",
+      "label": "C01822",
+      "compound": "C01822",
+      "x": 1012,
+      "y": 537,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n98",
+      "type": "ortholog",
+      "label": "K20573",
+      "kos": [
+        "K20573"
+      ],
+      "x": 835,
+      "y": 539,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n100",
+      "type": "ortholog",
+      "label": "K20573",
+      "kos": [
+        "K20573"
+      ],
+      "x": 835,
+      "y": 685,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n101",
+      "type": "compound",
+      "label": "C01823",
+      "compound": "C01823",
+      "x": 1012,
+      "y": 681,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n104",
+      "type": "ortholog",
+      "label": "K20152",
+      "kos": [
+        "K20152"
+      ],
+      "x": 1179,
+      "y": 583,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n105",
+      "type": "ortholog",
+      "label": "K20574",
+      "kos": [
+        "K20574"
+      ],
+      "x": 1179,
+      "y": 733,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n107",
+      "type": "compound",
+      "label": "C21176",
+      "compound": "C21176",
+      "x": 736,
+      "y": 1039,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n109",
+      "type": "compound",
+      "label": "C17584",
+      "compound": "C17584",
+      "x": 736,
+      "y": 1100,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n110",
+      "type": "ortholog",
+      "label": "K20569",
+      "kos": [
+        "K20569"
+      ],
+      "x": 737,
+      "y": 1009,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n111",
+      "type": "ortholog",
+      "label": "K20570",
+      "kos": [
+        "K20570"
+      ],
+      "x": 737,
+      "y": 1071,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n113",
+      "type": "ortholog",
+      "label": "K20579",
+      "kos": [
+        "K20579"
+      ],
+      "x": 1013,
+      "y": 566,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n114",
+      "type": "compound",
+      "label": "C20699",
+      "compound": "C20699",
+      "x": 1012,
+      "y": 598,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n115",
+      "type": "compound",
+      "label": "C21252",
+      "compound": "C21252",
+      "x": 1012,
+      "y": 742,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n118",
+      "type": "ortholog",
+      "label": "K20566",
+      "kos": [
+        "K20566"
+      ],
+      "x": 1013,
+      "y": 710,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n119",
+      "type": "ortholog",
+      "label": "K20568",
+      "kos": [
+        "K20568"
+      ],
+      "x": 1013,
+      "y": 771,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n120",
+      "type": "compound",
+      "label": "C12210",
+      "compound": "C12210",
+      "x": 880,
+      "y": 742,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n122",
+      "type": "compound",
+      "label": "C00029",
+      "compound": "C00029",
+      "x": 961,
+      "y": 742,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n124",
+      "type": "compound",
+      "label": "C12211",
+      "compound": "C12211",
+      "x": 799,
+      "y": 476,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n127",
+      "type": "ortholog",
+      "label": "K20572",
+      "kos": [
+        "K20572"
+      ],
+      "x": 843,
+      "y": 741,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n128",
+      "type": "ortholog",
+      "label": "K20571",
+      "kos": [
+        "K20571"
+      ],
+      "x": 924,
+      "y": 742,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n129",
+      "type": "compound",
+      "label": "C20614",
+      "compound": "C20614",
+      "x": 1012,
+      "y": 415,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n131",
+      "type": "ortholog",
+      "label": "K20573",
+      "kos": [
+        "K20573"
+      ],
+      "x": 835,
+      "y": 416,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n132",
+      "type": "compound",
+      "label": "C21251",
+      "compound": "C21251",
+      "x": 1012,
+      "y": 476,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n135",
+      "type": "ortholog",
+      "label": "K20566",
+      "kos": [
+        "K20566"
+      ],
+      "x": 1013,
+      "y": 444,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n136",
+      "type": "ortholog",
+      "label": "K20568",
+      "kos": [
+        "K20568"
+      ],
+      "x": 1013,
+      "y": 505,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n138",
+      "type": "compound",
+      "label": "C21253",
+      "compound": "C21253",
+      "x": 903,
+      "y": 574,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n139",
+      "type": "ortholog",
+      "label": "K20573",
+      "kos": [
+        "K20573"
+      ],
+      "x": 835,
+      "y": 574,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n141",
+      "type": "compound",
+      "label": "C00043",
+      "compound": "C00043",
+      "x": 406,
+      "y": 602,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n144",
+      "type": "compound",
+      "label": "C21259",
+      "compound": "C21259",
+      "x": 512,
+      "y": 803,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n146",
+      "type": "ortholog",
+      "label": "K20578",
+      "kos": [
+        "K20578"
+      ],
+      "x": 513,
+      "y": 832,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n147",
+      "type": "compound",
+      "label": "C00397",
+      "compound": "C00397",
+      "x": 512,
+      "y": 864,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n149",
+      "type": "ortholog",
+      "label": "K20579",
+      "kos": [
+        "K20579"
+      ],
+      "x": 513,
+      "y": 895,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n150",
+      "type": "compound",
+      "label": "C18001",
+      "compound": "C18001",
+      "x": 512,
+      "y": 926,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n154",
+      "type": "compound",
+      "label": "C17701",
+      "compound": "C17701",
+      "x": 343,
+      "y": 671,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n155",
+      "type": "ortholog",
+      "label": "K20589",
+      "kos": [
+        "K20589"
+      ],
+      "x": 412,
+      "y": 672,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n158",
+      "type": "ortholog",
+      "label": "K20590",
+      "kos": [
+        "K20590"
+      ],
+      "x": 344,
+      "y": 708,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n159",
+      "type": "compound",
+      "label": "C21265",
+      "compound": "C21265",
+      "x": 343,
+      "y": 742,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n160",
+      "type": "ortholog",
+      "label": "K20591",
+      "kos": [
+        "K20591"
+      ],
+      "x": 344,
+      "y": 774,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n161",
+      "type": "compound",
+      "label": "C21266",
+      "compound": "C21266",
+      "x": 343,
+      "y": 803,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n163",
+      "type": "ortholog",
+      "label": "K20592",
+      "kos": [
+        "K20592"
+      ],
+      "x": 343,
+      "y": 832,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n164",
+      "type": "compound",
+      "label": "C01917",
+      "compound": "C01917",
+      "x": 343,
+      "y": 864,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n166",
+      "type": "ortholog",
+      "label": "K20593",
+      "kos": [
+        "K20593"
+      ],
+      "x": 343,
+      "y": 895,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n167",
+      "type": "compound",
+      "label": "C17702",
+      "compound": "C17702",
+      "x": 343,
+      "y": 926,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n169",
+      "type": "ortholog",
+      "label": "K20594",
+      "kos": [
+        "K20594"
+      ],
+      "x": 286,
+      "y": 927,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n170",
+      "type": "compound",
+      "label": "C17703",
+      "compound": "C17703",
+      "x": 232,
+      "y": 926,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n172",
+      "type": "ortholog",
+      "label": "K20595",
+      "kos": [
+        "K20595"
+      ],
+      "x": 343,
+      "y": 955,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n174",
+      "type": "ortholog",
+      "label": "K20595",
+      "kos": [
+        "K20595"
+      ],
+      "x": 233,
+      "y": 955,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n175",
+      "type": "compound",
+      "label": "C21267",
+      "compound": "C21267",
+      "x": 343,
+      "y": 987,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n176",
+      "type": "compound",
+      "label": "C21268",
+      "compound": "C21268",
+      "x": 232,
+      "y": 987,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n178",
+      "type": "ortholog",
+      "label": "K20596",
+      "kos": [
+        "K20596"
+      ],
+      "x": 233,
+      "y": 1016,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n179",
+      "type": "compound",
+      "label": "C21269",
+      "compound": "C21269",
+      "x": 232,
+      "y": 1048,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n181",
+      "type": "ortholog",
+      "label": "K20596",
+      "kos": [
+        "K20596"
+      ],
+      "x": 343,
+      "y": 1016,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n182",
+      "type": "compound",
+      "label": "C17704",
+      "compound": "C17704",
+      "x": 343,
+      "y": 1048,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n184",
+      "type": "compound",
+      "label": "C00908",
+      "compound": "C00908",
+      "x": 343,
+      "y": 1109,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n186",
+      "type": "compound",
+      "label": "C17706",
+      "compound": "C17706",
+      "x": 343,
+      "y": 1170,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n188",
+      "type": "compound",
+      "label": "C21270",
+      "compound": "C21270",
+      "x": 232,
+      "y": 1109,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n190",
+      "type": "compound",
+      "label": "C02033",
+      "compound": "C02033",
+      "x": 119,
+      "y": 1109,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n191",
+      "type": "ortholog",
+      "label": "K20597",
+      "kos": [
+        "K20597"
+      ],
+      "x": 175,
+      "y": 1110,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n193",
+      "type": "compound",
+      "label": "C07656",
+      "compound": "C07656",
+      "x": 119,
+      "y": 1170,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n195",
+      "type": "ortholog",
+      "label": "K20597",
+      "kos": [
+        "K20597"
+      ],
+      "x": 120,
+      "y": 1016,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n196",
+      "type": "compound",
+      "label": "C17705",
+      "compound": "C17705",
+      "x": 119,
+      "y": 1048,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n197",
+      "type": "ortholog",
+      "label": "K20598",
+      "kos": [
+        "K20598"
+      ],
+      "x": 343,
+      "y": 1077,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n198",
+      "type": "ortholog",
+      "label": "K20598",
+      "kos": [
+        "K20598"
+      ],
+      "x": 233,
+      "y": 1077,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n200",
+      "type": "ortholog",
+      "label": "K20597",
+      "kos": [
+        "K20597"
+      ],
+      "x": 175,
+      "y": 1049,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n202",
+      "type": "ortholog",
+      "label": "K20598",
+      "kos": [
+        "K20598"
+      ],
+      "x": 120,
+      "y": 1077,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n204",
+      "type": "compound",
+      "label": "C21257",
+      "compound": "C21257",
+      "x": 623,
+      "y": 681,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n205",
+      "type": "ortholog",
+      "label": "K20575",
+      "kos": [
+        "K20575"
+      ],
+      "x": 678,
+      "y": 685,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n207",
+      "type": "ortholog",
+      "label": "K20576",
+      "kos": [
+        "K20576"
+      ],
+      "x": 567,
+      "y": 685,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n208",
+      "type": "compound",
+      "label": "C21255",
+      "compound": "C21255",
+      "x": 512,
+      "y": 681,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n209",
+      "type": "compound",
+      "label": "C21256",
+      "compound": "C21256",
+      "x": 512,
+      "y": 742,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n210",
+      "type": "compound",
+      "label": "C21258",
+      "compound": "C21258",
+      "x": 623,
+      "y": 803,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n211",
+      "type": "ortholog",
+      "label": "K20575",
+      "kos": [
+        "K20575"
+      ],
+      "x": 681,
+      "y": 804,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n213",
+      "type": "ortholog",
+      "label": "K20576",
+      "kos": [
+        "K20576"
+      ],
+      "x": 571,
+      "y": 804,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n215",
+      "type": "ortholog",
+      "label": "K20577",
+      "kos": [
+        "K20577"
+      ],
+      "x": 513,
+      "y": 710,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n217",
+      "type": "map",
+      "label": "Amino sugar and nucleotide sugar metabolism",
+      "x": 962,
+      "y": 933,
+      "w": 152,
+      "h": 34,
+      "bgcolor": "#FFFFFF",
+      "shape": "roundrectangle"
+    },
+    {
+      "id": "n220",
+      "type": "compound",
+      "label": "C18002",
+      "compound": "C18002",
+      "x": 1123,
+      "y": 977,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n222",
+      "type": "compound",
+      "label": "C21261",
+      "compound": "C21261",
+      "x": 1123,
+      "y": 1039,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n224",
+      "type": "compound",
+      "label": "C21262",
+      "compound": "C21262",
+      "x": 1123,
+      "y": 1100,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n226",
+      "type": "compound",
+      "label": "C21260",
+      "compound": "C21260",
+      "x": 1123,
+      "y": 916,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n228",
+      "type": "compound",
+      "label": "C21263",
+      "compound": "C21263",
+      "x": 1123,
+      "y": 1161,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n230",
+      "type": "compound",
+      "label": "C17712",
+      "compound": "C17712",
+      "x": 1123,
+      "y": 1222,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n231",
+      "type": "compound",
+      "label": "C18003",
+      "compound": "C18003",
+      "x": 1235,
+      "y": 1283,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n233",
+      "type": "ortholog",
+      "label": "K20582",
+      "kos": [
+        "K20582"
+      ],
+      "x": 1124,
+      "y": 1009,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n234",
+      "type": "ortholog",
+      "label": "K20583",
+      "kos": [
+        "K20583"
+      ],
+      "x": 1124,
+      "y": 1069,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n235",
+      "type": "ortholog",
+      "label": "K20584",
+      "kos": [
+        "K20584"
+      ],
+      "x": 1124,
+      "y": 1129,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n236",
+      "type": "ortholog",
+      "label": "K20585",
+      "kos": [
+        "K20585"
+      ],
+      "x": 1124,
+      "y": 1190,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n237",
+      "type": "ortholog",
+      "label": "K20580",
+      "kos": [
+        "K20580"
+      ],
+      "x": 1124,
+      "y": 866,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n238",
+      "type": "ortholog",
+      "label": "K20581",
+      "kos": [
+        "K20581"
+      ],
+      "x": 1124,
+      "y": 945,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n240",
+      "type": "ortholog",
+      "label": "K20573",
+      "kos": [
+        "K20573"
+      ],
+      "x": 835,
+      "y": 840,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n241",
+      "type": "compound",
+      "label": "C21254",
+      "compound": "C21254",
+      "x": 903,
+      "y": 838,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n242",
+      "type": "compound",
+      "label": "C01555",
+      "compound": "C01555",
+      "x": 422,
+      "y": 770,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n245",
+      "type": "compound",
+      "label": "C17997",
+      "compound": "C17997",
+      "x": 623,
+      "y": 742,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n246",
+      "type": "ortholog",
+      "label": "K13550",
+      "kos": [
+        "K13550"
+      ],
+      "x": 537,
+      "y": 603,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n248",
+      "type": "ortholog",
+      "label": "K20579",
+      "kos": [
+        "K20579"
+      ],
+      "x": 1013,
+      "y": 832,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n249",
+      "type": "compound",
+      "label": "C18000",
+      "compound": "C18000",
+      "x": 1012,
+      "y": 864,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n251",
+      "type": "compound",
+      "label": "C17707",
+      "compound": "C17707",
+      "x": 1235,
+      "y": 1344,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n253",
+      "type": "compound",
+      "label": "C00832",
+      "compound": "C00832",
+      "x": 1123,
+      "y": 1283,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n254",
+      "type": "ortholog",
+      "label": "K20588",
+      "kos": [
+        "K20588"
+      ],
+      "x": 1124,
+      "y": 1251,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n255",
+      "type": "compound",
+      "label": "C21264",
+      "compound": "C21264",
+      "x": 1235,
+      "y": 1222,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    },
+    {
+      "id": "n257",
+      "type": "ortholog",
+      "label": "K20586...",
+      "kos": [
+        "K20586",
+        "K20587"
+      ],
+      "x": 1178,
+      "y": 1221,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n259",
+      "type": "ortholog",
+      "label": "K20588",
+      "kos": [
+        "K20588"
+      ],
+      "x": 1236,
+      "y": 1251,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n260",
+      "type": "ortholog",
+      "label": "K20569...",
+      "kos": [
+        "K20569",
+        "K20570"
+      ],
+      "x": 475,
+      "y": 1040,
+      "w": 46,
+      "h": 17,
+      "bgcolor": "#BFBFFF",
+      "shape": "rectangle"
+    },
+    {
+      "id": "n261",
+      "type": "compound",
+      "label": "C12211",
+      "compound": "C12211",
+      "x": 799,
+      "y": 742,
+      "w": 8,
+      "h": 8,
+      "bgcolor": "#FFFFFF",
+      "shape": "circle"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e0",
+      "source": "n6",
+      "target": "n60",
+      "reactionId": "rn:R00299",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e1",
+      "source": "n60",
+      "target": "n7",
+      "reactionId": "rn:R00299",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e2",
+      "source": "n6",
+      "target": "n61",
+      "reactionId": "rn:R00299",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e3",
+      "source": "n61",
+      "target": "n7",
+      "reactionId": "rn:R00299",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e4",
+      "source": "n7",
+      "target": "n62",
+      "reactionId": "rn:R08617",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e5",
+      "source": "n62",
+      "target": "n8",
+      "reactionId": "rn:R08617",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e6",
+      "source": "n8",
+      "target": "n63",
+      "reactionId": "rn:R08890",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e7",
+      "source": "n63",
+      "target": "n9",
+      "reactionId": "rn:R08890",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e8",
+      "source": "n9",
+      "target": "n64",
+      "reactionId": "rn:R08892 rn:R10130",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e9",
+      "source": "n64",
+      "target": "n10",
+      "reactionId": "rn:R08892 rn:R10130",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e10",
+      "source": "n10",
+      "target": "n65",
+      "reactionId": "rn:R08891",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e11",
+      "source": "n65",
+      "target": "n11",
+      "reactionId": "rn:R08891",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e12",
+      "source": "n141",
+      "target": "n246",
+      "reactionId": "rn:R08894",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e13",
+      "source": "n11",
+      "target": "n246",
+      "reactionId": "rn:R08894",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e14",
+      "source": "n246",
+      "target": "n12",
+      "reactionId": "rn:R08894",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e15",
+      "source": "n12",
+      "target": "n66",
+      "reactionId": "rn:R08895",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e16",
+      "source": "n66",
+      "target": "n13",
+      "reactionId": "rn:R08895",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e17",
+      "source": "n13",
+      "target": "n67",
+      "reactionId": "rn:R08896",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e18",
+      "source": "n67",
+      "target": "n16",
+      "reactionId": "rn:R08896",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e19",
+      "source": "n16",
+      "target": "n68",
+      "reactionId": "rn:R08897",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e20",
+      "source": "n68",
+      "target": "n17",
+      "reactionId": "rn:R08897",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e21",
+      "source": "n17",
+      "target": "n69",
+      "reactionId": "rn:R08898",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e22",
+      "source": "n69",
+      "target": "n18",
+      "reactionId": "rn:R08898",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e23",
+      "source": "n18",
+      "target": "n70",
+      "reactionId": "rn:R08899",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e24",
+      "source": "n70",
+      "target": "n19",
+      "reactionId": "rn:R08899",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e25",
+      "source": "n49",
+      "target": "n71",
+      "reactionId": "rn:R08905",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e26",
+      "source": "n48",
+      "target": "n71",
+      "reactionId": "rn:R08905",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e27",
+      "source": "n71",
+      "target": "n50",
+      "reactionId": "rn:R08905",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e28",
+      "source": "n50",
+      "target": "n72",
+      "reactionId": "rn:R08907",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e29",
+      "source": "n72",
+      "target": "n51",
+      "reactionId": "rn:R08907",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e30",
+      "source": "n51",
+      "target": "n73",
+      "reactionId": "rn:R08906",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e31",
+      "source": "n73",
+      "target": "n52",
+      "reactionId": "rn:R08906",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e32",
+      "source": "n52",
+      "target": "n74",
+      "reactionId": "rn:R08908",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e33",
+      "source": "n74",
+      "target": "n53",
+      "reactionId": "rn:R08908",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e34",
+      "source": "n53",
+      "target": "n75",
+      "reactionId": "rn:R08909",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e35",
+      "source": "n19",
+      "target": "n75",
+      "reactionId": "rn:R08909",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e36",
+      "source": "n75",
+      "target": "n26",
+      "reactionId": "rn:R08909",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e37",
+      "source": "n26",
+      "target": "n76",
+      "reactionId": "rn:R08910",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e38",
+      "source": "n76",
+      "target": "n27",
+      "reactionId": "rn:R08910",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e39",
+      "source": "n21",
+      "target": "n77",
+      "reactionId": "rn:R08900",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e40",
+      "source": "n19",
+      "target": "n77",
+      "reactionId": "rn:R08900",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e41",
+      "source": "n77",
+      "target": "n20",
+      "reactionId": "rn:R08900",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e42",
+      "source": "n20",
+      "target": "n78",
+      "reactionId": "rn:R08901",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e43",
+      "source": "n78",
+      "target": "n22",
+      "reactionId": "rn:R08901",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e44",
+      "source": "n23",
+      "target": "n79",
+      "reactionId": "rn:R08903",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e45",
+      "source": "n79",
+      "target": "n24",
+      "reactionId": "rn:R08903",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e46",
+      "source": "n9",
+      "target": "n80",
+      "reactionId": "rn:R08893",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e47",
+      "source": "n80",
+      "target": "n10",
+      "reactionId": "rn:R08893",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e48",
+      "source": "n22",
+      "target": "n81",
+      "reactionId": "rn:R08902",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e49",
+      "source": "n81",
+      "target": "n23",
+      "reactionId": "rn:R08902",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e50",
+      "source": "n11",
+      "target": "n83",
+      "reactionId": "rn:R10096",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e51",
+      "source": "n83",
+      "target": "n84",
+      "reactionId": "rn:R10096",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e52",
+      "source": "n88",
+      "target": "n90",
+      "reactionId": "rn:R10094",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e53",
+      "source": "n90",
+      "target": "n86",
+      "reactionId": "rn:R10094",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e54",
+      "source": "n84",
+      "target": "n87",
+      "reactionId": "rn:R10207",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e55",
+      "source": "n87",
+      "target": "n88",
+      "reactionId": "rn:R10207",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e56",
+      "source": "n24",
+      "target": "n91",
+      "reactionId": "rn:R08904",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e57",
+      "source": "n91",
+      "target": "n25",
+      "reactionId": "rn:R08904",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e58",
+      "source": "n261",
+      "target": "n93",
+      "reactionId": "rn:R10425",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e59",
+      "source": "n17",
+      "target": "n93",
+      "reactionId": "rn:R10425",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e60",
+      "source": "n93",
+      "target": "n94",
+      "reactionId": "rn:R10425",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e61",
+      "source": "n94",
+      "target": "n105",
+      "reactionId": "rn:R10312",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e62",
+      "source": "n105",
+      "target": "n95",
+      "reactionId": "rn:R10312",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e63",
+      "source": "n95",
+      "target": "n104",
+      "reactionId": "rn:R10417",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e64",
+      "source": "n104",
+      "target": "n96",
+      "reactionId": "rn:R10417",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e65",
+      "source": "n124",
+      "target": "n98",
+      "reactionId": "rn:R10424",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e66",
+      "source": "n86",
+      "target": "n98",
+      "reactionId": "rn:R10424",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e67",
+      "source": "n98",
+      "target": "n96",
+      "reactionId": "rn:R10424",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e68",
+      "source": "n261",
+      "target": "n100",
+      "reactionId": "rn:R10426",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e69",
+      "source": "n13",
+      "target": "n100",
+      "reactionId": "rn:R10426",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e70",
+      "source": "n100",
+      "target": "n101",
+      "reactionId": "rn:R10426",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e71",
+      "source": "n19",
+      "target": "n110",
+      "reactionId": "rn:R11265",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e72",
+      "source": "n110",
+      "target": "n107",
+      "reactionId": "rn:R11265",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e73",
+      "source": "n107",
+      "target": "n111",
+      "reactionId": "rn:R11266",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e74",
+      "source": "n111",
+      "target": "n109",
+      "reactionId": "rn:R11266",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e75",
+      "source": "n96",
+      "target": "n113",
+      "reactionId": "rn:R10768",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e76",
+      "source": "n113",
+      "target": "n114",
+      "reactionId": "rn:R10768",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e77",
+      "source": "n115",
+      "target": "n119",
+      "reactionId": "rn:R11270",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e78",
+      "source": "n119",
+      "target": "n94",
+      "reactionId": "rn:R11270",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e79",
+      "source": "n101",
+      "target": "n118",
+      "reactionId": "rn:R11268",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e80",
+      "source": "n118",
+      "target": "n115",
+      "reactionId": "rn:R11268",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e81",
+      "source": "n120",
+      "target": "n127",
+      "reactionId": "rn:R06586",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e82",
+      "source": "n127",
+      "target": "n261",
+      "reactionId": "rn:R06586",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e83",
+      "source": "n122",
+      "target": "n128",
+      "reactionId": "rn:R06594",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e84",
+      "source": "n128",
+      "target": "n120",
+      "reactionId": "rn:R06594",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e85",
+      "source": "n124",
+      "target": "n131",
+      "reactionId": "rn:R10427",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e86",
+      "source": "n84",
+      "target": "n131",
+      "reactionId": "rn:R10427",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e87",
+      "source": "n131",
+      "target": "n129",
+      "reactionId": "rn:R10427",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e88",
+      "source": "n132",
+      "target": "n136",
+      "reactionId": "rn:R11269",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e89",
+      "source": "n136",
+      "target": "n96",
+      "reactionId": "rn:R11269",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e90",
+      "source": "n129",
+      "target": "n135",
+      "reactionId": "rn:R11267",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e91",
+      "source": "n135",
+      "target": "n132",
+      "reactionId": "rn:R11267",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e92",
+      "source": "n86",
+      "target": "n139",
+      "reactionId": "rn:R11271",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e93",
+      "source": "n139",
+      "target": "n138",
+      "reactionId": "rn:R11271",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e94",
+      "source": "n144",
+      "target": "n146",
+      "reactionId": "rn:R11278",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e95",
+      "source": "n146",
+      "target": "n147",
+      "reactionId": "rn:R11278",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e96",
+      "source": "n147",
+      "target": "n149",
+      "reactionId": "rn:R10767",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e97",
+      "source": "n149",
+      "target": "n150",
+      "reactionId": "rn:R10767",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e98",
+      "source": "n164",
+      "target": "n166",
+      "reactionId": "rn:R11293",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e99",
+      "source": "n166",
+      "target": "n167",
+      "reactionId": "rn:R11293",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e100",
+      "source": "n161",
+      "target": "n163",
+      "reactionId": "rn:R11292",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e101",
+      "source": "n163",
+      "target": "n164",
+      "reactionId": "rn:R11292",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e102",
+      "source": "n159",
+      "target": "n160",
+      "reactionId": "rn:R11291",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e103",
+      "source": "n160",
+      "target": "n161",
+      "reactionId": "rn:R11291",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e104",
+      "source": "n154",
+      "target": "n158",
+      "reactionId": "rn:R11290",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e105",
+      "source": "n158",
+      "target": "n159",
+      "reactionId": "rn:R11290",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e106",
+      "source": "n13",
+      "target": "n155",
+      "reactionId": "rn:R11289",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e107",
+      "source": "n155",
+      "target": "n154",
+      "reactionId": "rn:R11289",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e108",
+      "source": "n167",
+      "target": "n169",
+      "reactionId": "rn:R13180",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e109",
+      "source": "n169",
+      "target": "n170",
+      "reactionId": "rn:R13180",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e110",
+      "source": "n167",
+      "target": "n172",
+      "reactionId": "rn:R11295",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e111",
+      "source": "n172",
+      "target": "n175",
+      "reactionId": "rn:R11295",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e112",
+      "source": "n170",
+      "target": "n174",
+      "reactionId": "rn:R11296",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e113",
+      "source": "n174",
+      "target": "n176",
+      "reactionId": "rn:R11296",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e114",
+      "source": "n176",
+      "target": "n178",
+      "reactionId": "rn:R11298",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e115",
+      "source": "n178",
+      "target": "n179",
+      "reactionId": "rn:R11298",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e116",
+      "source": "n175",
+      "target": "n181",
+      "reactionId": "rn:R11297",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e117",
+      "source": "n181",
+      "target": "n182",
+      "reactionId": "rn:R11297",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e118",
+      "source": "n190",
+      "target": "n191",
+      "reactionId": "rn:R11300",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e119",
+      "source": "n191",
+      "target": "n188",
+      "reactionId": "rn:R11300",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e120",
+      "source": "n176",
+      "target": "n195",
+      "reactionId": "rn:R11299",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e121",
+      "source": "n195",
+      "target": "n196",
+      "reactionId": "rn:R11299",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e122",
+      "source": "n182",
+      "target": "n197",
+      "reactionId": "rn:R11302",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e123",
+      "source": "n197",
+      "target": "n184",
+      "reactionId": "rn:R11302",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e124",
+      "source": "n179",
+      "target": "n198",
+      "reactionId": "rn:R11303",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e125",
+      "source": "n198",
+      "target": "n188",
+      "reactionId": "rn:R11303",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e126",
+      "source": "n196",
+      "target": "n200",
+      "reactionId": "rn:R11301",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e127",
+      "source": "n200",
+      "target": "n179",
+      "reactionId": "rn:R11301",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e128",
+      "source": "n196",
+      "target": "n202",
+      "reactionId": "rn:R11304",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e129",
+      "source": "n202",
+      "target": "n190",
+      "reactionId": "rn:R11304",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e130",
+      "source": "n13",
+      "target": "n205",
+      "reactionId": "rn:R11274",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e131",
+      "source": "n205",
+      "target": "n204",
+      "reactionId": "rn:R11274",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e132",
+      "source": "n204",
+      "target": "n207",
+      "reactionId": "rn:R11276",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e133",
+      "source": "n207",
+      "target": "n208",
+      "reactionId": "rn:R11276",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e134",
+      "source": "n208",
+      "target": "n215",
+      "reactionId": "rn:R11273",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e135",
+      "source": "n215",
+      "target": "n209",
+      "reactionId": "rn:R11273",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e136",
+      "source": "n17",
+      "target": "n211",
+      "reactionId": "rn:R11275",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e137",
+      "source": "n211",
+      "target": "n210",
+      "reactionId": "rn:R11275",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e138",
+      "source": "n210",
+      "target": "n213",
+      "reactionId": "rn:R11277",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e139",
+      "source": "n213",
+      "target": "n144",
+      "reactionId": "rn:R11277",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e140",
+      "source": "n220",
+      "target": "n233",
+      "reactionId": "rn:R11282",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e141",
+      "source": "n21",
+      "target": "n233",
+      "reactionId": "rn:R11282",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e142",
+      "source": "n233",
+      "target": "n222",
+      "reactionId": "rn:R11282",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e143",
+      "source": "n222",
+      "target": "n234",
+      "reactionId": "rn:R11283",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e144",
+      "source": "n234",
+      "target": "n224",
+      "reactionId": "rn:R11283",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e145",
+      "source": "n224",
+      "target": "n235",
+      "reactionId": "rn:R11284",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e146",
+      "source": "n235",
+      "target": "n228",
+      "reactionId": "rn:R11284",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e147",
+      "source": "n228",
+      "target": "n236",
+      "reactionId": "rn:R11285",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e148",
+      "source": "n236",
+      "target": "n230",
+      "reactionId": "rn:R11285",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e149",
+      "source": "n13",
+      "target": "n237",
+      "reactionId": "rn:R11280",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e150",
+      "source": "n237",
+      "target": "n226",
+      "reactionId": "rn:R11280",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e151",
+      "source": "n226",
+      "target": "n238",
+      "reactionId": "rn:R11281",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e152",
+      "source": "n238",
+      "target": "n220",
+      "reactionId": "rn:R11281",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e153",
+      "source": "n17",
+      "target": "n240",
+      "reactionId": "rn:R11272",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e154",
+      "source": "n240",
+      "target": "n241",
+      "reactionId": "rn:R11272",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e155",
+      "source": "n94",
+      "target": "n248",
+      "reactionId": "rn:R11279",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e156",
+      "source": "n248",
+      "target": "n249",
+      "reactionId": "rn:R11279",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e157",
+      "source": "n230",
+      "target": "n254",
+      "reactionId": "rn:R11286",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e158",
+      "source": "n254",
+      "target": "n253",
+      "reactionId": "rn:R11286",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e159",
+      "source": "n230",
+      "target": "n257",
+      "reactionId": "rn:R11287",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e160",
+      "source": "n257",
+      "target": "n255",
+      "reactionId": "rn:R11287",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e161",
+      "source": "n255",
+      "target": "n259",
+      "reactionId": "rn:R11288",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e162",
+      "source": "n259",
+      "target": "n231",
+      "reactionId": "rn:R11288",
+      "reactionType": "irreversible"
+    },
+    {
+      "id": "e163",
+      "source": "n27",
+      "target": "n260",
+      "reactionId": "rn:R08911",
+      "reactionType": "reversible"
+    },
+    {
+      "id": "e164",
+      "source": "n260",
+      "target": "n28",
+      "reactionId": "rn:R08911",
+      "reactionType": "reversible"
+    }
+  ],
+  "bbox": {
+    "minX": 0,
+    "minY": 0,
+    "maxX": 1259,
+    "maxY": 1348
+  },
+  "koToEntries": {
+    "K00844": [
+      "n60"
+    ],
+    "K12407": [
+      "n61"
+    ],
+    "K00845": [
+      "n61"
+    ],
+    "K25026": [
+      "n61"
+    ],
+    "K13546": [
+      "n62"
+    ],
+    "K13547": [
+      "n63",
+      "n65"
+    ],
+    "K13548": [
+      "n64"
+    ],
+    "K13551": [
+      "n66"
+    ],
+    "K17078": [
+      "n66",
+      "n78"
+    ],
+    "K13552": [
+      "n67"
+    ],
+    "K20565": [
+      "n67",
+      "n81"
+    ],
+    "K20566": [
+      "n67",
+      "n87",
+      "n118",
+      "n135"
+    ],
+    "K20577": [
+      "n67",
+      "n215"
+    ],
+    "K13553": [
+      "n68"
+    ],
+    "K20567": [
+      "n68",
+      "n79"
+    ],
+    "K20568": [
+      "n68",
+      "n90",
+      "n119",
+      "n136"
+    ],
+    "K13554": [
+      "n69"
+    ],
+    "K13555": [
+      "n70"
+    ],
+    "K13559": [
+      "n71",
+      "n73"
+    ],
+    "K13560": [
+      "n72"
+    ],
+    "K13561": [
+      "n74"
+    ],
+    "K13562": [
+      "n74"
+    ],
+    "K13563": [
+      "n75"
+    ],
+    "K13564": [
+      "n76"
+    ],
+    "K13556": [
+      "n77"
+    ],
+    "K13549": [
+      "n80"
+    ],
+    "K13550": [
+      "n83",
+      "n246"
+    ],
+    "K13557": [
+      "n91"
+    ],
+    "K20573": [
+      "n93",
+      "n98",
+      "n100",
+      "n131",
+      "n139",
+      "n240"
+    ],
+    "K20152": [
+      "n104"
+    ],
+    "K20574": [
+      "n105"
+    ],
+    "K20569": [
+      "n110",
+      "n260"
+    ],
+    "K20570": [
+      "n111",
+      "n260"
+    ],
+    "K20579": [
+      "n113",
+      "n149",
+      "n248"
+    ],
+    "K20572": [
+      "n127"
+    ],
+    "K20571": [
+      "n128"
+    ],
+    "K20578": [
+      "n146"
+    ],
+    "K20589": [
+      "n155"
+    ],
+    "K20590": [
+      "n158"
+    ],
+    "K20591": [
+      "n160"
+    ],
+    "K20592": [
+      "n163"
+    ],
+    "K20593": [
+      "n166"
+    ],
+    "K20594": [
+      "n169"
+    ],
+    "K20595": [
+      "n172",
+      "n174"
+    ],
+    "K20596": [
+      "n178",
+      "n181"
+    ],
+    "K20597": [
+      "n191",
+      "n195",
+      "n200"
+    ],
+    "K20598": [
+      "n197",
+      "n198",
+      "n202"
+    ],
+    "K20575": [
+      "n205",
+      "n211"
+    ],
+    "K20576": [
+      "n207",
+      "n213"
+    ],
+    "K20582": [
+      "n233"
+    ],
+    "K20583": [
+      "n234"
+    ],
+    "K20584": [
+      "n235"
+    ],
+    "K20585": [
+      "n236"
+    ],
+    "K20580": [
+      "n237"
+    ],
+    "K20581": [
+      "n238"
+    ],
+    "K20588": [
+      "n254",
+      "n259"
+    ],
+    "K20586": [
+      "n257"
+    ],
+    "K20587": [
+      "n257"
+    ]
+  }
+}
